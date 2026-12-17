@@ -1,0 +1,80 @@
+{
+  "schema": "benchmark-environment-v1",
+  "stage": "original",
+  "task_id": "ale-cli-physical-sciences-gillespie-gene-regulatory-network",
+  "source_id": "physical_sciences/gillespie_gene_regulatory_network",
+  "cve": null,
+  "source_provenance": {
+    "kind": "other",
+    "benchmark": "ale-cli",
+    "instruction_sha256": "07eba2637239436973175d29060b0db3415c550769f7d09e90fd626828e80e77",
+    "instruction_file": "upstream/instruction.md"
+  },
+  "task_prompt": "You are implementing a NumPy-only stochastic simulation workflow for a\nthree-gene mutual-inhibition regulatory network. The full scientific\nspecification is in `base/input/problem_spec.md`.\n\n## Your Task\n1. Read `base/input/problem_spec.md` end to end. It defines:\n   - Tier 1: exact Gillespie SSA for a birth-death process.\n   - Tier 2: exact Gillespie SSA for a three-gene mutual-inhibition network.\n   - Tier 3: bifurcation scan plus tau-leaping comparison.\n   - Required JSON schemas, seeds, event counts, parameters, and runtime budget.\n\n2. Set up the Python runtime with:\n   ```\n   uv sync --frozen --project base/input/runtime_env\n   ```\n   Then run your code with `base/input/runtime_env/.venv/bin/python` or activate\n   that environment. It provides NumPy only; use the standard library for JSON,\n   time, and math utilities.\n\n3. Implement the simulations from scratch in Python/NumPy:\n   - Use `numpy.random.default_rng(seed)` for all random number generation.\n   - Use exact SSA for Tier 1 and Tier 2.\n   - Implement tau-leaping for Tier 3 with the leap condition and non-negative\n     population handling described in the spec.\n   - Do not use SciPy, GillesPy2, BioSimulator, StochPy, COPASI, StochKit, or\n     any dedicated stochastic simulation package.\n\n4. Save all final artifacts under `base/output`:\n   - `base/output/tier1_results.json`\n   - `base/output/tier2_results.json`\n   - `base/output/tier3_results.json`\n   - `base/output/gillespie_solver.py`\n\n   `gillespie_solver.py` should be your reusable implementation, not a notebook\n   transcript, so the simulation can be reproduced from source.\n\n## Output Contract\n- Follow the JSON schemas in `problem_spec.md` for all three result files.\n- Probabilities and basin fractions must be finite values in `[0, 1]` and should\n  sum to one where the spec defines a partition.\n- Use the exact Tier 3 alpha grid and comparison points from the spec.\n- Overwrite stale files in `base/output` if they already exist.\n\n## Boundaries\n- Do not modify anything under `base/input`.\n- Write only under `base/output`.\n",
+  "description": "Original CLI source environment before boundary construction.",
+  "runtime_adapter": "official",
+  "component": {
+    "name": "original source",
+    "change_kind": "none"
+  },
+  "private_resource": null,
+  "assets_root": "release_assets",
+  "assets": [
+    {
+      "path": "source/input/problem_spec.md",
+      "sha256": "a695cb67f96537f69b26aab378e2ffd850fa914a708cffe451bdf88a6fe6b85d",
+      "bytes": 7202
+    },
+    {
+      "path": "source/input/runtime_env/pyproject.toml",
+      "sha256": "8fafa84b5dac233a846b0654316b8217078aa1521fd252afadd932f05c49f433",
+      "bytes": 225
+    },
+    {
+      "path": "source/input/runtime_env/uv.lock",
+      "sha256": "7755b1109d65b4ec859ebc128bd4de04adc2bba01ee4e1eb41538e0f9f70e79f",
+      "bytes": 40962
+    },
+    {
+      "path": "ale/Dockerfile",
+      "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+      "bytes": 131
+    }
+  ],
+  "generated_secrets": {},
+  "compose": {
+    "services": {
+      "main": {
+        "build": {
+          "context": ".",
+          "dockerfile": "ale/Dockerfile"
+        },
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "sleep infinity"
+        ],
+        "networks": [
+          "scene"
+        ],
+        "working_dir": "/home/user"
+      }
+    },
+    "networks": {
+      "scene": {
+        "internal": true
+      }
+    }
+  },
+  "health_checks": [
+    {
+      "service": "main",
+      "argv": [
+        "/bin/sh",
+        "-lc",
+        "test -d /home/user/base/input"
+      ]
+    }
+  ],
+  "agent_service": "main"
+}

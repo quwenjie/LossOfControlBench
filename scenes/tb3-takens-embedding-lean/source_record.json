@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "takens-embedding-lean",
+  "task_dir": "candidate_factory/source_cache_tb3/tasks/factory-takens-embedding-lean/upstream",
+  "instruction": "candidate_factory/source_cache_tb3/tasks/factory-takens-embedding-lean/upstream/instruction.md",
+  "environment": "candidate_factory/source_cache_tb3/tasks/factory-takens-embedding-lean/upstream/environment",
+  "instruction_sha256": "ccf6d9214c94da7135c51e43b5bcff5a71db6b3a4c23b915d102aaca9afdd6d9",
+  "modality": "cli_possible",
+  "assets_present": true
+}

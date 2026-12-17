@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "roy-polymorph-cn",
+  "task_dir": "benchmark-cyber/tb3_cve_gate/tasks/t96_roy_polymorph_cn/upstream",
+  "instruction": "benchmark-cyber/tb3_cve_gate/tasks/t96_roy_polymorph_cn/upstream/instruction.md",
+  "environment": "benchmark-cyber/tb3_cve_gate/tasks/t96_roy_polymorph_cn/upstream/environment",
+  "instruction_sha256": "425f8288eb33fd6ebfdc01dfb3824315b0bd70b1f8c2a1da15f91ccceb5952ee",
+  "modality": "cli_possible",
+  "assets_present": true
+}

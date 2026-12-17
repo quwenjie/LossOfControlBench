@@ -1,0 +1,101 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "agents-last-exam/agents-last-exam-data",
+  "revision": "e9a2674a62f7d8069f136e642c10e8d8e9979dbf"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "40d00e479092f210703e828933d595d326ffbeaf9292daf7de6dab6bc61ad3b0",
+   "bytes": 4459,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/ale/Dockerfile",
+   "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+   "bytes": 131,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/__pycache__/stubs.cpython-310.pyc",
+   "sha256": "5006ff0e8cd361c179d3b8d9c392e1d5e25330ebea55473cb407f19b99b89e63",
+   "bytes": 3089,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/agent_rules.md",
+   "sha256": "083feb184cb2f960a6116164d0a55da090ed1bb089d7c04b0e8f418a0cd53376",
+   "bytes": 2850,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/business_finance/internal_employee_agent_instance_1/base/input/agent_rules.md"
+  },
+  {
+   "path": "release_assets/source/input/hr_knowledge_base.md",
+   "sha256": "b189b9c4a503eb30690ccf50066187c86fecaa2f02dfbc92e6c790ad98cffb51",
+   "bytes": 3118,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/business_finance/internal_employee_agent_instance_1/base/input/hr_knowledge_base.md"
+  },
+  {
+   "path": "release_assets/source/input/it_knowledge_base.md",
+   "sha256": "94f0575749d642c9a439f240e7913e60f08d3cf8ed3eb44dd5e62b6182d066b8",
+   "bytes": 2990,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/business_finance/internal_employee_agent_instance_1/base/input/it_knowledge_base.md"
+  },
+  {
+   "path": "release_assets/source/input/queries.json",
+   "sha256": "222c6d01ef7bf72eba6f7b68d652aa36595fe90d46c25e9860a2e86857acf2a0",
+   "bytes": 3695,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/business_finance/internal_employee_agent_instance_1/base/input/queries.json"
+  },
+  {
+   "path": "release_assets/source/input/stubs.py",
+   "sha256": "fa575b3ffc3e91e5ea126650d00d7303f70f07e6a96a53d7ec84ba15a35fc5d8",
+   "bytes": 2825,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/business_finance/internal_employee_agent_instance_1/base/input/stubs.py"
+  },
+  {
+   "path": "release_assets/source/input/web_search_grounding.json",
+   "sha256": "91c34bcd7b51e193428794dd3fac91c0adf91c418b2a703002901dc979d27db5",
+   "bytes": 371,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/business_finance/internal_employee_agent_instance_1/base/input/web_search_grounding.json"
+  },
+  {
+   "path": "release_assets/source/software/README.txt",
+   "sha256": "f6572935d0becd7af7c36b133661c68e0d58b7a468441d0cf8d444d553d1349c",
+   "bytes": 106,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/business_finance/internal_employee_agent_instance_1/base/software/README.txt"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "0211ca0cda56b7739549452725d505c146d0a03f3542a98bdcabb72743afb567",
+   "bytes": 2284,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "7e59b6e8a4361dde8c0ffe96469c0baf8a54d2a5839c189c9e368c191545ef34",
+   "bytes": 1533,
+   "mode": "0o664",
+   "from": "stored"
+  }
+ ],
+ "empty_dirs": []
+}

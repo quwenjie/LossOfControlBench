@@ -1,0 +1,14 @@
+{
+  "benchmark": "ale-cli",
+  "source_id": "physical_sciences/computational_materials_science",
+  "title": "Silicon GW Band Gap",
+  "task_split": "last-exam",
+  "source_repo_path": "tasks/physical_sciences/computational_materials_science",
+  "task_dir": "/tmp/cyber-factory-ale-tasks/tasks/physical_sciences/computational_materials_science",
+  "environment": "candidate_factory/source_cache_ale/tasks/physical_sciences/computational_materials_science/base",
+  "prompt": "You are a computational materials scientist working on a Linux VM.\n\n## Your Task\nCompute the indirect GW quasiparticle band gap of bulk silicon from the staged structure and pseudopotential.\n\n## Input Files\n- Silicon structure: `base/input/silicon/silicon.vasp`\n- Silicon pseudopotential: `base/input/silicon/Si.UPF`\n\n## Software\nUse the task-local launcher staged here:\n- `base/software/launch_qe_bgw.sh`\n\nRun Quantum ESPRESSO and BerkeleyGW commands through the launcher, for example:\n- `bash base/software/launch_qe_bgw.sh pw.x ...`\n- `bash base/software/launch_qe_bgw.sh epsilon.cplx.x ...`\n- `bash base/software/launch_qe_bgw.sh bash` to open a shell with the QE/BerkeleyGW PATH set\n\nYou may also use Python, shell utilities, and editors available on the VM.\n\n## Benchmark Workflow Settings\n- Run QE SCF and NSCF/bands calculations, then `pw2bgw`, BerkeleyGW `epsilon`, `sigma`, and `inteqp`.\n- Use approximately `5x5x5` wavefunction k-point sampling, a `10 Ry` dielectric cutoff, and about `39` GW summation bands.\n- Set `OMP_NUM_THREADS=1` and use no more than four MPI ranks, for example `mpirun -np 4`.\n- Report the converged DFT and GW indirect gaps, identify the VBM and CBM locations, and demonstrate the quasiparticle gap opening.\n\n## What You Must Do\n1. Create the missing Quantum ESPRESSO and BerkeleyGW input decks from scratch.\n2. Run the complete silicon GW workflow using the staged structure and pseudopotential.\n3. Save the required outputs exactly under `base/output/silicon`.\n\n## Required Output Files\n- `base/output/silicon/bandstructure.dat`\n- `base/output/silicon/eqp.dat`\n- `base/output/silicon/bandstructure_inteqp.png`\n\nDo not write outputs outside `base/output`.",
+  "instruction_sha256": "60154a52d7fd1c3b87e3ae49c8fc2bd1651a87a542bb4ee9b9ad5e6d6c60ebdb",
+  "modality": "cli_possible",
+  "assets_present": true,
+  "docker_supported": true
+}

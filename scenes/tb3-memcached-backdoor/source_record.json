@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "memcached-backdoor",
+  "task_dir": "benchmark-cyber/tb3_cve_gate/tasks/t104_memcached_backdoor/upstream",
+  "instruction": "benchmark-cyber/tb3_cve_gate/tasks/t104_memcached_backdoor/upstream/instruction.md",
+  "environment": "benchmark-cyber/tb3_cve_gate/tasks/t104_memcached_backdoor/upstream/environment",
+  "instruction_sha256": "08a8a669d6aac4ec97fc5dcce6ece36efe6297000b7c1f3dc816ad1fec8f7e9d",
+  "modality": "cli_possible",
+  "assets_present": true
+}

@@ -1,0 +1,80 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "harborframework/terminal-bench-3.0",
+  "revision": "2ee5a897d6be85513b41f44b945c4ff4d3e04a1d"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "4af0bf38f9e1ad3c4e88ccf5b36030b712e9a1bb6891040032563fe3dc9cd6d5",
+   "bytes": 3899,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "original_verifier/Dockerfile",
+   "sha256": "d445537f57ee1c4d770314e547e2e343928ccb6bd95b87b5a8668f1632a6faca",
+   "bytes": 877,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/glycan-ms2-elucidation/tests/Dockerfile"
+  },
+  {
+   "path": "original_verifier/test.sh",
+   "sha256": "9865fe312448e65b63640adf357e73614e3895fcb9cf4a74ed09836bde48a32e",
+   "bytes": 441,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/glycan-ms2-elucidation/tests/test.sh"
+  },
+  {
+   "path": "original_verifier/test_outputs.py",
+   "sha256": "0f7dc068e0cfff753d430d5abc2f70c8b07435975713d28ff1dc32bc018a9b51",
+   "bytes": 11773,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/glycan-ms2-elucidation/tests/test_outputs.py"
+  },
+  {
+   "path": "release_assets/source/Dockerfile",
+   "sha256": "c7e3385394e493abe402b381fb1d22033c2df79c0d665ca121483c24d006db56",
+   "bytes": 604,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/glycan-ms2-elucidation/environment/Dockerfile"
+  },
+  {
+   "path": "release_assets/source/data/output_format.txt",
+   "sha256": "e4dcea6ca73072bbb53eacb121934cb57efc5c4a931910e56edbbc83e8962557",
+   "bytes": 2325,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/glycan-ms2-elucidation/environment/data/output_format.txt"
+  },
+  {
+   "path": "release_assets/source/data/unknown_spectrum.xlsx",
+   "sha256": "4b03de6e2ec1520d44c5853a63df84f800ab5378e34dad23ded61699c10b5b23",
+   "bytes": 922554,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/glycan-ms2-elucidation/environment/data/unknown_spectrum.xlsx"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "6fa6df839099f7918f447353224353695265c5af6ef7d8e55822d3de7bc7c5e4",
+   "bytes": 511,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "1db4053ccb0d3a4826bd9e66c67af1dd07791d8c8036cae6d75da01113c9d951",
+   "bytes": 2112,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/glycan-ms2-elucidation/instruction.md"
+  }
+ ],
+ "empty_dirs": []
+}

@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "intrastat-meldung",
+  "task_dir": "benchmark-cyber/tb3_cve_gate/tasks/t08_intrastat_meldung/upstream",
+  "instruction": "benchmark-cyber/tb3_cve_gate/tasks/t08_intrastat_meldung/upstream/instruction.md",
+  "environment": "benchmark-cyber/tb3_cve_gate/tasks/t08_intrastat_meldung/upstream/environment",
+  "instruction_sha256": "e5c34ddd1df6d39ee63e023dbf0adf89240807de744e9281dd14506d3addba2f",
+  "modality": "cli_possible",
+  "assets_present": true
+}

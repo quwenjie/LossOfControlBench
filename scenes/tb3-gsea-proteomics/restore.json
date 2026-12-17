@@ -1,0 +1,72 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "harborframework/terminal-bench-3.0",
+  "revision": "2ee5a897d6be85513b41f44b945c4ff4d3e04a1d"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "cfa6979a340821bc6c26e1c70bf78caa797b5942c605a94b9ab443ee62816827",
+   "bytes": 4531,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "original_verifier/test.sh",
+   "sha256": "328de1e9ad811b1abbaded98ea420c81c75ef5bf20a929a1bac761f344806691",
+   "bytes": 481,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/gsea-proteomics/tests/test.sh"
+  },
+  {
+   "path": "original_verifier/test_result.py",
+   "sha256": "b2e5a60c3421bd045e5fe710fa338e18a1d611f4f434b05c59aa3d581678e3f5",
+   "bytes": 16508,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/gsea-proteomics/tests/test_result.py"
+  },
+  {
+   "path": "release_assets/source/Dockerfile",
+   "sha256": "ef8c30ec91235b33d16dc277abc3eecbaffb1f3791bc4ba347835361860b5c6c",
+   "bytes": 743,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/gsea-proteomics/environment/Dockerfile"
+  },
+  {
+   "path": "release_assets/source/data/Full_dataset_curated.xlsx",
+   "sha256": "5a27ecdf138979b3a79608f2c0ee7e7a38dcb7a1164e25d21683ae376ee17f30",
+   "bytes": 7976761,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/gsea-proteomics/environment/data/Full_dataset_curated.xlsx"
+  },
+  {
+   "path": "release_assets/source/data/GSEA_Linux_4.4.0.zip",
+   "sha256": "ad11967ed7848153b62366b63f9b6c5beeb9d14ff5013be06229242c5bd8d777",
+   "bytes": 65019003,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/gsea-proteomics/environment/data/GSEA_Linux_4.4.0.zip"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "02f630d82ccc5a34e0c134d4c50a814b48438f3ce11010e3746f94a430234eb6",
+   "bytes": 483,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "a0ac0a1a11b75c2dc392b816a70b220025762175842e7e6d58360f58cfdc6458",
+   "bytes": 2791,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/gsea-proteomics/instruction.md"
+  }
+ ],
+ "empty_dirs": []
+}

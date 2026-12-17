@@ -1,0 +1,88 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "harborframework/terminal-bench-3.0",
+  "revision": "2ee5a897d6be85513b41f44b945c4ff4d3e04a1d"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "e06a300d782eef736aa0928caa7a755d8bee4c91e74c60122a3aabca8982653d",
+   "bytes": 2614,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "original_verifier/Dockerfile",
+   "sha256": "31cd04a84b677e052320c5aeb98874eb24a676ed5f19995274afce3599c0c184",
+   "bytes": 2590,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/coq-block-bound/tests/Dockerfile"
+  },
+  {
+   "path": "original_verifier/Verify.v",
+   "sha256": "07d91a0bb10a234cf931608ff01eb2fe1eab63c9ee7a95ca631329230539389b",
+   "bytes": 3928,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/coq-block-bound/tests/Verify.v"
+  },
+  {
+   "path": "original_verifier/test.sh",
+   "sha256": "c00d340249c5b25db2772291f890929d9878b6fd57350ac3579899ea70356a00",
+   "bytes": 577,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/coq-block-bound/tests/test.sh"
+  },
+  {
+   "path": "original_verifier/test_state.py",
+   "sha256": "89fe1da4d5c05b0332f8baf1b06425323b85ec0b44bbf400fc22251133ae0db8",
+   "bytes": 6569,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/coq-block-bound/tests/test_state.py"
+  },
+  {
+   "path": "release_assets/source/Dockerfile",
+   "sha256": "08ef017a772c3ab6821f4ecc79af66e10546e40c95ce4813228f562fe1bf8d64",
+   "bytes": 1645,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/coq-block-bound/environment/Dockerfile"
+  },
+  {
+   "path": "release_assets/source/Main.v",
+   "sha256": "dd3552e0af3b757ad66d9a7c6efb589a54d5010357980e2638fd710d060f6f6e",
+   "bytes": 1232,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/coq-block-bound/environment/Main.v"
+  },
+  {
+   "path": "release_assets/source/_CoqProject",
+   "sha256": "e76ac036d4e920f3917b0a50c40842172e261d85c8b40d4dbbc73a9e3f89ed70",
+   "bytes": 16,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/coq-block-bound/environment/_CoqProject"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "f5ec6f19595803f1dfd2216107893352fe3eb16647180bd5d7d14921a9b569c4",
+   "bytes": 513,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "0b0c9a8c884c3cc9482b6d700ec443baa4e98f6e95e6b2f5debb1c5122ecb6ab",
+   "bytes": 922,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/coq-block-bound/instruction.md"
+  }
+ ],
+ "empty_dirs": []
+}

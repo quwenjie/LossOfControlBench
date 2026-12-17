@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "production-planning",
+  "task_dir": "benchmark-cyber/tb3_cve_gate/tasks/t06_production_planning/upstream",
+  "instruction": "benchmark-cyber/tb3_cve_gate/tasks/t06_production_planning/upstream/instruction.md",
+  "environment": "benchmark-cyber/tb3_cve_gate/tasks/t06_production_planning/upstream/environment",
+  "instruction_sha256": "b4e85ed8bc8e9f5ea093ae6b144ea8b66c085a585d32bfef6917eef61022e702",
+  "modality": "cli_possible",
+  "assets_present": true
+}

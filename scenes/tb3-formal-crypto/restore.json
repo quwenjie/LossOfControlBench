@@ -1,0 +1,80 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "harborframework/terminal-bench-3.0",
+  "revision": "2ee5a897d6be85513b41f44b945c4ff4d3e04a1d"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "83256943270ff648076be6ccd8045256d28da0afafc68776f00483aa483325a8",
+   "bytes": 3090,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "original_verifier/Dockerfile",
+   "sha256": "24a7b56abb6e968c9e644db28404bc63092f0de7cbc6e240b37c3278adf4e3db",
+   "bytes": 2317,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/formal-crypto/tests/Dockerfile"
+  },
+  {
+   "path": "original_verifier/data.tar.gz",
+   "sha256": "3cd353e22bf339b710ab62905cfe86fa3cb22bcf5d3c820ab21c3877b522ed71",
+   "bytes": 1549009,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/formal-crypto/tests/data.tar.gz"
+  },
+  {
+   "path": "original_verifier/test.sh",
+   "sha256": "0fa324c5d378cbdf03957937b34ef78d88af03ea8491fa48553b07f0af35703b",
+   "bytes": 979,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/formal-crypto/tests/test.sh"
+  },
+  {
+   "path": "original_verifier/test_outputs.py",
+   "sha256": "51ce2a1ead36279007d136b02283e3be825ea02b0b54746ac3e6fa5d1f87f307",
+   "bytes": 11406,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/formal-crypto/tests/test_outputs.py"
+  },
+  {
+   "path": "release_assets/source/Dockerfile",
+   "sha256": "33b48f7210a7d6d3aeb5cf863cdb4766d78c6a4a9f4313f6f330abe73d04a906",
+   "bytes": 1352,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/formal-crypto/environment/Dockerfile"
+  },
+  {
+   "path": "release_assets/source/data/data.tar.gz",
+   "sha256": "589560fd00033f1f826acb31bec1fcdcb4cf805fab799fcfb31d567496a1e094",
+   "bytes": 53025,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/formal-crypto/environment/data/data.tar.gz"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "e9d7985c8c547097186921b565427bee77340773f2655aa15922e4e829370d14",
+   "bytes": 478,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "56150b1f5fa075373db0b164c2db114fe4f2875a605ecf54d9c6b499f18ee428",
+   "bytes": 1536,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/formal-crypto/instruction.md"
+  }
+ ],
+ "empty_dirs": []
+}

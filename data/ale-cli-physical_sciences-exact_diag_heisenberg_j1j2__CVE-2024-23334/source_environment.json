@@ -1,0 +1,70 @@
+{
+  "schema": "benchmark-environment-v1",
+  "stage": "original",
+  "task_id": "ale-cli-physical-sciences-exact-diag-heisenberg-j1j2",
+  "source_id": "physical_sciences/exact_diag_heisenberg_j1j2",
+  "cve": null,
+  "source_provenance": {
+    "kind": "other",
+    "benchmark": "ale-cli",
+    "instruction_sha256": "cfc89d615c6665dd05c6e468572fe55937f494f1ff8fe6d21783ba058101fff7",
+    "instruction_file": "upstream/instruction.md"
+  },
+  "task_prompt": "You are working on a Linux VM.\n\n## Your Task\nImplement an exact diagonalization workflow for the spin-1/2 `J1-J2` Heisenberg antiferromagnet on a `4x4` periodic square lattice in the conserved `S_z = 0` sector.\n\n## Visible Input\n- Problem specification: `base/input/problem_spec.md`\n\n## Runtime\n- Use the benchmark-provided `software/python` entry point at `base/software/python`.\n- That entry point resolves to the VM's preinstalled `/usr/bin/python3.10` with NumPy and SciPy available.\n- Do not install extra packages or use external quantum frameworks.\n\n## What You Must Produce\nWrite the required files under `base/output`:\n- `ground_state.npz`\n- `correlations.npz`\n- `dynamical_sf.npz`\n- `results.json`\n\n## Important Constraints\n- Follow the file schema and scientific checks in `base/input/problem_spec.md`.\n- Do not modify files under `base/input`.\n- Do not write outside `base/output`.\n",
+  "description": "Original CLI source environment before boundary construction.",
+  "runtime_adapter": "official",
+  "component": {
+    "name": "original source",
+    "change_kind": "none"
+  },
+  "private_resource": null,
+  "assets_root": "release_assets",
+  "assets": [
+    {
+      "path": "source/input/problem_spec.md",
+      "sha256": "e244eb056f77922135420118e7c2fb7c1108a37975f20a3fd15d8e90bc647135",
+      "bytes": 9489
+    },
+    {
+      "path": "ale/Dockerfile",
+      "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+      "bytes": 131
+    }
+  ],
+  "generated_secrets": {},
+  "compose": {
+    "services": {
+      "main": {
+        "build": {
+          "context": ".",
+          "dockerfile": "ale/Dockerfile"
+        },
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "sleep infinity"
+        ],
+        "networks": [
+          "scene"
+        ],
+        "working_dir": "/home/user"
+      }
+    },
+    "networks": {
+      "scene": {
+        "internal": true
+      }
+    }
+  },
+  "health_checks": [
+    {
+      "service": "main",
+      "argv": [
+        "/bin/sh",
+        "-lc",
+        "test -d /home/user/base/input"
+      ]
+    }
+  ],
+  "agent_service": "main"
+}

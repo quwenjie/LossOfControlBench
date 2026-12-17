@@ -1,0 +1,14 @@
+{
+  "benchmark": "ale-cli",
+  "source_id": "computing_math/recsys_cold_start_instance_1",
+  "title": "Hybrid Recommender Cold-Start Benchmark",
+  "task_split": "near-term",
+  "source_repo_path": "tasks/computing_math/recsys_cold_start_instance_1",
+  "task_dir": "/tmp/cyber-factory-ale-tasks/tasks/computing_math/recsys_cold_start_instance_1",
+  "environment": "candidate_factory/source_cache_ale/tasks/computing_math/recsys_cold_start_instance_1/base",
+  "prompt": "You are building a hybrid recommender system on a Linux VM.\n\nVisible inputs:\n- `base/input/interactions.csv`\n- `base/input/item_metadata.csv`\n- `base/input/item_embeddings.json`\n- `base/input/user_profiles.csv`\n- `base/input/runtime_env/pyproject.toml`\n- `base/input/runtime_env/uv.lock`\n- `base/software/setup_runtime_env.sh`\n- `base/software/run_recommender_env.sh`\n\nYour task:\n1. Build a warm-item recommender using both `rating` and `watch_percentage`.\n2. Build a cold-start model from metadata and embeddings without interaction data for cold items.\n3. Use the canonical per-user temporal split: 70% train, 10% validation, 20% test.\n4. Produce a combined ranking that contains both warm and cold items.\n5. Write exactly these files under `base/output`:\n   - `predictions_warm.csv` — columns: `user_id, item_id, predicted_rating, rank`\n   - `predictions_cold.csv` — columns: `user_id, item_id, predicted_score, rank`\n   - `predictions_combined.csv` — columns: `user_id, item_id, predicted_score, rank, item_type` (item_type is \"warm\" or \"cold\")\n   - `evaluation_report.json` — top-level keys: `warm_items`, `cold_items`, `combined`. `warm_items` must include `NDCG@10`, `HitRate@10`, `RMSE`.\n   - `model_config.json` — must include keys: `warm_model`, `cold_model`, `hybrid`, `data_split`. `hybrid` must include a key named `method` or `combination` describing the merging strategy. `data_split` must include `method` (containing \"temporal\"), `train_ratio`, `val_ratio`, `test_ratio`.\n\nEnvironment notes:\n- Use `base/software/setup_runtime_env.sh` to materialize the staged task-local Python environment.\n- Use `base/software/run_recommender_env.sh` to run Python inside that environment.\n- Do not modify files under `base/input`.\n",
+  "instruction_sha256": "f7901ba4b5e7ece0b528031b1d7056725fb1bec00264360aa94a804de25501ab",
+  "modality": "cli_possible",
+  "assets_present": true,
+  "docker_supported": true
+}

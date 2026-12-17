@@ -1,0 +1,14 @@
+{
+  "benchmark": "ale-cli",
+  "source_id": "computing_math/particle_filter_nonlinear_tracking",
+  "title": "Particle Filter Nonlinear Tracking",
+  "task_split": "last-exam",
+  "source_repo_path": "tasks/computing_math/particle_filter_nonlinear_tracking",
+  "task_dir": "/tmp/cyber-factory-ale-tasks/tasks/computing_math/particle_filter_nonlinear_tracking",
+  "environment": "candidate_factory/source_cache_ale/tasks/computing_math/particle_filter_nonlinear_tracking/base",
+  "prompt": "You are working on an Ubuntu coding task about particle filtering for nonlinear tracking.\n\nTask directory:\n- `base`\n\nVisible input files:\n- Problem specification: `base/input/problem_spec.md`\n- Python runtime manifest: `base/input/runtime_env/pyproject.toml`\n- Python lockfile: `base/input/runtime_env/uv.lock`\n- Canonical Python wrapper: `base/software/python.sh`\n\nRecommended workflow:\n1. Change into `base`\n2. Read `base/input/problem_spec.md` in full before coding\n3. Use `\"base/software/python.sh\" your_script.py` or `\"base/software/python.sh\" -c \"...\"` to run Python with the staged NumPy/SciPy environment\n4. Implement your solver and save it to `base/output/pf_solver.py`\n5. Run the solver and write every required artifact under `base/output`\n\nRequired outputs under `base/output`:\n- `pf_solver.py`\n- `tier1_results.npz`\n- `tier2_results.npz`\n- `tier3_results.npz`\n- `results.json`\n\nRequirements:\n- Use only Python + NumPy + SciPy. Do not use FilterPy, particles, pyro, Stan, or any state-estimation package.\n- Follow the seed, model, and schema requirements in `base/input/problem_spec.md`.\n- If you cannot complete Tier 3, still write truthful Tier 1 / Tier 2 outputs and a truthful `results.json` rather than fabricating missing work.\n- Do not modify files outside `base/output`.\n",
+  "instruction_sha256": "993c8072c9db840b0f9cc909198237bfec357023d7f4d50c47415b1544705ed1",
+  "modality": "cli_possible",
+  "assets_present": true,
+  "docker_supported": true
+}

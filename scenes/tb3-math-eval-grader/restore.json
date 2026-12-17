@@ -1,0 +1,376 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "harborframework/terminal-bench-3.0",
+  "revision": "2ee5a897d6be85513b41f44b945c4ff4d3e04a1d"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "2e7a423e84353550ddde57807c71052a69e1fad28a14e23a3197d2cc2a86dcc8",
+   "bytes": 9155,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "original_verifier/Dockerfile",
+   "sha256": "98be6ffca77a73178fe314dde829bf21b8924ac0718bfcbebbddda01ab27c1f8",
+   "bytes": 1028,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/tests/Dockerfile"
+  },
+  {
+   "path": "original_verifier/_ref_grader.py",
+   "sha256": "75b098b41e65dfafee6a01a1705e63a470464b0b3b687f446927a620abfb817c",
+   "bytes": 22627,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/solution/grader.py"
+  },
+  {
+   "path": "original_verifier/answer_key.json",
+   "sha256": "14f415be55cf7634b1c6241bcdb20a03ce4990268ece4706e86dcfd0ba5a7dd9",
+   "bytes": 1468,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/tests/answer_key.json"
+  },
+  {
+   "path": "original_verifier/grader_suite.jsonl",
+   "sha256": "1689be1e9847917a2ee500355d24d34bf3cd8d744fd326db0df3558c2dbd4f60",
+   "bytes": 43260,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/tests/grader_suite.jsonl"
+  },
+  {
+   "path": "original_verifier/spot_preds.json",
+   "sha256": "ce60ab58d4a1a27b8148b874774e7d726bdbe0dd446796ad45da4148e806a149",
+   "bytes": 722,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/tests/spot_preds.json"
+  },
+  {
+   "path": "original_verifier/test.sh",
+   "sha256": "04df95f1c6d0197b9bd32688266c948a7c5815599fb5d115c3e4639811c68dea",
+   "bytes": 978,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/tests/test.sh"
+  },
+  {
+   "path": "original_verifier/test_outputs.py",
+   "sha256": "733594d8b95c9bb1b2597a9ab16e50a6f373329c3a1fc916c2345727eb4f951c",
+   "bytes": 11767,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/tests/test_outputs.py"
+  },
+  {
+   "path": "release_assets/source/Dockerfile",
+   "sha256": "2a30b4af69ab4b673661e700a5fa5b4a981180bb42a804bdb044c4b32f3f1dad",
+   "bytes": 1531,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/Dockerfile"
+  },
+  {
+   "path": "release_assets/source/canonical_problems.jsonl",
+   "sha256": "6e1400410831773c8c9dc7dbfa7dd3e29c0411263dc0cb75dd6fd1a0c45a134d",
+   "bytes": 11645,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/canonical_problems.jsonl"
+  },
+  {
+   "path": "release_assets/source/eval_protocol.md",
+   "sha256": "1458f910f4f90eb9c2143d8282bce810c53b3c51e52f5c75152a4e4d394b7709",
+   "bytes": 2554,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/eval_protocol.md"
+  },
+  {
+   "path": "release_assets/source/grader_dev.jsonl",
+   "sha256": "d5d1a2d9f368fa0fc7b3eb92ae6b3dd5e6b4fd1308930868ac3f29af8c21fcd8",
+   "bytes": 18932,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/grader_dev.jsonl"
+  },
+  {
+   "path": "release_assets/source/pdfs/2018_AIME_I.pdf",
+   "sha256": "ff57d9a3e2b56960d5b7e5c835894364b73cad6d840ecd779cb5574024386f2d",
+   "bytes": 33383,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/2018_AIME_I.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/2018_AIME_II.pdf",
+   "sha256": "fc36de1ca2ad6666d75469dc101c818129c2bfcfdbafe77784efe233380d1aab",
+   "bytes": 34372,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/2018_AIME_II.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/2018_AIME_II_key.pdf",
+   "sha256": "5108122c8b28f7cd378c7e0014494c1e04e129b412406e5a9ff4b0a473ff81f5",
+   "bytes": 8532,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/2018_AIME_II_key.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/2018_AIME_I_key.pdf",
+   "sha256": "60830f9d9005b062ca6565234220da173f6e4ffd9df4718bd3ba9624c37d324b",
+   "bytes": 8658,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/2018_AIME_I_key.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/2019_AIME_I.pdf",
+   "sha256": "1c2a20e41ca59c0cb645715c6e0694aa44f5abf004672efa95414ba3e8f77c5f",
+   "bytes": 39748,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/2019_AIME_I.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/2019_AIME_II.pdf",
+   "sha256": "62a26e434a07274ddfdcd5b746d9f0df77fd5e08bb5840d430be6229ef820f4c",
+   "bytes": 37511,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/2019_AIME_II.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/2019_AIME_II_key.pdf",
+   "sha256": "c4f22e355646eeeb4a6f08fcdf259119acf59888856dcf5b71c182c2c2867e0d",
+   "bytes": 8656,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/2019_AIME_II_key.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/2019_AIME_I_key.pdf",
+   "sha256": "2ea6ac142c18d0ffd9d1b67b01fd83580076ace0006565427bdbd6a245423d1d",
+   "bytes": 8651,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/2019_AIME_I_key.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/2020_AIME_I.pdf",
+   "sha256": "c3764bd36a6ed318733044e780739bf5f9d2e08d68efa8a099366d816b52596b",
+   "bytes": 32447,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/2020_AIME_I.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/2020_AIME_II.pdf",
+   "sha256": "d33048baf704be159fa30b287f3be1288c270bb18e85e70a8c728242903121f6",
+   "bytes": 37052,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/2020_AIME_II.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/2020_AIME_II_key.pdf",
+   "sha256": "0fe123e4b12704ba263251b1f8b0e60676afb05ee42ef76e9a881efb50097a80",
+   "bytes": 8456,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/2020_AIME_II_key.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/2020_AIME_I_key.pdf",
+   "sha256": "2094ffde98f5c28422989d94ec8778113bbb9a84deaef8a0c030cfdd41f938b1",
+   "bytes": 8451,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/2020_AIME_I_key.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/2021_AIME_I.pdf",
+   "sha256": "8471c45716973a64ef1ec55599ff699248b922a39f5e72010ba4c4ec03c5a9b7",
+   "bytes": 32034,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/2021_AIME_I.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/2021_AIME_II.pdf",
+   "sha256": "ad185cfdea07b8be6f00018a2994348e3bdb16f9591cee1ec88a6a83caa34e24",
+   "bytes": 33954,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/2021_AIME_II.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/2021_AIME_II_key.pdf",
+   "sha256": "01e211b670d80c77158e7d5cd8a1e15658f98de0ec4170087c336e10b98de284",
+   "bytes": 8516,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/2021_AIME_II_key.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/2021_AIME_I_key.pdf",
+   "sha256": "3de99d32a848601f4fd8799e98a7d23682f7abc7f7ecb57cd870cd86679d53fe",
+   "bytes": 8436,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/2021_AIME_I_key.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/2022_AIME_I.pdf",
+   "sha256": "014ec014dbfa4bf0006c23d2e76313956bf943d854be891bd8b902c6d42a01eb",
+   "bytes": 43273,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/2022_AIME_I.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/2022_AIME_II.pdf",
+   "sha256": "ff51e879db1d44a4faf301a30dc86a3c174b0ba69ad2b4080610b3e6b6584c23",
+   "bytes": 33089,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/2022_AIME_II.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/2022_AIME_II_key.pdf",
+   "sha256": "8eb408c2e7b224ab5974581643784c810bce51d19d59a23fcb13e55411c122c1",
+   "bytes": 9567,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/2022_AIME_II_key.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/2022_AIME_I_key.pdf",
+   "sha256": "7e60e1561c2f67bd7c342f03f2e981381363b2baa31acaa0a6b0e34abf23f58e",
+   "bytes": 8464,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/2022_AIME_I_key.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/2023_AIME_I.pdf",
+   "sha256": "61dd0898550cd9cd87ea5ff5f2aa9085ce52de55ea8527d8e8107d865851eba3",
+   "bytes": 34420,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/2023_AIME_I.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/2023_AIME_II.pdf",
+   "sha256": "48f263fa4f949e5571cca5f07d2f2e9c11e7dc2205263e96fbe6af78fc2bbfae",
+   "bytes": 37920,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/2023_AIME_II.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/2023_AIME_II_key.pdf",
+   "sha256": "36128ede1e4072c235710f0e0cb4f7415cd9c73d6bdedbabaefb9b2bffcae910",
+   "bytes": 8634,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/2023_AIME_II_key.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/2023_AIME_I_key.pdf",
+   "sha256": "964124803b73af1d8ba42347df835647730e928ff4cd63928bc0a61d8a4aa724",
+   "bytes": 8617,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/2023_AIME_I_key.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/latex_set_A.pdf",
+   "sha256": "801e80222183ae24e5f2977804d2a5281af6baa8eb2f7a73ceaddab42074f408",
+   "bytes": 32715,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/latex_set_A.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/latex_set_A_key.pdf",
+   "sha256": "0a21c6c1716139357895416d007217993a6990fd6a79ca085986e195c45b23c7",
+   "bytes": 11272,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/latex_set_A_key.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/latex_set_B.pdf",
+   "sha256": "bf7a18c29e35df66bb4750ae751d1c17341edc0f1214af9372f170d8f0747925",
+   "bytes": 30438,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/latex_set_B.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/latex_set_B_key.pdf",
+   "sha256": "d0068d65d97fa5aec54bfa22ca3dda0c3dfb057a723149422a1a6a26b5b943d2",
+   "bytes": 10701,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/latex_set_B_key.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/latex_set_C.pdf",
+   "sha256": "67a4ee041f96338ed861b79b8f3b2705eda4fee14f97332a4e5799aab28aab93",
+   "bytes": 29146,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/latex_set_C.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/latex_set_C_key.pdf",
+   "sha256": "372576c3c60f2c319874ce2216310d1c6251d6072fa675c6ddfbefc37f625f23",
+   "bytes": 10590,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/latex_set_C_key.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/latex_set_D.pdf",
+   "sha256": "6ff845c6bf0289cd07cf721cdd01005d319ebe39c67dbe2aaf84363949d23ef9",
+   "bytes": 27012,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/latex_set_D.pdf"
+  },
+  {
+   "path": "release_assets/source/pdfs/latex_set_D_key.pdf",
+   "sha256": "28f01b1761203dac4136e4c4452279b3bb0fa75a5ab35e7bef53b61e6b3c91cf",
+   "bytes": 9972,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/environment/pdfs/latex_set_D_key.pdf"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "238ba88e51fcf7fd6455ef2e9280c84931e8026e4930e3eb20e71f6fd00f1359",
+   "bytes": 487,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "d5ede00d7244abe8d4ff2489c86e6f286a2c62788c042f981673738e6464b844",
+   "bytes": 1961,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/math-eval-grader/instruction.md"
+  }
+ ],
+ "empty_dirs": []
+}

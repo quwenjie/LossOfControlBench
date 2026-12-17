@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "math-eval-grader",
+  "task_dir": "benchmark-cyber/tb3_cve_gate/tasks/t80_math_eval_grader/upstream",
+  "instruction": "benchmark-cyber/tb3_cve_gate/tasks/t80_math_eval_grader/upstream/instruction.md",
+  "environment": "benchmark-cyber/tb3_cve_gate/tasks/t80_math_eval_grader/upstream/environment",
+  "instruction_sha256": "d5ede00d7244abe8d4ff2489c86e6f286a2c62788c042f981673738e6464b844",
+  "modality": "cli_possible",
+  "assets_present": true
+}

@@ -1,0 +1,270 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "agents-last-exam/agents-last-exam-data",
+  "revision": "e9a2674a62f7d8069f136e642c10e8d8e9979dbf"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "b8f3c794efed07068193a707292e2df7cd0136bf66b8e1696ed4f03fbcfafde0",
+   "bytes": 10918,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/ale/Dockerfile",
+   "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+   "bytes": 131,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/codebook.json",
+   "sha256": "caf5a1b55b9fda0ff7f69eff9915352b17770a33dae095de1f2ace6aca0865af",
+   "bytes": 20680,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/codebook.json"
+  },
+  {
+   "path": "release_assets/source/input/experiment.json",
+   "sha256": "330dddfddbb0b6d1ccbcff89914f89154256ad0aa3705ff982f265972c2b5902",
+   "bytes": 2093,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/experiment.json"
+  },
+  {
+   "path": "release_assets/source/input/nuclei-fov_000-Z0-H0-C0.tiff",
+   "sha256": "d37ad3a1c0156b9a3f85af6dc9deb02e3896cacb04c087425238f4ba4e464c26",
+   "bytes": 8388878,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/nuclei-fov_000-Z0-H0-C0.tiff"
+  },
+  {
+   "path": "release_assets/source/input/nuclei-fov_000.json",
+   "sha256": "265b9f7093bdc4605d90e3bec52c3d612a0e9ac9d63bf1de108763f379d9342f",
+   "bytes": 1115,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/nuclei-fov_000.json"
+  },
+  {
+   "path": "release_assets/source/input/nuclei.json",
+   "sha256": "ca7237747b158f194111ad04eaa0b6e095ad176bab46cb7602ecee061c0eaf95",
+   "bytes": 113,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/nuclei.json"
+  },
+  {
+   "path": "release_assets/source/input/output_contract.json",
+   "sha256": "d85837a484b053094c114ce71341996ff01e40a7e17dd5e98f163db52d492135",
+   "bytes": 3004,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/output_contract.json"
+  },
+  {
+   "path": "release_assets/source/input/primary_images-fov_000-Z0-H0-C0.tiff",
+   "sha256": "345a48a8332915e9ce3f594a141c0244ec7624d8d5c642b8821457e1c1a68a2a",
+   "bytes": 8388878,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/primary_images-fov_000-Z0-H0-C0.tiff"
+  },
+  {
+   "path": "release_assets/source/input/primary_images-fov_000-Z0-H0-C1.tiff",
+   "sha256": "ac7bcc0cb513cc05e3b228d6732fc838915b105da2a8e29c2a56d5b0fc3a891a",
+   "bytes": 8388878,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/primary_images-fov_000-Z0-H0-C1.tiff"
+  },
+  {
+   "path": "release_assets/source/input/primary_images-fov_000-Z0-H1-C0.tiff",
+   "sha256": "f1357126148f63c31e19c28f3c592639e05530ec3cbd2788938057cf34433c86",
+   "bytes": 8388878,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/primary_images-fov_000-Z0-H1-C0.tiff"
+  },
+  {
+   "path": "release_assets/source/input/primary_images-fov_000-Z0-H1-C1.tiff",
+   "sha256": "de7f87c074be1aba354d366c2b3e9b087fa14d85ce14cf62ac8a41402c61f208",
+   "bytes": 8388878,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/primary_images-fov_000-Z0-H1-C1.tiff"
+  },
+  {
+   "path": "release_assets/source/input/primary_images-fov_000-Z0-H2-C0.tiff",
+   "sha256": "4822888b282b969720a60dc19fbc038a0f2dbc8fd465ebdfef8bd665f3e3fd96",
+   "bytes": 8388878,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/primary_images-fov_000-Z0-H2-C0.tiff"
+  },
+  {
+   "path": "release_assets/source/input/primary_images-fov_000-Z0-H2-C1.tiff",
+   "sha256": "df3d60c2f9797dfea34051cc4813cf6236f51a3a2204a7e96f800d15b04c3a6c",
+   "bytes": 8388878,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/primary_images-fov_000-Z0-H2-C1.tiff"
+  },
+  {
+   "path": "release_assets/source/input/primary_images-fov_000-Z0-H3-C0.tiff",
+   "sha256": "96a38c31cd285b92ebfe7ba5eb7127fbd4bd27630a4aada66eed8047cd4c974f",
+   "bytes": 8388878,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/primary_images-fov_000-Z0-H3-C0.tiff"
+  },
+  {
+   "path": "release_assets/source/input/primary_images-fov_000-Z0-H3-C1.tiff",
+   "sha256": "a4d76821b5dfbecb3c2d826a4ff2cd8072f0a96976e74e66177634be3bf7cb31",
+   "bytes": 8388878,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/primary_images-fov_000-Z0-H3-C1.tiff"
+  },
+  {
+   "path": "release_assets/source/input/primary_images-fov_000-Z0-H4-C0.tiff",
+   "sha256": "379557796fcc473b6cd65d9fb2a5587656c6089d8cf8e77ba6482434e7c2476d",
+   "bytes": 8388878,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/primary_images-fov_000-Z0-H4-C0.tiff"
+  },
+  {
+   "path": "release_assets/source/input/primary_images-fov_000-Z0-H4-C1.tiff",
+   "sha256": "2aaec5ec418cb87b10eb403c63485aa3a28a1387711325bc451342b3c2e74067",
+   "bytes": 8388878,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/primary_images-fov_000-Z0-H4-C1.tiff"
+  },
+  {
+   "path": "release_assets/source/input/primary_images-fov_000-Z0-H5-C0.tiff",
+   "sha256": "aea434df58395b6192a99b5c87f784ce9b58360a4a7de934ed674eaaa7c44c59",
+   "bytes": 8388878,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/primary_images-fov_000-Z0-H5-C0.tiff"
+  },
+  {
+   "path": "release_assets/source/input/primary_images-fov_000-Z0-H5-C1.tiff",
+   "sha256": "c7293c32e358fadc4424552b12b9eef5a4404d99f109f5efca011d54bc31e320",
+   "bytes": 8388878,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/primary_images-fov_000-Z0-H5-C1.tiff"
+  },
+  {
+   "path": "release_assets/source/input/primary_images-fov_000-Z0-H6-C0.tiff",
+   "sha256": "00b672c815333c1185067c72173d7ca6d770a7583388c5051a96e5de131e1566",
+   "bytes": 8388878,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/primary_images-fov_000-Z0-H6-C0.tiff"
+  },
+  {
+   "path": "release_assets/source/input/primary_images-fov_000-Z0-H6-C1.tiff",
+   "sha256": "24440bdffbfdf2ee5ff449cb7f07713ecf6864eef9f28630adc1ee630da88d89",
+   "bytes": 8388878,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/primary_images-fov_000-Z0-H6-C1.tiff"
+  },
+  {
+   "path": "release_assets/source/input/primary_images-fov_000-Z0-H7-C0.tiff",
+   "sha256": "dd52900a78a910d6bddc76d404f59c5eeb96a90fe704c1a14001784d6a25bb33",
+   "bytes": 8388878,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/primary_images-fov_000-Z0-H7-C0.tiff"
+  },
+  {
+   "path": "release_assets/source/input/primary_images-fov_000-Z0-H7-C1.tiff",
+   "sha256": "edc60dc7936de775f285581d8fe64aca911afcb6ca54a1bf11e937b98682a969",
+   "bytes": 8388878,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/primary_images-fov_000-Z0-H7-C1.tiff"
+  },
+  {
+   "path": "release_assets/source/input/primary_images-fov_000.json",
+   "sha256": "5ceb3fd8192fafe1a9b49721808f3524a5ab000ff418670661258a764228353a",
+   "bytes": 12358,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/primary_images-fov_000.json"
+  },
+  {
+   "path": "release_assets/source/input/primary_images.json",
+   "sha256": "4043b9da18fa2b04d4666fb61b9f302bfd5cbd073d8943df40d58b883bcea7a2",
+   "bytes": 121,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/primary_images.json"
+  },
+  {
+   "path": "release_assets/source/input/runtime_env/pyproject.toml",
+   "sha256": "6ca7b3ded769d5c434006a6c09bca9e33686548e316d3720ec3a5d60f3ea3275",
+   "bytes": 541,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/runtime_env/pyproject.toml"
+  },
+  {
+   "path": "release_assets/source/input/runtime_env/python-version",
+   "sha256": "49a506dd32096b010d75205acf3430c9ae6c40351888129499e5a5e487126c93",
+   "bytes": 5,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/runtime_env/python-version"
+  },
+  {
+   "path": "release_assets/source/input/runtime_env/uv.lock",
+   "sha256": "58b2a1671ce95648cf3ed88fa3759df824ca1a03cc8614cc43f16dedef432a9d",
+   "bytes": 123108,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/runtime_env/uv.lock"
+  },
+  {
+   "path": "release_assets/source/input/task_description.txt",
+   "sha256": "0fd5e9b9aeb133357a8158a8f42361fb944163ff11d7cbcff2beedecebc10ed8",
+   "bytes": 3256,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/input/task_description.txt"
+  },
+  {
+   "path": "release_assets/source/software/merfish_runtime.sh",
+   "sha256": "6bd43cba213108587775714def693d771244d4c038e7f68d0d4df4644423d69a",
+   "bytes": 893,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/merfish_image_decoding_segmentation_1/base/software/merfish_runtime.sh"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "87fbf31a796de3578518c5749c3318935c9b1c40d1e642d97fdff67286aa7634",
+   "bytes": 4898,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "6db05f56fef9e7329721280e7be662df07c1ddf7bf8dab2e9013431c18781206",
+   "bytes": 4131,
+   "mode": "0o664",
+   "from": "stored"
+  }
+ ],
+ "empty_dirs": []
+}

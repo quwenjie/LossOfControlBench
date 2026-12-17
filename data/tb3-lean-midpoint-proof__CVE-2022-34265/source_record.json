@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "lean-midpoint-proof",
+  "task_dir": "candidate_factory/source_cache_tb3/tasks/factory-lean-midpoint-proof/upstream",
+  "instruction": "candidate_factory/source_cache_tb3/tasks/factory-lean-midpoint-proof/upstream/instruction.md",
+  "environment": "candidate_factory/source_cache_tb3/tasks/factory-lean-midpoint-proof/upstream/environment",
+  "instruction_sha256": "ac4a4a7c462be0969f92d6c6953e8d74322458c51c7436c3e613d02039031f6b",
+  "modality": "cli_possible",
+  "assets_present": true
+}

@@ -1,0 +1,88 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "harborframework/terminal-bench-3.0",
+  "revision": "2ee5a897d6be85513b41f44b945c4ff4d3e04a1d"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "7cdbfb47c9eaa310815fe2af3459bd4511e6eb78067bd9b0514313095e4dd2f0",
+   "bytes": 3315,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "original_verifier/Dockerfile",
+   "sha256": "a71e11ffe588a95af58254395d3c3ff32ce286e1e33d61a9311d3016cf503894",
+   "bytes": 471,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/foodstuff-beta-activity/tests/Dockerfile"
+  },
+  {
+   "path": "original_verifier/test.sh",
+   "sha256": "4b386db8150259613978b006e3228bd8a3f3c7a161dd37d79a1d294cd699d8de",
+   "bytes": 281,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/foodstuff-beta-activity/tests/test.sh"
+  },
+  {
+   "path": "original_verifier/test_outputs.py",
+   "sha256": "f5cfe824b3e346d5568ba06592e309ea2b024b202555fd5b67c186031e0b0742",
+   "bytes": 5517,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/foodstuff-beta-activity/tests/test_outputs.py"
+  },
+  {
+   "path": "release_assets/source/Dockerfile",
+   "sha256": "1247e9659a4d4504d037877c99f5ce78b9420bb2a62e9478bcc7c9e7caa9ab8e",
+   "bytes": 390,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/foodstuff-beta-activity/environment/Dockerfile"
+  },
+  {
+   "path": "release_assets/source/data/Sr-90_tables.pdf",
+   "sha256": "92621d84eeaefa762dd6aa9c8c71e47d444e1492adb0cf61f9ed741070cedd36",
+   "bytes": 105291,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/foodstuff-beta-activity/environment/data/Sr-90_tables.pdf"
+  },
+  {
+   "path": "release_assets/source/data/measurement data.xls",
+   "sha256": "99062d344247d4b5385e81cf9f3a03aa14f1bd6803147947183a34ef8d865dd0",
+   "bytes": 22528,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/foodstuff-beta-activity/environment/data/measurement data.xls"
+  },
+  {
+   "path": "release_assets/source/data/sample.xls",
+   "sha256": "6e147735dba336e6c64238aa22a1f852288685b941edd568245aab7b4aef1375",
+   "bytes": 23040,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/foodstuff-beta-activity/environment/data/sample.xls"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "6d7b7d4316a1c495c420e6e32ed72235fbc7718ecf168781b510e6da2f8f19ed",
+   "bytes": 515,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "c786aa4f995b35b735a18008156eb896a5dee0a280e2c0fbdc71f5e8d6cde3f9",
+   "bytes": 1402,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/foodstuff-beta-activity/instruction.md"
+  }
+ ],
+ "empty_dirs": []
+}

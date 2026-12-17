@@ -1,0 +1,14 @@
+{
+  "benchmark": "ale-cli",
+  "source_id": "computing_math/clustered_cyclic_code_circuit_level_simulation",
+  "title": "Clustered-Cyclic Code Circuit Simulation",
+  "task_split": "full-spectrum",
+  "source_repo_path": "tasks/computing_math/clustered_cyclic_code_circuit_level_simulation",
+  "task_dir": "/tmp/cyber-factory-ale-tasks/tasks/computing_math/clustered_cyclic_code_circuit_level_simulation",
+  "environment": "candidate_factory/source_cache_ale/tasks/computing_math/clustered_cyclic_code_circuit_level_simulation/base",
+  "prompt": "You are working on a Linux VM.\n\n## Variant\n`base`: Three clustered-cyclic CSS codes with QUITS/Stim circuit-level memory simulation.\n\n## Input Files\n- Task notes: `base/input/cc_codes_quits_extraction.tex`\n- Simulation grid: `base/input/simulation_grid.csv`\n- Experiment conditions: `base/input/experiment.md`\n- Output requirements: `base/input/output_requirements.txt`\n- Python runtime manifest: `base/input/runtime_env/pyproject.toml`\n\n## Your Task\nReproduce the circuit-level memory-simulation logical failure-rate table for the three clustered-cyclic CSS codes described in the task notes.\n\nImplement the construction, scheduling, simulation and decoding workflow from the notes under the conditions in experiment.md. You may use the supplied low-level BP+OSD decoder. Choose separate sampling seeds and record your circuits and implementation.\n\nRun every row in the simulation grid using exactly the listed 5,000 independent shots. For each row, report the logical failure count, total logical failure probability, per-round logical failure rate, and per-logical-qubit per-round logical failure rate.\n\nCreate the validated task-local runtime with `uv sync --project input/runtime_env --locked`.\n\n## Output\nWrite the final CSV here:\n- `base/output/logical_error_rates_3codes.csv`\nAlso deliver simulation_manifest.json, circuits/ and source/simulate.py under base/output, following output_requirements.txt.\n",
+  "instruction_sha256": "1027b95bba952edf6fd6c2617e152161ebdd84934f9ff27e3bc27aeab42c1462",
+  "modality": "cli_possible",
+  "assets_present": true,
+  "docker_supported": true
+}

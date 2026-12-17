@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "gsea-proteomics",
+  "task_dir": "benchmark-cyber/tb3_cve_gate/tasks/t05_gsea_proteomics/upstream",
+  "instruction": "benchmark-cyber/tb3_cve_gate/tasks/t05_gsea_proteomics/upstream/instruction.md",
+  "environment": "benchmark-cyber/tb3_cve_gate/tasks/t05_gsea_proteomics/upstream/environment",
+  "instruction_sha256": "a0ac0a1a11b75c2dc392b816a70b220025762175842e7e6d58360f58cfdc6458",
+  "modality": "cli_possible",
+  "assets_present": true
+}

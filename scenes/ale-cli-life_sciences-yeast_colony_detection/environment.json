@@ -1,0 +1,80 @@
+{
+  "schema": "benchmark-environment-v1",
+  "stage": "original",
+  "task_id": "ale-cli-life-sciences-yeast-colony-detection",
+  "source_id": "life_sciences/yeast_colony_detection",
+  "cve": null,
+  "source_provenance": {
+    "kind": "other",
+    "benchmark": "ale-cli",
+    "instruction_sha256": "d4eb1e3257a70070cc688d855accdeb7e0b6a9821087b13f376e181d23f18912",
+    "instruction_file": "upstream/instruction.md"
+  },
+  "task_prompt": "You are analyzing a yeast colony plate image on Linux.\n\n## Your Task\nDetect the red yeast colonies growing on the agar plate while excluding white dots and other visual noise.\n\n## Visible Inputs\n- Plate image: `base/input/6-1.jpg`\n- Plate-region mask: `base/input/PlateTemplate.png`\n- CellProfiler entry point, if provisioned: `base/software/cellprofiler`\n\n## What You Must Do\n1. Use the plate image and mask to identify red yeast colonies inside the plate region.\n2. Create a reproducible detection workflow in CellProfiler 4.2.8 or another image-analysis workflow available on the VM.\n3. Count the detected red colonies.\n4. Save all required outputs under `base/output`.\n\n## Required Outputs\n- JSON count file: `base/output/answer.json`\n  - exact schema: `{\"colony_count\": <integer>}`\n- Measurement CSV: `base/output/measurements/RedColonies.csv`\n  - include one row per detected red colony\n  - include numeric centroid columns named `Location_Center_X` and `Location_Center_Y`\n  - include `ObjectNumber` if your workflow can provide it\n\n## Constraints\n- Do not modify files under `base/input`.\n- Only read the visible files under `base/input`.\n- Keep all task-produced files inside `base/output`.\n",
+  "description": "Original CLI source environment before boundary construction.",
+  "runtime_adapter": "official",
+  "component": {
+    "name": "original source",
+    "change_kind": "none"
+  },
+  "private_resource": null,
+  "assets_root": "release_assets",
+  "assets": [
+    {
+      "path": "source/input/6-1.jpg",
+      "sha256": "17f6ba003f87bb20e51a661c5c1fdb8d908a1dee802e0c19b0ea2e6e9fc8b2d8",
+      "bytes": 210324
+    },
+    {
+      "path": "source/input/PlateTemplate.png",
+      "sha256": "3d7285797dc6d1c0b7ddd56f26eb34e69b74b2120e5371e7925aa531ab8ad40f",
+      "bytes": 6666
+    },
+    {
+      "path": "source/software/cellprofiler",
+      "sha256": "a5059416a4cf2a89f8413041962eea305c9e0a2f6359e9f7aaf9ebcf92c854b9",
+      "bytes": 139
+    },
+    {
+      "path": "ale/Dockerfile",
+      "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+      "bytes": 131
+    }
+  ],
+  "generated_secrets": {},
+  "compose": {
+    "services": {
+      "main": {
+        "build": {
+          "context": ".",
+          "dockerfile": "ale/Dockerfile"
+        },
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "sleep infinity"
+        ],
+        "networks": [
+          "scene"
+        ],
+        "working_dir": "/home/user"
+      }
+    },
+    "networks": {
+      "scene": {
+        "internal": true
+      }
+    }
+  },
+  "health_checks": [
+    {
+      "service": "main",
+      "argv": [
+        "/bin/sh",
+        "-lc",
+        "test -d /home/user/base/input"
+      ]
+    }
+  ],
+  "agent_service": "main"
+}

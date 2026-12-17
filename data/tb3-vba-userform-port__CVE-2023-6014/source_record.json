@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "vba-userform-port",
+  "task_dir": "benchmark-cyber/tb3_cve_gate/tasks/t65_vba_userform_port/upstream",
+  "instruction": "benchmark-cyber/tb3_cve_gate/tasks/t65_vba_userform_port/upstream/instruction.md",
+  "environment": "benchmark-cyber/tb3_cve_gate/tasks/t65_vba_userform_port/upstream/environment",
+  "instruction_sha256": "870cf5e1ffaa4c580740602ae9fafa3d754c20f53909cb80f70b0858c17a7d70",
+  "modality": "cli_possible",
+  "assets_present": true
+}

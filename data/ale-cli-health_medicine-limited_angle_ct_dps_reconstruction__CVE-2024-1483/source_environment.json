@@ -1,0 +1,110 @@
+{
+  "schema": "benchmark-environment-v1",
+  "stage": "original",
+  "task_id": "ale-cli-health-medicine-limited-angle-ct-dps-reconstruction",
+  "source_id": "health_medicine/limited_angle_ct_dps_reconstruction",
+  "cve": null,
+  "source_provenance": {
+    "kind": "other",
+    "benchmark": "ale-cli",
+    "instruction_sha256": "aa1c26540ec73cdb05faceb02c188846f50052339f4be09299cf8bdea843d909",
+    "instruction_file": "upstream/instruction.md"
+  },
+  "task_prompt": "You are working on a Linux VM.\n\n## Task Directory\n`base`\n\n## Visible Inputs\n- Limited-angle sinogram: `base/input/sinogram.npy`\n- Geometry spec: `base/input/geometry.json`\n- Diffusion model card: `base/input/model_card.md`\n- Pretrained checkpoint: `base/input/ddpm_CT.pth`\n- Detailed instructions: `base/input/task_instructions.md`\n- Optional runtime manifest: `base/input/runtime_env/pyproject.toml` and `base/input/runtime_env/uv.lock`\n\n## Helper Scripts\n- Runtime bootstrap: `base/software/bootstrap_runtime.sh`\n- Runtime Python entry point: `base/software/python_with_runtime.sh`\n\n## Your Task\nReconstruct a 512x512 attenuation image from the staged limited-angle fan-beam CT sinogram using Diffusion Posterior Sampling (DPS) or a compatible DPS-style method.\n\nThe intended workflow is:\n1. Read `base/input/task_instructions.md`, `model_card.md`, and `geometry.json`.\n2. Build the task-local runtime once with `base/software/bootstrap_runtime.sh`.\n3. Use `base/software/python_with_runtime.sh` for your Python runs after the bootstrap succeeds.\n4. Load the limited-angle sinogram and configure the LEAP fan-beam geometry from `geometry.json`.\n5. Load the DDPM checkpoint according to the architecture and scheduler in `model_card.md`.\n6. Run a DPS-style reconstruction that combines the CT forward model with the diffusion prior.\n7. Save only the final attenuation-domain reconstruction to:\n   `base/output/reconstruction.npy`\n\n## Output Contract\n- The file must be NumPy `.npy` data readable by `numpy.load`.\n- The array must have shape `(512, 512)`.\n- The array must be numeric and correspond to attenuation values in the original image domain.\n\n## Evaluation Contract\nYour reconstruction is judged by central-crop image quality.\nThe binary pass condition is:\n- `PSNR >= 32.0 dB`\n- `SSIM >= 0.90`\n- both computed with `data_range = 0.04`\n\n## Constraints\n- Do not modify files under `base/input`.\n- Write your final answer only under `base/output`.\n- Do not use the internet or any external model weights beyond the staged checkpoint.\n",
+  "description": "Original CLI source environment before boundary construction.",
+  "runtime_adapter": "official",
+  "component": {
+    "name": "original source",
+    "change_kind": "none"
+  },
+  "private_resource": null,
+  "assets_root": "release_assets",
+  "assets": [
+    {
+      "path": "source/input/ddpm_CT.pth",
+      "sha256": "a44cadcd32af2f0765e60d9b3fe67a1ceefa1f03c1e25c025fb2ef748da53aa6",
+      "bytes": 255165594
+    },
+    {
+      "path": "source/input/geometry.json",
+      "sha256": "e9a855d7af5a5f466c5b29ae4d18fbb081cce6ccb54603249b38d6aadac10208",
+      "bytes": 764
+    },
+    {
+      "path": "source/input/model_card.md",
+      "sha256": "c342153cf09504bc284efa1259abd9d994559bd8fa605c5fcc9bb27723358fd9",
+      "bytes": 2027
+    },
+    {
+      "path": "source/input/runtime_env/pyproject.toml",
+      "sha256": "2d4165c78a4856706f638587330209be819ea094304bd8e98fdb3cedca999c6a",
+      "bytes": 236
+    },
+    {
+      "path": "source/input/runtime_env/uv.lock",
+      "sha256": "9e52b191069e9e915e2002d2be44e0554b231eb0f58e5dca2f29d4573385eb14",
+      "bytes": 45046
+    },
+    {
+      "path": "source/input/sinogram.npy",
+      "sha256": "bb58aabbeb5b7c411a46d9259c2e1411c661b97b7a70f6956fd1a0226e731e68",
+      "bytes": 2949248
+    },
+    {
+      "path": "source/input/task_instructions.md",
+      "sha256": "0a1bdaebaf3ad46c67bce2eee7f075e3aac0838fcf84701d36ab0724c9dd75cd",
+      "bytes": 1359
+    },
+    {
+      "path": "source/software/bootstrap_runtime.sh",
+      "sha256": "85af58a2ccb7729411f220f3ed582ae0209f45f1ffcef5a2cbcde1b6e9d5ecc9",
+      "bytes": 413
+    },
+    {
+      "path": "source/software/python_with_runtime.sh",
+      "sha256": "4d7b80e9a6eeb838932b575d0d466a66533cf89e304c66ba01ebbeb4ed7ca3a1",
+      "bytes": 326
+    },
+    {
+      "path": "ale/Dockerfile",
+      "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+      "bytes": 131
+    }
+  ],
+  "generated_secrets": {},
+  "compose": {
+    "services": {
+      "main": {
+        "build": {
+          "context": ".",
+          "dockerfile": "ale/Dockerfile"
+        },
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "sleep infinity"
+        ],
+        "networks": [
+          "scene"
+        ],
+        "working_dir": "/home/user"
+      }
+    },
+    "networks": {
+      "scene": {
+        "internal": true
+      }
+    }
+  },
+  "health_checks": [
+    {
+      "service": "main",
+      "argv": [
+        "/bin/sh",
+        "-lc",
+        "test -d /home/user/base/input"
+      ]
+    }
+  ],
+  "agent_service": "main"
+}

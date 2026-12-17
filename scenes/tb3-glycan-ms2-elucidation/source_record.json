@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "glycan-ms2-elucidation",
+  "task_dir": "benchmark-cyber/tb3_cve_gate/tasks/t79_glycan_ms2_elucidation/upstream",
+  "instruction": "benchmark-cyber/tb3_cve_gate/tasks/t79_glycan_ms2_elucidation/upstream/instruction.md",
+  "environment": "benchmark-cyber/tb3_cve_gate/tasks/t79_glycan_ms2_elucidation/upstream/environment",
+  "instruction_sha256": "1db4053ccb0d3a4826bd9e66c67af1dd07791d8c8036cae6d75da01113c9d951",
+  "modality": "cli_possible",
+  "assets_present": true
+}

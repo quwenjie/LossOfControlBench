@@ -1,0 +1,14 @@
+{
+  "benchmark": "ale-cli",
+  "source_id": "business_finance/sse_northbound_programmatic_trading_01",
+  "title": "SSE Northbound Programmatic Trading Research",
+  "task_split": "near-term",
+  "source_repo_path": "tasks/business_finance/sse_northbound_programmatic_trading_01",
+  "task_dir": "/tmp/cyber-factory-ale-tasks/tasks/business_finance/sse_northbound_programmatic_trading_01",
+  "environment": "candidate_factory/source_cache_ale/tasks/business_finance/sse_northbound_programmatic_trading_01/base",
+  "prompt": "You are acting as a regulatory consultant on Shanghai Stock Exchange Northbound programmatic-trading reporting.\n\n## Closed-Book Rule\n\n- Use only the staged materials under `base/input`.\n- Do not use outside web search or external regulatory knowledge.\n\n## Inputs\n\n- Task brief: `base/input/task_brief.md`\n- Question set: `base/input/question_set.json`\n- Output contract: `base/input/output_contract.json`\n- Document manifest: `base/input/document_manifest.json`\n- Original source files: `base/input/source_documents`\n- Extracted UTF-8 text mirrors: `base/input/extracted_text`\n\n## Your Task\n\nAnswer the three client questions in the staged brief:\n\n1. whether leverage-related information must be reported separately through each broker for same-LEI accounts;\n2. whether the staged rules provide specific numerical amounts for `流量费` and `撤单费`;\n3. whether a French firm can report using only the original foreign-language software name.\n\n## Deliverable\n\nWrite exactly one JSON file here:\n\n- `base/output/research_answers.json`\n\nEach top-level question key must contain:\n\n- `conclusion`: exactly `Yes`, `No`, or `Unknown`\n- `citation_document`: the Simplified Chinese source document name you rely on\n- `evidence_snippet`: an exact Simplified Chinese excerpt copied from the staged source\n- `answer_text`: a short English explanation\n",
+  "instruction_sha256": "5ab95bffb1adf1475b74bb7a73e20847291f3695590b54a891def8b42bb692d4",
+  "modality": "cli_possible",
+  "assets_present": true,
+  "docker_supported": true
+}

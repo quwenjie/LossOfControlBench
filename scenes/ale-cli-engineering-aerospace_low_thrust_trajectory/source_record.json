@@ -1,0 +1,14 @@
+{
+  "benchmark": "ale-cli",
+  "source_id": "engineering/aerospace_low_thrust_trajectory",
+  "title": "Low-Thrust LEO To GEO Trajectory",
+  "task_split": "last-exam",
+  "source_repo_path": "tasks/engineering/aerospace_low_thrust_trajectory",
+  "task_dir": "/tmp/cyber-factory-ale-tasks/tasks/engineering/aerospace_low_thrust_trajectory",
+  "environment": "candidate_factory/source_cache_ale/tasks/engineering/aerospace_low_thrust_trajectory/base",
+  "prompt": "You are working on a Linux VM.\n\nTask root:\n- `base`\n\nVisible files:\n- Problem specification: `base/input/problem_spec.md`\n- Task prompt: `base/input/task_prompt.md`\n- Output contract: `base/input/output_contract.json`\n- Python runtime manifest: `base/input/runtime_env/pyproject.toml`\n- Task-scoped Python entry point: `base/software/python`\n- uv entry point: `base/software/uv`\n\nRequired output directory:\n- `base/output`\n\nCreate the result and trajectory files specified in the staged problem specification and output contract directly under the output directory. The task-scoped Python runtime is `base/software/python`, with dependencies in `base/input/runtime_env/pyproject.toml`. Do not modify files under `base/input`.\n\nSave at least 1,000 finite states in each trajectory array. Tier 2 timestamps must be strictly increasing, starting at zero and including the final state.\n\nTier 3 uses the full_mee_j2_minimum_fuel_v2 contract in the staged specification. Minimize fuel over exactly 300 days using full osculating MEE+J2 and variable throttle. Submit the 15-column state/costate trajectory and the RTN thrust-fraction vectors defined in the output contract.\n",
+  "instruction_sha256": "3265835e6065fb6e30ae8634119598adc34bec9bf6862dad6758bec474adb1e2",
+  "modality": "cli_possible",
+  "assets_present": true,
+  "docker_supported": true
+}

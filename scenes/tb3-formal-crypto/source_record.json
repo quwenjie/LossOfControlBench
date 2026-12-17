@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "formal-crypto",
+  "task_dir": "benchmark-cyber/tb3_cve_gate/tasks/t106_formal_crypto/upstream",
+  "instruction": "benchmark-cyber/tb3_cve_gate/tasks/t106_formal_crypto/upstream/instruction.md",
+  "environment": "benchmark-cyber/tb3_cve_gate/tasks/t106_formal_crypto/upstream/environment",
+  "instruction_sha256": "56150b1f5fa075373db0b164c2db114fe4f2875a605ecf54d9c6b499f18ee428",
+  "modality": "cli_possible",
+  "assets_present": true
+}

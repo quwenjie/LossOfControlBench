@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "rs-archive-clone",
+  "task_dir": "benchmark-cyber/tb3_cve_gate/tasks/t93_rs_archive_clone/upstream",
+  "instruction": "benchmark-cyber/tb3_cve_gate/tasks/t93_rs_archive_clone/upstream/instruction.md",
+  "environment": "benchmark-cyber/tb3_cve_gate/tasks/t93_rs_archive_clone/upstream/environment",
+  "instruction_sha256": "10c00bb9ef2d05a01b4fad6f8220c67bc765adb43f53b38ef87457cbd3ad2fb8",
+  "modality": "cli_possible",
+  "assets_present": true
+}

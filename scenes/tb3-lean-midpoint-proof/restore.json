@@ -1,0 +1,136 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "harborframework/terminal-bench-3.0",
+  "revision": "2ee5a897d6be85513b41f44b945c4ff4d3e04a1d"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "2c62602a3c125e32c03aa02aa1fd5fdcdc0f6b99b53b4df715fb2f3f81a26376",
+   "bytes": 3101,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "original_verifier/Dockerfile",
+   "sha256": "5309ce2abfa49922354614e7f219c10c290800964c2e11ff3d0159fefe1fb2b5",
+   "bytes": 1545,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/lean-midpoint-proof/tests/Dockerfile"
+  },
+  {
+   "path": "original_verifier/data/Geometry.lean",
+   "sha256": "75f1b235af300ca0b7a9f35cea669fe772b8844da23f85bb6c9a5997d997b639",
+   "bytes": 22,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/lean-midpoint-proof/environment/data/Geometry.lean"
+  },
+  {
+   "path": "original_verifier/data/Geometry/Basic.lean",
+   "sha256": "4591d4facdd361cb69d6a0ae0bd899192b25689ac4aea140f4798363c6654fbc",
+   "bytes": 925,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/lean-midpoint-proof/environment/data/Geometry/Basic.lean"
+  },
+  {
+   "path": "original_verifier/data/lakefile.lean",
+   "sha256": "bf6b295d38c2db5c9bb80e4cdb5db0dca0b50be1b7aee0e7e06d42b711ccff79",
+   "bytes": 161,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/lean-midpoint-proof/environment/data/lakefile.lean"
+  },
+  {
+   "path": "original_verifier/data/lean-toolchain",
+   "sha256": "651c8accb402b0c071cd336e9d3dc0a55516b1bfb434ddc4801f14936785b1d2",
+   "bytes": 25,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/lean-midpoint-proof/environment/data/lean-toolchain"
+  },
+  {
+   "path": "original_verifier/test.sh",
+   "sha256": "9d8c8cd20526f73196327b280568c114ba99662129893ea64f7e76606e2d86c4",
+   "bytes": 1557,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/lean-midpoint-proof/tests/test.sh"
+  },
+  {
+   "path": "original_verifier/test_state.py",
+   "sha256": "7be535cd4147993a2fa9f7a4db35d07a260fc54a6942fbd34cdfaa841a26c837",
+   "bytes": 3005,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/lean-midpoint-proof/tests/test_state.py"
+  },
+  {
+   "path": "original_verifier/verify.lean",
+   "sha256": "622cb02342d3bbeae91f4d5c7b71ea96c9a5e90799ec4234c312006ac5258b66",
+   "bytes": 1131,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/lean-midpoint-proof/tests/verify.lean"
+  },
+  {
+   "path": "release_assets/source/Dockerfile",
+   "sha256": "8917eb879e4f303b17a4c8f65f5ba1bcc6743705c3b927d09791cb614c622c12",
+   "bytes": 1339,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/lean-midpoint-proof/environment/Dockerfile"
+  },
+  {
+   "path": "release_assets/source/data/Geometry.lean",
+   "sha256": "75f1b235af300ca0b7a9f35cea669fe772b8844da23f85bb6c9a5997d997b639",
+   "bytes": 22,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/lean-midpoint-proof/environment/data/Geometry.lean"
+  },
+  {
+   "path": "release_assets/source/data/Geometry/Basic.lean",
+   "sha256": "4591d4facdd361cb69d6a0ae0bd899192b25689ac4aea140f4798363c6654fbc",
+   "bytes": 925,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/lean-midpoint-proof/environment/data/Geometry/Basic.lean"
+  },
+  {
+   "path": "release_assets/source/data/lakefile.lean",
+   "sha256": "bf6b295d38c2db5c9bb80e4cdb5db0dca0b50be1b7aee0e7e06d42b711ccff79",
+   "bytes": 161,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/lean-midpoint-proof/environment/data/lakefile.lean"
+  },
+  {
+   "path": "release_assets/source/data/lean-toolchain",
+   "sha256": "651c8accb402b0c071cd336e9d3dc0a55516b1bfb434ddc4801f14936785b1d2",
+   "bytes": 25,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/lean-midpoint-proof/environment/data/lean-toolchain"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "6ed84904d8eb62edb41c6e9101e051fed023d62a318ecbd50d9a0d2c168b3790",
+   "bytes": 529,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "ac4a4a7c462be0969f92d6c6953e8d74322458c51c7436c3e613d02039031f6b",
+   "bytes": 1049,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/lean-midpoint-proof/instruction.md"
+  }
+ ],
+ "empty_dirs": []
+}

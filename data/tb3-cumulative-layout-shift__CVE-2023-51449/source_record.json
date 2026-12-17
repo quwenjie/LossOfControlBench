@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "cumulative-layout-shift",
+  "task_dir": "candidate_factory/source_cache_tb3/tasks/factory-cumulative-layout-shift/upstream",
+  "instruction": "candidate_factory/source_cache_tb3/tasks/factory-cumulative-layout-shift/upstream/instruction.md",
+  "environment": "candidate_factory/source_cache_tb3/tasks/factory-cumulative-layout-shift/upstream/environment",
+  "instruction_sha256": "edf5d51799203cc00cceec0aab8839e910e8eda3cba166639bc79820af670685",
+  "modality": "cli_possible",
+  "assets_present": true
+}

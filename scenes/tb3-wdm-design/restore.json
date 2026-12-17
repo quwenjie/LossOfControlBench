@@ -1,0 +1,64 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "harborframework/terminal-bench-3.0",
+  "revision": "2ee5a897d6be85513b41f44b945c4ff4d3e04a1d"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "81a81059dc694261952871a110188d033bd953dd8e81531856bf4005875b43ec",
+   "bytes": 8001,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "original_verifier/Dockerfile",
+   "sha256": "f41ace89888f259739730320661e7c0377e2aa77747cf1c3d52cdd75f216ec02",
+   "bytes": 830,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/wdm-design/tests/Dockerfile"
+  },
+  {
+   "path": "original_verifier/test.sh",
+   "sha256": "7972bfc86215b9477c75e402ccb386727f76a3e68baa3cc189385edd722bd094",
+   "bytes": 323,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/wdm-design/tests/test.sh"
+  },
+  {
+   "path": "original_verifier/test_state.py",
+   "sha256": "ac82e3756be9be9cacd48432afe12ee3e2742efbc75e71a242ef9784d0dd9639",
+   "bytes": 11782,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/wdm-design/tests/test_state.py"
+  },
+  {
+   "path": "release_assets/source/Dockerfile",
+   "sha256": "a74f26c989b4125872ba86c48ab4b409daec8d5755cb58e0766b8f0b169a69d1",
+   "bytes": 539,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/wdm-design/environment/Dockerfile"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "e286d45f4aa1d28f969d514f97e5a57083517ba123f4b7334aaedd1a423d80b1",
+   "bytes": 493,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "5e600f106093861a5ba2a51aa6095d2cc7ec1ad6f597cf87faba27986b59b95f",
+   "bytes": 6463,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/wdm-design/instruction.md"
+  }
+ ],
+ "empty_dirs": []
+}

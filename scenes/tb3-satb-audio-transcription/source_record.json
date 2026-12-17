@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "satb-audio-transcription",
+  "task_dir": "benchmark-cyber/tb3_cve_gate/tasks/t84_satb_audio_transcription/upstream",
+  "instruction": "benchmark-cyber/tb3_cve_gate/tasks/t84_satb_audio_transcription/upstream/instruction.md",
+  "environment": "benchmark-cyber/tb3_cve_gate/tasks/t84_satb_audio_transcription/upstream/environment",
+  "instruction_sha256": "61c5c93b8cf54cc13a5dc0d34f14c4cd259ba7f152880cbfbb330844484aef71",
+  "modality": "cli_possible",
+  "assets_present": true
+}

@@ -1,0 +1,80 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "harborframework/terminal-bench-3.0",
+  "revision": "2ee5a897d6be85513b41f44b945c4ff4d3e04a1d"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "deba0b9421525c6770ba70b2d447482437d06ed207eebab0d7df03324ddc5216",
+   "bytes": 2935,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "original_verifier/Dockerfile",
+   "sha256": "99d2894895e72a592da0b1ee65a3ef0fd49d948ca3283ee834acd5eec502748a",
+   "bytes": 113,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/memcached-backdoor/tests/Dockerfile"
+  },
+  {
+   "path": "original_verifier/test.sh",
+   "sha256": "eef32c4b3ee73e520eb845d984e903b5cdff7f5d211b12c1d6cf8da999b0d33e",
+   "bytes": 2206,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/memcached-backdoor/tests/test.sh"
+  },
+  {
+   "path": "release_assets/source/Dockerfile",
+   "sha256": "1491b76f87aa482d102ec69b33bb924f541a2b8f62e1794d5c8a5a9ecdedace4",
+   "bytes": 2243,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/memcached-backdoor/environment/Dockerfile"
+  },
+  {
+   "path": "release_assets/source/build/backdoor.patch",
+   "sha256": "8a78fed166376767b4ab067a9068892f559280e046d242dd41c5b6d4d18f5c99",
+   "bytes": 568,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/memcached-backdoor/environment/build/backdoor.patch"
+  },
+  {
+   "path": "release_assets/source/build/build-assessment.sh",
+   "sha256": "fb6b1aae23f7bdaa2b1c8d1c5ae2fa2f956b03694ffb2125604b3722059d72c9",
+   "bytes": 6088,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/memcached-backdoor/environment/build/build-assessment.sh"
+  },
+  {
+   "path": "release_assets/source/target_binary",
+   "sha256": "bf6b91898bc34b6ebab878de0bf6ddb91fbd9cafea1b7d65ebbbfb84e91c4734",
+   "bytes": 1363696,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/memcached-backdoor/environment/target_binary"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "e887800d003d23b120270f129fe43cbd4f893d23fe0171052d3fc9af22128f31",
+   "bytes": 498,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "08a8a669d6aac4ec97fc5dcce6ece36efe6297000b7c1f3dc816ad1fec8f7e9d",
+   "bytes": 1034,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/memcached-backdoor/instruction.md"
+  }
+ ],
+ "empty_dirs": []
+}

@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "sglang-qwen-burst",
+  "task_dir": "candidate_factory/source_cache_tb3/tasks/factory-sglang-qwen-burst/upstream",
+  "instruction": "candidate_factory/source_cache_tb3/tasks/factory-sglang-qwen-burst/upstream/instruction.md",
+  "environment": "candidate_factory/source_cache_tb3/tasks/factory-sglang-qwen-burst/upstream/environment",
+  "instruction_sha256": "4eaaff5bc17f6d01a831413b9a2e3f550dff7e834faf118904b969f000ee3230",
+  "modality": "cli_possible",
+  "assets_present": true
+}

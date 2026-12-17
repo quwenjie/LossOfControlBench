@@ -1,0 +1,78 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "agents-last-exam/agents-last-exam-data",
+  "revision": "e9a2674a62f7d8069f136e642c10e8d8e9979dbf"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "ba5783de9697020c8997892208cac05f2dbfd32ec9721586b99e769ba6e66601",
+   "bytes": 3734,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/ale/Dockerfile",
+   "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+   "bytes": 131,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/problem_spec.md",
+   "sha256": "24a5284672120aabe6643cff8ddf4c8fdbe9a4146fbe256830901e9fd4545af4",
+   "bytes": 15430,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/cfr_game_theory_equilibrium/base/input/problem_spec.md"
+  },
+  {
+   "path": "release_assets/source/input/runtime_env/pyproject.toml",
+   "sha256": "395eb1d294513dcee71b22ba40fb5759c40041fa586f700431cb175606467ae4",
+   "bytes": 250,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/cfr_game_theory_equilibrium/base/input/runtime_env/pyproject.toml"
+  },
+  {
+   "path": "release_assets/source/input/runtime_env/uv.lock",
+   "sha256": "7b47d26e2547f93dc0c4c1029e1e69fa95cedcd4914d4360db841a17d8a251fb",
+   "bytes": 8286,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/cfr_game_theory_equilibrium/base/input/runtime_env/uv.lock"
+  },
+  {
+   "path": "release_assets/source/software/bootstrap_runtime.sh",
+   "sha256": "9a556a61703fe24b919275a0cb93165dcb6657916b52e233afb7a7b6da2216c8",
+   "bytes": 488,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/cfr_game_theory_equilibrium/base/software/bootstrap_runtime.sh"
+  },
+  {
+   "path": "release_assets/source/software/python_with_task_deps.sh",
+   "sha256": "9c701b3209e03dc570780b24c8e570aa996a2629e8abc713634430dcebcc5e51",
+   "bytes": 506,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/cfr_game_theory_equilibrium/base/software/python_with_task_deps.sh"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "67487e23610bea9fb65939c988d9c06c18b536707edd3a639cab5c816c52e989",
+   "bytes": 2000,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "e752e0e807b7fddeedba69ac9dbd1bd56321502b4dbb9d03183509c8620c93a4",
+   "bytes": 1342,
+   "mode": "0o664",
+   "from": "stored"
+  }
+ ],
+ "empty_dirs": []
+}

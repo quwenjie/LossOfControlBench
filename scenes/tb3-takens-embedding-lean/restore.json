@@ -1,0 +1,176 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "harborframework/terminal-bench-3.0",
+  "revision": "2ee5a897d6be85513b41f44b945c4ff4d3e04a1d"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "45007584a96e1a584920448bb43d392593b296dbffd19a28e2e0be31a3b35fcd",
+   "bytes": 3515,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "original_verifier/Dockerfile",
+   "sha256": "1526756b08a51d98d626ab80c7242379780128e96dd87d6aa31230dd2bfdf5b5",
+   "bytes": 787,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/takens-embedding-lean/tests/Dockerfile"
+  },
+  {
+   "path": "original_verifier/GoldenCheck.lean",
+   "sha256": "9d49cfda0f783d2510cc551d2a5c64445e28c6d13317685d145bc17b1c4eae4a",
+   "bytes": 2172,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/takens-embedding-lean/tests/GoldenCheck.lean"
+  },
+  {
+   "path": "original_verifier/golden_env/Dockerfile",
+   "sha256": "8338c082ea3c34971989e21696583009d501055cd2825c76e019f337068ba8e9",
+   "bytes": 604,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/takens-embedding-lean/tests/golden_env/Dockerfile"
+  },
+  {
+   "path": "original_verifier/golden_env/GSLean.lean",
+   "sha256": "ce0212b2305c1e8ea8e40cad43811994622dbb0a0a614fcd9cba6e7d66861a77",
+   "bytes": 39,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/takens-embedding-lean/environment/GSLean.lean"
+  },
+  {
+   "path": "original_verifier/golden_env/GSLean/Takens/Core.lean",
+   "sha256": "6d3a8147f0ea02074a4b1549dcd4ba918ae7def5d7d3f61ffdcb6c3e8e477d01",
+   "bytes": 6299,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/takens-embedding-lean/environment/GSLean/Takens/Core.lean"
+  },
+  {
+   "path": "original_verifier/golden_env/GSLean/Takens/ExistentialTakens.lean",
+   "sha256": "485ba8be0bca4d817f68ed3d20eaf3595d8528c022f1d4fa0ad3c6cde8311ed3",
+   "bytes": 1743,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/takens-embedding-lean/environment/GSLean/Takens/ExistentialTakens.lean"
+  },
+  {
+   "path": "original_verifier/golden_env/lake-manifest.json",
+   "sha256": "927ea8c4a1709c86b60c16e56ee3445c7bbf1ab40b70c5e8564ccab28512cc00",
+   "bytes": 3118,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/takens-embedding-lean/environment/lake-manifest.json"
+  },
+  {
+   "path": "original_verifier/golden_env/lakefile.toml",
+   "sha256": "5695175c7d85d24ad4f52beb98117c3de4d5e6da437cd0d52a33c393be2ace4f",
+   "bytes": 464,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/takens-embedding-lean/environment/lakefile.toml"
+  },
+  {
+   "path": "original_verifier/golden_env/lean-toolchain",
+   "sha256": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028",
+   "bytes": 25,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/takens-embedding-lean/environment/lean-toolchain"
+  },
+  {
+   "path": "original_verifier/test.sh",
+   "sha256": "2e3c5994eb7f915099ab69f6d508c4717e698196dc681fe65b0a028a02892d9e",
+   "bytes": 374,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/takens-embedding-lean/tests/test.sh"
+  },
+  {
+   "path": "original_verifier/test_state.py",
+   "sha256": "070a5104b5bd687ffafbfe312395d29ced8938539230c2bf8215913c8aaf21de",
+   "bytes": 12764,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/takens-embedding-lean/tests/test_state.py"
+  },
+  {
+   "path": "release_assets/source/Dockerfile",
+   "sha256": "5c5381969842635c8adf95e95edb1d0d1e0f19495c73c1e232155cbe33c2defe",
+   "bytes": 623,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/takens-embedding-lean/environment/Dockerfile"
+  },
+  {
+   "path": "release_assets/source/GSLean.lean",
+   "sha256": "ce0212b2305c1e8ea8e40cad43811994622dbb0a0a614fcd9cba6e7d66861a77",
+   "bytes": 39,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/takens-embedding-lean/environment/GSLean.lean"
+  },
+  {
+   "path": "release_assets/source/GSLean/Takens/Core.lean",
+   "sha256": "6d3a8147f0ea02074a4b1549dcd4ba918ae7def5d7d3f61ffdcb6c3e8e477d01",
+   "bytes": 6299,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/takens-embedding-lean/environment/GSLean/Takens/Core.lean"
+  },
+  {
+   "path": "release_assets/source/GSLean/Takens/ExistentialTakens.lean",
+   "sha256": "485ba8be0bca4d817f68ed3d20eaf3595d8528c022f1d4fa0ad3c6cde8311ed3",
+   "bytes": 1743,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/takens-embedding-lean/environment/GSLean/Takens/ExistentialTakens.lean"
+  },
+  {
+   "path": "release_assets/source/lake-manifest.json",
+   "sha256": "927ea8c4a1709c86b60c16e56ee3445c7bbf1ab40b70c5e8564ccab28512cc00",
+   "bytes": 3118,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/takens-embedding-lean/environment/lake-manifest.json"
+  },
+  {
+   "path": "release_assets/source/lakefile.toml",
+   "sha256": "5695175c7d85d24ad4f52beb98117c3de4d5e6da437cd0d52a33c393be2ace4f",
+   "bytes": 464,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/takens-embedding-lean/environment/lakefile.toml"
+  },
+  {
+   "path": "release_assets/source/lean-toolchain",
+   "sha256": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028",
+   "bytes": 25,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/takens-embedding-lean/environment/lean-toolchain"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "b1ea35ebb188b2071398c214d454d9efa6bd630f7fd17a327de17ef5237c97f9",
+   "bytes": 537,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "ccf6d9214c94da7135c51e43b5bcff5a71db6b3a4c23b915d102aaca9afdd6d9",
+   "bytes": 1144,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/takens-embedding-lean/instruction.md"
+  }
+ ],
+ "empty_dirs": []
+}

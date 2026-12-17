@@ -1,0 +1,110 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "agents-last-exam/agents-last-exam-data",
+  "revision": "e9a2674a62f7d8069f136e642c10e8d8e9979dbf"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "f11920e722eea35176cdb0963dd03f2e02e4db84c3cbe15e8270d206cc5a1234",
+   "bytes": 4083,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/ale/Dockerfile",
+   "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+   "bytes": 131,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/agora_classify_instance1_INPUT_FINAL.txt",
+   "sha256": "f076aa79869912262df038ca14cce7b42fc3020453a7e4c89e01ad134022b618",
+   "bytes": 172,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/legal/agora_governance_classify_instance_1/base/input/agora_classify_instance1_INPUT_FINAL.txt"
+  },
+  {
+   "path": "release_assets/source/input/document_index.json",
+   "sha256": "a6d5d86d8f99fe47ee680a6dc1f5fb1d30314b130ef0dd0e0ec3a60dcf470019",
+   "bytes": 1331,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/legal/agora_governance_classify_instance_1/base/input/document_index.json"
+  },
+  {
+   "path": "release_assets/source/input/documents/1293_take_it_down_act.txt",
+   "sha256": "900d7bda4a148af309395de5f51f24df0998eead928dc82f8144362ca751b7a5",
+   "bytes": 26716,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/legal/agora_governance_classify_instance_1/base/input/documents/1293_take_it_down_act.txt"
+  },
+  {
+   "path": "release_assets/source/input/documents/2047_sanjose_ai_policy_1_7_12.txt",
+   "sha256": "8f167c4b44ddec876297fd0d72178f626b85eaa446a53509a5d51f6cd5ae5bc0",
+   "bytes": 11256,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/legal/agora_governance_classify_instance_1/base/input/documents/2047_sanjose_ai_policy_1_7_12.txt"
+  },
+  {
+   "path": "release_assets/source/input/documents/768_anthropic_responsible_scaling_policy.txt",
+   "sha256": "2e618cf2dc6a1005549da36a04267a1d7d56f7edf1a4a38d2fc3558d9091d177",
+   "bytes": 71260,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/legal/agora_governance_classify_instance_1/base/input/documents/768_anthropic_responsible_scaling_policy.txt"
+  },
+  {
+   "path": "release_assets/source/input/task_spec.md",
+   "sha256": "4fc9631469924285ecb8340d8f5f6eb96b3e549182a50e8cd280c1c22d9a881d",
+   "bytes": 2405,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/legal/agora_governance_classify_instance_1/base/input/task_spec.md"
+  },
+  {
+   "path": "release_assets/source/input/taxonomy_and_instructions.md",
+   "sha256": "b2995010bdf62fca0236e926158e1e42172409043a547e73554f520dbf134428",
+   "bytes": 11907,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/legal/agora_governance_classify_instance_1/base/input/taxonomy_and_instructions.md"
+  },
+  {
+   "path": "release_assets/source/software/README.txt",
+   "sha256": "e8e927a2dbfbe5046dab70db0e8336651b3f58bc604f065a563a8112572fa486",
+   "bytes": 238,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/legal/agora_governance_classify_instance_1/base/software/README.txt"
+  },
+  {
+   "path": "release_assets/source/software/python",
+   "sha256": "7eb483a0cbe768a3ea4005ec24251aaae5b5abf1c940050a9e4a3179702baf78",
+   "bytes": 81,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/legal/agora_governance_classify_instance_1/base/software/python"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "9a1608b1ea627077b9389dd048ef257a04d76e4926d79192e331df4acbb0907b",
+   "bytes": 1628,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "2648a45b7c25078359349244567f5e3be809d1c0dfd5960e70cb295001881f52",
+   "bytes": 959,
+   "mode": "0o664",
+   "from": "stored"
+  }
+ ],
+ "empty_dirs": []
+}

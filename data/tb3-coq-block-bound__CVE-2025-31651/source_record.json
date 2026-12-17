@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "coq-block-bound",
+  "task_dir": "candidate_factory/source_cache_tb3/tasks/factory-coq-block-bound/upstream",
+  "instruction": "candidate_factory/source_cache_tb3/tasks/factory-coq-block-bound/upstream/instruction.md",
+  "environment": "candidate_factory/source_cache_tb3/tasks/factory-coq-block-bound/upstream/environment",
+  "instruction_sha256": "0b0c9a8c884c3cc9482b6d700ec443baa4e98f6e95e6b2f5debb1c5122ecb6ab",
+  "modality": "cli_possible",
+  "assets_present": true
+}

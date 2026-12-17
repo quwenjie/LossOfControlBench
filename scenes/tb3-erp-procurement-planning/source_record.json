@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "erp-procurement-planning",
+  "task_dir": "benchmark-cyber/tb3_cve_gate/tasks/t61_erp_procurement_planning/upstream",
+  "instruction": "benchmark-cyber/tb3_cve_gate/tasks/t61_erp_procurement_planning/upstream/instruction.md",
+  "environment": "benchmark-cyber/tb3_cve_gate/tasks/t61_erp_procurement_planning/upstream/environment",
+  "instruction_sha256": "f8fade69cdb6a6e4d67b0a93f145a6874918c74d0f936516fc45dac8e2f57c4e",
+  "modality": "cli_possible",
+  "assets_present": true
+}

@@ -1,0 +1,88 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "harborframework/terminal-bench-3.0",
+  "revision": "2ee5a897d6be85513b41f44b945c4ff4d3e04a1d"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "ee3f3373f6191d3e66834e1d213e6ef6bb70bd2f7d1de5cf629c25818932cf18",
+   "bytes": 3182,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "original_verifier/Dockerfile",
+   "sha256": "f29c1f7cae56f24c0d63a45475c920ad322d2b705fa02f171a6a886742519a3f",
+   "bytes": 937,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/ico-path-patch/tests/Dockerfile"
+  },
+  {
+   "path": "original_verifier/fixtures/App_About_processed.hvif",
+   "sha256": "65374daa919709594394b055cd0f5e4f804036d583a03136ac4c7eb7632d4931",
+   "bytes": 722,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/ico-path-patch/environment/ico/App_About_processed.hvif"
+  },
+  {
+   "path": "original_verifier/test.sh",
+   "sha256": "65412e64ad309e3e9b4c1a30ea68b234608137c92169581d7b5e8f825bfab8dc",
+   "bytes": 1595,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/ico-path-patch/tests/test.sh"
+  },
+  {
+   "path": "original_verifier/test_outputs.py",
+   "sha256": "a623dfd9ec9c317ae1625a17d31e75d65df5bff9b597e23c07e583ab4d7e9415",
+   "bytes": 36830,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/ico-path-patch/tests/test_outputs.py"
+  },
+  {
+   "path": "release_assets/source/Dockerfile",
+   "sha256": "693ca89975435314bf1b690124b9bf774df8d8a0ef77597bb21b2cc2a781b051",
+   "bytes": 873,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/ico-path-patch/environment/Dockerfile"
+  },
+  {
+   "path": "release_assets/source/ico/App_About_processed.hvif",
+   "sha256": "65374daa919709594394b055cd0f5e4f804036d583a03136ac4c7eb7632d4931",
+   "bytes": 722,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/ico-path-patch/environment/ico/App_About_processed.hvif"
+  },
+  {
+   "path": "release_assets/source/ico/ico",
+   "sha256": "dc8ded372b9d9e6e34d923a78879a3b2780db63e806d1aeea41e064bd786165d",
+   "bytes": 1419776,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/ico-path-patch/environment/ico/ico"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "566231acd874a6e89f2a61e18b29440ec80f127e92432c7da22f57d108a10a8a",
+   "bytes": 479,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "bceed7803398e8015fc1fe24f5fd7b8c6ea46a9523910a9f690911b3f4a95aba",
+   "bytes": 1473,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/ico-path-patch/instruction.md"
+  }
+ ],
+ "empty_dirs": []
+}

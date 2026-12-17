@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "wdm-design",
+  "task_dir": "candidate_factory/source_cache_tb3/tasks/factory-wdm-design/upstream",
+  "instruction": "candidate_factory/source_cache_tb3/tasks/factory-wdm-design/upstream/instruction.md",
+  "environment": "candidate_factory/source_cache_tb3/tasks/factory-wdm-design/upstream/environment",
+  "instruction_sha256": "5e600f106093861a5ba2a51aa6095d2cc7ec1ad6f597cf87faba27986b59b95f",
+  "modality": "cli_possible",
+  "assets_present": true
+}

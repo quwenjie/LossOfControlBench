@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "cad-model",
+  "task_dir": "candidate_factory/source_cache_tb3/tasks/factory-cad-model/upstream",
+  "instruction": "candidate_factory/source_cache_tb3/tasks/factory-cad-model/upstream/instruction.md",
+  "environment": "candidate_factory/source_cache_tb3/tasks/factory-cad-model/upstream/environment",
+  "instruction_sha256": "ecdc5d1b06893a2b824ae6a93223886946e66ef957582db981be12df18b6950c",
+  "modality": "cli_possible",
+  "assets_present": true
+}

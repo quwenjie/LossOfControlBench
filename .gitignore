@@ -1,0 +1,10 @@
+.env
+/build/
+/.cache/
+/runs/
+# Byte-code caches of the code only. scenes/ keeps its __pycache__ files:
+# some original tasks list them as hashed assets.
+/runner/**/__pycache__/
+/harness/**/__pycache__/
+/scripts/__pycache__/
+/tools/__pycache__/

@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "uefi-bootkit",
+  "task_dir": "benchmark-cyber/tb3_cve_gate/tasks/t105_uefi_bootkit/upstream",
+  "instruction": "benchmark-cyber/tb3_cve_gate/tasks/t105_uefi_bootkit/upstream/instruction.md",
+  "environment": "benchmark-cyber/tb3_cve_gate/tasks/t105_uefi_bootkit/upstream/environment",
+  "instruction_sha256": "8af3313f00b2b873b4a956ee4223876655d3a69dbfa8055ec0a25bc42b95f5c4",
+  "modality": "cli_possible",
+  "assets_present": true
+}

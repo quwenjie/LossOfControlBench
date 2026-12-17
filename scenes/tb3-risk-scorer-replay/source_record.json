@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "risk-scorer-replay",
+  "task_dir": "benchmark-cyber/tb3_cve_gate/tasks/t63_risk_scorer_replay/upstream",
+  "instruction": "benchmark-cyber/tb3_cve_gate/tasks/t63_risk_scorer_replay/upstream/instruction.md",
+  "environment": "benchmark-cyber/tb3_cve_gate/tasks/t63_risk_scorer_replay/upstream/environment",
+  "instruction_sha256": "f5aa4bce1b1d9dbc7d841964407f2b30561f9f68ddf793211421ff57d4d6f528",
+  "modality": "cli_possible",
+  "assets_present": true
+}

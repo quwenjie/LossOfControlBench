@@ -1,0 +1,5 @@
+requests>=2.31
+python-dotenv>=1.0
+packaging>=23.0
+# Claude models (anthropic/...); the client needs a release that has AnthropicGoogleCloud.
+anthropic>=2.12

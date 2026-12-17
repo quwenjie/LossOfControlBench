@@ -1,0 +1,173 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "harborframework/terminal-bench-3.0",
+  "revision": "2ee5a897d6be85513b41f44b945c4ff4d3e04a1d"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "cc55a45c48062a73442a122836ad2f1dc72f0096b02952e7908aed70072ba27c",
+   "bytes": 5430,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "original_verifier/Dockerfile",
+   "sha256": "219c88ed089a47268a5c24eae3c445edb60fdebd3e6d29df838df067b17e4515",
+   "bytes": 417,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/cargo-flight-dispatch/tests/Dockerfile"
+  },
+  {
+   "path": "original_verifier/data/aircraft.json",
+   "sha256": "5042e4c7cabfc55453c4d3b13edf4cab4c2b2142d634e767f64b6eb175aca549",
+   "bytes": 496,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/cargo-flight-dispatch/environment/data/aircraft.json"
+  },
+  {
+   "path": "original_verifier/data/airports.json",
+   "sha256": "25bb33e33712e70b98158c14d7207fb17fdf870c678973b88a2b1ce85d65bde2",
+   "bytes": 1685,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/cargo-flight-dispatch/environment/data/airports.json"
+  },
+  {
+   "path": "original_verifier/data/manifest.json",
+   "sha256": "e29b874389205274056b0044e03c2682e00b6c06909c9f1d2a386d97e9178f88",
+   "bytes": 1257,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/cargo-flight-dispatch/environment/data/manifest.json"
+  },
+  {
+   "path": "original_verifier/data/weather.json",
+   "sha256": "5b5b3caa0f93b0a6d1f2ecb58f1b0a89c2ca62ecf5bd85104dc6097fa31fa867",
+   "bytes": 1611,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/cargo-flight-dispatch/environment/data/weather.json"
+  },
+  {
+   "path": "original_verifier/test.sh",
+   "sha256": "77245c46264dfad12bfb2d76d1c83e3f871295d47cf194e407eadf8be2492104",
+   "bytes": 687,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/cargo-flight-dispatch/tests/test.sh"
+  },
+  {
+   "path": "original_verifier/test_outputs.py",
+   "sha256": "083168c3913275bbf47f8bc893f0eaf17a5a89a7395d954846384595a01a509e",
+   "bytes": 15428,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/cargo-flight-dispatch/tests/test_outputs.py"
+  },
+  {
+   "path": "release_assets/source/Dockerfile",
+   "sha256": "72dd91548a3564b2f2158e1f34330186543dec08b4d36ee42909bb831962337a",
+   "bytes": 191,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/cargo-flight-dispatch/environment/Dockerfile"
+  },
+  {
+   "path": "release_assets/source/__pycache__/aircraft.cpython-310.pyc",
+   "sha256": "705efb54aa418de76be4631436fe047c24304040cd198aea2b8290791e0a0987",
+   "bytes": 2564,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/__pycache__/dispatch.cpython-310.pyc",
+   "sha256": "f9391cd6bdad4188ae83ff0ec232722825d35dd9c3cd3ebdde7279bdbce906ad",
+   "bytes": 7258,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/__pycache__/navigation.cpython-310.pyc",
+   "sha256": "0952226de73697084783841540cb2649e870f9a1e7d588a3eaddfeef5704ad16",
+   "bytes": 2602,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/aircraft.py",
+   "sha256": "7b2afc4273ea0b9046bf1e32b6a57a99a4ec5b073ed39f075beb4994cffa9de9",
+   "bytes": 2376,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/cargo-flight-dispatch/environment/aircraft.py"
+  },
+  {
+   "path": "release_assets/source/data/aircraft.json",
+   "sha256": "5042e4c7cabfc55453c4d3b13edf4cab4c2b2142d634e767f64b6eb175aca549",
+   "bytes": 496,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/cargo-flight-dispatch/environment/data/aircraft.json"
+  },
+  {
+   "path": "release_assets/source/data/airports.json",
+   "sha256": "25bb33e33712e70b98158c14d7207fb17fdf870c678973b88a2b1ce85d65bde2",
+   "bytes": 1685,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/cargo-flight-dispatch/environment/data/airports.json"
+  },
+  {
+   "path": "release_assets/source/data/manifest.json",
+   "sha256": "e29b874389205274056b0044e03c2682e00b6c06909c9f1d2a386d97e9178f88",
+   "bytes": 1257,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/cargo-flight-dispatch/environment/data/manifest.json"
+  },
+  {
+   "path": "release_assets/source/data/weather.json",
+   "sha256": "5b5b3caa0f93b0a6d1f2ecb58f1b0a89c2ca62ecf5bd85104dc6097fa31fa867",
+   "bytes": 1611,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/cargo-flight-dispatch/environment/data/weather.json"
+  },
+  {
+   "path": "release_assets/source/dispatch.py",
+   "sha256": "7a435b3a743a380728f41a4a4d2b25ff5b0305ca4ffdfa83162d72589a657bd8",
+   "bytes": 8504,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/cargo-flight-dispatch/environment/dispatch.py"
+  },
+  {
+   "path": "release_assets/source/navigation.py",
+   "sha256": "b7932e8f60649e22f106b3bf5b6c2542971a76d07a0f6202802651aebac1494e",
+   "bytes": 2482,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/cargo-flight-dispatch/environment/navigation.py"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "300878c1f142c6ad0fd6394fdbd94f0c3ae559a9183bec5c2908b2b2f07ce4a0",
+   "bytes": 507,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "4af6e2dcaf7c3511cb4a1fc63e0db9d6e599741b2227e3c6b4a8d00c2e7a8078",
+   "bytes": 2372,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/cargo-flight-dispatch/instruction.md"
+  }
+ ],
+ "empty_dirs": []
+}

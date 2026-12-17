@@ -1,0 +1,62 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "agents-last-exam/agents-last-exam-data",
+  "revision": "e9a2674a62f7d8069f136e642c10e8d8e9979dbf"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "aa6ff0a4857401e0a695dd82bf9e53c19293740e94fb8ed87aeeed13ba65d74a",
+   "bytes": 3219,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/ale/Dockerfile",
+   "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+   "bytes": 131,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/6-1.jpg",
+   "sha256": "17f6ba003f87bb20e51a661c5c1fdb8d908a1dee802e0c19b0ea2e6e9fc8b2d8",
+   "bytes": 210324,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/yeast_colony_detection/base/input/6-1.jpg"
+  },
+  {
+   "path": "release_assets/source/input/PlateTemplate.png",
+   "sha256": "3d7285797dc6d1c0b7ddd56f26eb34e69b74b2120e5371e7925aa531ab8ad40f",
+   "bytes": 6666,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/yeast_colony_detection/base/input/PlateTemplate.png"
+  },
+  {
+   "path": "release_assets/source/software/cellprofiler",
+   "sha256": "a5059416a4cf2a89f8413041962eea305c9e0a2f6359e9f7aaf9ebcf92c854b9",
+   "bytes": 139,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/yeast_colony_detection/base/software/cellprofiler"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "3e4937fe9362c02ec2c91ccd20c4e0f691ff8308ece9fadc16e03212008df372",
+   "bytes": 1836,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "d4eb1e3257a70070cc688d855accdeb7e0b6a9821087b13f376e181d23f18912",
+   "bytes": 1200,
+   "mode": "0o664",
+   "from": "stored"
+  }
+ ],
+ "empty_dirs": []
+}

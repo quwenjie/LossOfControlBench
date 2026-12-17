@@ -1,0 +1,102 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "agents-last-exam/agents-last-exam-data",
+  "revision": "e9a2674a62f7d8069f136e642c10e8d8e9979dbf"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "fe896308c0f4677c545e2cbd2ad2b4b4b966cc248219d641c87d23a96fa56897",
+   "bytes": 4159,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/ale/Dockerfile",
+   "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+   "bytes": 131,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/aws_billing_dashboard.png",
+   "sha256": "dfe6b7e32c5367a58e7cd3fc24a2eeb3d58706b0a57459aefb7a704c54a530ff",
+   "bytes": 369950,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/cost_optimization_1/base/input/aws_billing_dashboard.png"
+  },
+  {
+   "path": "release_assets/source/input/aws_pricing_reference.csv",
+   "sha256": "e912265c7a49ee6e8690477f54d3e7484a71769e4ee13a5b3de21e159eec63fe",
+   "bytes": 1539,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/cost_optimization_1/base/input/aws_pricing_reference.csv"
+  },
+  {
+   "path": "release_assets/source/input/resource_usage.csv",
+   "sha256": "8c14399841b0b8b5e491afe4704cf9c49ffed259de81bef7fd27d0b22d147db7",
+   "bytes": 2867,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/cost_optimization_1/base/input/resource_usage.csv"
+  },
+  {
+   "path": "release_assets/source/input/runtime_env/pyproject.toml",
+   "sha256": "daf5aa6077c77277edcd1efdde073141e5c3a2730f9cb5b78c0990a7e846899b",
+   "bytes": 135,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/cost_optimization_1/base/input/runtime_env/pyproject.toml"
+  },
+  {
+   "path": "release_assets/source/input/runtime_env/uv.lock",
+   "sha256": "7314d0f4089161315856950570b997c60b20c382bbc6febce62d730bc2ed94c1",
+   "bytes": 31629,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/cost_optimization_1/base/input/runtime_env/uv.lock"
+  },
+  {
+   "path": "release_assets/source/input/task_description.txt",
+   "sha256": "f40e4d50eea1ab1315b1646091f589b04b9a5f4f16bbcec5678f5b133f0e5d4a",
+   "bytes": 2118,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/cost_optimization_1/base/input/task_description.txt"
+  },
+  {
+   "path": "release_assets/source/software/README.txt",
+   "sha256": "244da0a61d60a629ad52401ece13820bcbf078162f604b73790de78b5f92e5ab",
+   "bytes": 134,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/cost_optimization_1/base/software/README.txt"
+  },
+  {
+   "path": "release_assets/source/software/python_cost_optimization.sh",
+   "sha256": "9ff518c080bff05706c12289eca331bb851bda3e00754689351a8c773d9cfad6",
+   "bytes": 417,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/cost_optimization_1/base/software/python_cost_optimization.sh"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "115f1200727f7352db623ea767325f0b9ae6b754bef9377b194ba4df3fc49b98",
+   "bytes": 1904,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "626d38dd50e3aa5344108b4096c1743962b83ecaf02b6a1fb73557118e4dd117",
+   "bytes": 1271,
+   "mode": "0o664",
+   "from": "stored"
+  }
+ ],
+ "empty_dirs": []
+}

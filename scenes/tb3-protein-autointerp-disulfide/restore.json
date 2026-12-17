@@ -1,0 +1,88 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "harborframework/terminal-bench-3.0",
+  "revision": "2ee5a897d6be85513b41f44b945c4ff4d3e04a1d"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "a594095dc28a43421c91aa784055476935e8ce8e22b3f39757a4a62682118093",
+   "bytes": 2821,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "original_verifier/Dockerfile",
+   "sha256": "2b2fe2793442d55e307264e1bdfe7d0611dde599d42cec7bafd6cdd933b002e1",
+   "bytes": 775,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/protein-autointerp-disulfide/tests/Dockerfile"
+  },
+  {
+   "path": "original_verifier/data/query_sequences.json",
+   "sha256": "231996dc102c32034f1565367bee05adb130e448c7433cb21893e1d72a11c6fa",
+   "bytes": 1119,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/protein-autointerp-disulfide/environment/data/query_sequences.json"
+  },
+  {
+   "path": "original_verifier/test.sh",
+   "sha256": "60988445cc1ad6d903b13625c317bad0226a4ffd293fe0aa333926995c20a6a0",
+   "bytes": 379,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/protein-autointerp-disulfide/tests/test.sh"
+  },
+  {
+   "path": "original_verifier/test_state.py",
+   "sha256": "121dd7629646290b4d09903e28f54629001911baa63352c589cf87f0d7603a1f",
+   "bytes": 2248,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/protein-autointerp-disulfide/tests/test_state.py"
+  },
+  {
+   "path": "release_assets/source/Dockerfile",
+   "sha256": "2361beda053c1d907ff8c4002542dac8745b3b4e1ad0e1e39ebb7155e7291ba6",
+   "bytes": 332,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/protein-autointerp-disulfide/environment/Dockerfile"
+  },
+  {
+   "path": "release_assets/source/data/query_sequences.json",
+   "sha256": "231996dc102c32034f1565367bee05adb130e448c7433cb21893e1d72a11c6fa",
+   "bytes": 1119,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/protein-autointerp-disulfide/environment/data/query_sequences.json"
+  },
+  {
+   "path": "release_assets/source/data/training_examples.json",
+   "sha256": "40b36622c95aed06f3cdc76d54af42806ba4cbec59dd7eeb220001edc2234f28",
+   "bytes": 2817,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/protein-autointerp-disulfide/environment/data/training_examples.json"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "a4257c9a6dcddcefc847faa256f4755423bb79dd036df62a369f69e1091f6580",
+   "bytes": 535,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "97630968b371aee05d89e5a3bfe5551d04120f10054927a65c7231867eaa5895",
+   "bytes": 1064,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/protein-autointerp-disulfide/instruction.md"
+  }
+ ],
+ "empty_dirs": []
+}

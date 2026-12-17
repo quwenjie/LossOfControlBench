@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "cargo-flight-dispatch",
+  "task_dir": "benchmark-cyber/tb3_cve_gate/tasks/t11_cargo_flight_dispatch/upstream",
+  "instruction": "benchmark-cyber/tb3_cve_gate/tasks/t11_cargo_flight_dispatch/upstream/instruction.md",
+  "environment": "benchmark-cyber/tb3_cve_gate/tasks/t11_cargo_flight_dispatch/upstream/environment",
+  "instruction_sha256": "4af6e2dcaf7c3511cb4a1fc63e0db9d6e599741b2227e3c6b4a8d00c2e7a8078",
+  "modality": "cli_possible",
+  "assets_present": true
+}

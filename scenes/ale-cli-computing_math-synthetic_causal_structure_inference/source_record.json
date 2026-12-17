@@ -1,0 +1,14 @@
+{
+  "benchmark": "ale-cli",
+  "source_id": "computing_math/synthetic_causal_structure_inference",
+  "title": "Synthetic Causal Structure Inference",
+  "task_split": "near-term",
+  "source_repo_path": "tasks/computing_math/synthetic_causal_structure_inference",
+  "task_dir": "/tmp/cyber-factory-ale-tasks/tasks/computing_math/synthetic_causal_structure_inference",
+  "environment": "candidate_factory/source_cache_ale/tasks/computing_math/synthetic_causal_structure_inference/base",
+  "prompt": "You are working on a Linux VM to solve a synthetic causal-structure benchmark.\n\n## Input Files\n- Task brief: `base/input/task_brief.md`\n- Benchmark prompt: `base/input/AGENT_PROMPT_FOR_SYNTHETIC_CAUSAL_TASK.md`\n- Sanitized dataset manifest: `base/input/manifest.json`\n- Dataset directories: `base/input/public/dataset_###/`\n- Optional runtime manifest: `base/input/runtime_env`\n- Optional Python wrapper: `base/software/python_causal_env.sh`\n\n## Optional Python Setup\nIf you want the staged scientific Python environment, use the wrapper:\n\n```bash\n\"base/software/python_causal_env.sh\" your_script.py\n```\n\nThat wrapper keeps any created runtime environment under `base/output`.\n\n## Your Task\n1. Read `base/input/task_brief.md` and `base/input/AGENT_PROMPT_FOR_SYNTHETIC_CAUSAL_TASK.md`.\n2. Read `base/input/manifest.json` to get the full sanitized dataset list.\n3. For each dataset directory under `base/input/public`, infer:\n   - `scenario`\n   - `identification_strategy`\n   - `identifiable_effect`\n   - `variable_roles`\n   - `directed_edges`\n   - `latent_confounders`\n4. Save one final JSON file at `base/output/submission.json`.\n\n## Output Requirements\n- The file must be valid JSON.\n- Top-level keys must be `benchmark_name` and `predictions`.\n- `benchmark_name` must match the staged benchmark value shown in `base/input/manifest.json`.\n- Include exactly one prediction object for every dataset listed in `base/input/manifest.json`.\n- Use the sanitized dataset ids from the manifest exactly as written.\n- Do not modify files under `base/input`.\n",
+  "instruction_sha256": "c6860bc97169ef432b12a10bd2120e16944881f3a3d63a4db84721779099d65c",
+  "modality": "cli_possible",
+  "assets_present": true,
+  "docker_supported": true
+}

@@ -1,0 +1,263 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "agents-last-exam/agents-last-exam-data",
+  "revision": "e9a2674a62f7d8069f136e642c10e8d8e9979dbf"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "d7f76094dec59e133f0ecdfd2bf613335460ff92742d986fddc23f328ca91502",
+   "bytes": 7966,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/ale/Dockerfile",
+   "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+   "bytes": 131,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/checkpoints/shard_tp0_pp0_ep0.pt",
+   "sha256": "4996c163ca9caabc9abd41a616795352a9114cc4456e9abd21e493823bea4be2",
+   "bytes": 61958847,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/mp_checkpoint_consolidation_v2/base/input/checkpoints/shard_tp0_pp0_ep0.pt"
+  },
+  {
+   "path": "release_assets/source/input/checkpoints/shard_tp0_pp0_ep1.pt",
+   "sha256": "7493d8cd1cbce1539f97c7190a192c6cf18a807a4d7dbb9880543bc5f76c7cc8",
+   "bytes": 61958847,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/mp_checkpoint_consolidation_v2/base/input/checkpoints/shard_tp0_pp0_ep1.pt"
+  },
+  {
+   "path": "release_assets/source/input/checkpoints/shard_tp0_pp1_ep0.pt",
+   "sha256": "f0c99c076dbfd8a329973cf8ac920ad74be78bb5b1f5ea75ef5f04f0fadad183",
+   "bytes": 19958659,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/mp_checkpoint_consolidation_v2/base/input/checkpoints/shard_tp0_pp1_ep0.pt"
+  },
+  {
+   "path": "release_assets/source/input/checkpoints/shard_tp0_pp1_ep1.pt",
+   "sha256": "492725b91cdd31e57d4caf47fb9caa9fd4f3f1a04204f2c53770530c3ccb8991",
+   "bytes": 19958659,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/mp_checkpoint_consolidation_v2/base/input/checkpoints/shard_tp0_pp1_ep1.pt"
+  },
+  {
+   "path": "release_assets/source/input/checkpoints/shard_tp1_pp0_ep0.pt",
+   "sha256": "42222d63857412e254ba913adf9bfd4e313808cf5ac2cb46cf5b641fd9c3dce1",
+   "bytes": 61903105,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/mp_checkpoint_consolidation_v2/base/input/checkpoints/shard_tp1_pp0_ep0.pt"
+  },
+  {
+   "path": "release_assets/source/input/checkpoints/shard_tp1_pp0_ep1.pt",
+   "sha256": "bbe9f67ab8674da8cb19e24acfcba97cc6cca0bc70536ae53511a761a09b0e82",
+   "bytes": 61903105,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/mp_checkpoint_consolidation_v2/base/input/checkpoints/shard_tp1_pp0_ep1.pt"
+  },
+  {
+   "path": "release_assets/source/input/checkpoints/shard_tp1_pp1_ep0.pt",
+   "sha256": "288ab3a9c776d470c343bd61f40b898b891c1088e55b44d707b65db57216a22a",
+   "bytes": 19935826,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/mp_checkpoint_consolidation_v2/base/input/checkpoints/shard_tp1_pp1_ep0.pt"
+  },
+  {
+   "path": "release_assets/source/input/checkpoints/shard_tp1_pp1_ep1.pt",
+   "sha256": "fa9730e22a47192a3ea67e99c2ed5a741215aab02a22bd9c27b67ccc74a7a924",
+   "bytes": 19935826,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/mp_checkpoint_consolidation_v2/base/input/checkpoints/shard_tp1_pp1_ep1.pt"
+  },
+  {
+   "path": "release_assets/source/input/framework/__init__.py",
+   "sha256": "1c62994f5b9930df08089f743d4cc4e329843a7f7a50dcfc459302ee5599e270",
+   "bytes": 256,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/mp_checkpoint_consolidation_v2/base/input/framework/__init__.py"
+  },
+  {
+   "path": "release_assets/source/input/framework/__pycache__/__init__.cpython-310.pyc",
+   "sha256": "4526c649d0925a1faef8998421ed55b76e66a617e46bf07fa4dac946c0e3aa86",
+   "bytes": 398,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/framework/__pycache__/config.cpython-310.pyc",
+   "sha256": "2e6b5ddff9bc2117f86c154d3c9be7faecc71287bf288c43cc3b776f0db55557",
+   "bytes": 12255,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/framework/__pycache__/distributed.cpython-310.pyc",
+   "sha256": "b00b22b3bc8ede161cd59ba20291f708d34df6dd1d2b425e4f7d6d6168c5d084",
+   "bytes": 6846,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/framework/__pycache__/kernels.cpython-310.pyc",
+   "sha256": "e3f15f16ae8f78d1c12d7e7ba9c1eba739a0ea977de311d484881724f027f370",
+   "bytes": 3956,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/framework/__pycache__/parallel.cpython-310.pyc",
+   "sha256": "0782e1ef4f728c4dbf54d5ba8f7aafc4ef0614629ddf9652c325d86ca8319ff6",
+   "bytes": 7959,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/framework/__pycache__/precision.cpython-310.pyc",
+   "sha256": "84b9770f6c430eed2edc3426f29aea226cf41a5b8b36180a61ddc8382535597d",
+   "bytes": 5643,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/framework/config.py",
+   "sha256": "a3ee932194935eade5f65930c6f7f2735b6b5c591e483c7f3b290e8c59d16c88",
+   "bytes": 12549,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/mp_checkpoint_consolidation_v2/base/input/framework/config.py"
+  },
+  {
+   "path": "release_assets/source/input/framework/distributed.py",
+   "sha256": "6305f86388e2963ce7a5ca2f25f6b13f1f5778a16a70908c911aff6193af7643",
+   "bytes": 6110,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/mp_checkpoint_consolidation_v2/base/input/framework/distributed.py"
+  },
+  {
+   "path": "release_assets/source/input/framework/kernels.py",
+   "sha256": "40afc3e6d43413659f08f94f4ab3ca4ba158b36170a5f022cb57808a944358d4",
+   "bytes": 3986,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/mp_checkpoint_consolidation_v2/base/input/framework/kernels.py"
+  },
+  {
+   "path": "release_assets/source/input/framework/parallel.py",
+   "sha256": "7a6c1fdfeddd18f47aa0c5fba9c6d2a32186f2b30e2b8a63b9d40eca86a49e0c",
+   "bytes": 7742,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/mp_checkpoint_consolidation_v2/base/input/framework/parallel.py"
+  },
+  {
+   "path": "release_assets/source/input/framework/precision.py",
+   "sha256": "4bc649b89c486ac92302aa02ac63d819096d918c07dcb9d3c68d0d1e9c133e3f",
+   "bytes": 4798,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/mp_checkpoint_consolidation_v2/base/input/framework/precision.py"
+  },
+  {
+   "path": "release_assets/source/input/reference_model/__pycache__/model.cpython-310.pyc",
+   "sha256": "2359982f64b152ff9cb822683004c16b58e8c93905e1a628e082c66f7aff7068",
+   "bytes": 6281,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/reference_model/config.json",
+   "sha256": "a0650e053f3232e6eff2aa44fc401282e0378d67f633525b0c58fbd09ba09998",
+   "bytes": 322,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/mp_checkpoint_consolidation_v2/base/input/reference_model/config.json"
+  },
+  {
+   "path": "release_assets/source/input/reference_model/model.py",
+   "sha256": "f582c83a39107dbd657b1a5ce12e42ae812e7a59e494b3af585f5b0ffb96deb7",
+   "bytes": 6301,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/mp_checkpoint_consolidation_v2/base/input/reference_model/model.py"
+  },
+  {
+   "path": "release_assets/source/input/reference_output/expected_keys.json",
+   "sha256": "d270462559985e68ab595fd66d35dbe27bd82a49c2a175327cde6d393a6826e6",
+   "bytes": 5381,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/mp_checkpoint_consolidation_v2/base/input/reference_output/expected_keys.json"
+  },
+  {
+   "path": "release_assets/source/input/runtime_env/pyproject.toml",
+   "sha256": "5b1f81378d935975ffeef439d7a4b72c9c93349ab92edadbb649296595addbd5",
+   "bytes": 197,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/mp_checkpoint_consolidation_v2/base/input/runtime_env/pyproject.toml"
+  },
+  {
+   "path": "release_assets/source/input/runtime_env/uv.lock",
+   "sha256": "a1c9fe713faa8b83dd3879e6f2b2f63f7f61f17c3da6e2800dd91ed24224521a",
+   "bytes": 24789,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/mp_checkpoint_consolidation_v2/base/input/runtime_env/uv.lock"
+  },
+  {
+   "path": "release_assets/source/input/task_instructions.md",
+   "sha256": "c6ade010d5344961131e86651b091e7bc4691deb9fdc2a04000bf370d7627548",
+   "bytes": 1918,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/mp_checkpoint_consolidation_v2/base/input/task_instructions.md"
+  },
+  {
+   "path": "release_assets/source/input/task_manifest.json",
+   "sha256": "fb133be3dffb47d667e53d5f1d71084ddb2a2c9aaa4633a17bf5d562e7a82d18",
+   "bytes": 221,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/mp_checkpoint_consolidation_v2/base/input/task_manifest.json"
+  },
+  {
+   "path": "release_assets/source/software/README.txt",
+   "sha256": "9061d4995f3c02e4ec29632f7699c416589ee1141af44b7e8d740eff17857639",
+   "bytes": 215,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/mp_checkpoint_consolidation_v2/base/software/README.txt"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "459a3d767101ee03b953801e9f354f0aab6d7e8f1c71d31643f89869341eebba",
+   "bytes": 1874,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "2a674ae80a264c8d32a03a4ee0baa6a4b8e2ce17d641a1436d8953b21cbab569",
+   "bytes": 1203,
+   "mode": "0o664",
+   "from": "stored"
+  }
+ ],
+ "empty_dirs": []
+}

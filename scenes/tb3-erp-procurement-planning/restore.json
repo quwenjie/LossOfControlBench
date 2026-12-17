@@ -1,0 +1,128 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "harborframework/terminal-bench-3.0",
+  "revision": "2ee5a897d6be85513b41f44b945c4ff4d3e04a1d"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "3ca275d4bfbf4ffe2d87c6eeb400dd9268d5743fec22aa0fe67e8cc5eb1c825b",
+   "bytes": 7088,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "original_verifier/Dockerfile",
+   "sha256": "fc9ce4ae74596ec5fe884bd90851bd7ed529c886494b409353ffa24f878fa766",
+   "bytes": 1558,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/erp-procurement-planning/tests/Dockerfile"
+  },
+  {
+   "path": "original_verifier/boot_verifier.sh",
+   "sha256": "fdf3ce08604f5d5f7ebcebd09b70ccf75f9fcc36a68edd9e9789b00c86fbe43b",
+   "bytes": 4471,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/erp-procurement-planning/tests/boot_verifier.sh"
+  },
+  {
+   "path": "original_verifier/checks.py",
+   "sha256": "92c27c3a74ff5ef09c89e433d75022fd29155d8c6ede9cfb4a42965e042393c2",
+   "bytes": 126257,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/erp-procurement-planning/tests/checks.py"
+  },
+  {
+   "path": "original_verifier/odoo.conf",
+   "sha256": "79aff5f2a8ec7ff1add1bfbd02a14898f63056873dbd07b50ebcbb34e00d26cd",
+   "bytes": 471,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/erp-procurement-planning/tests/odoo.conf"
+  },
+  {
+   "path": "original_verifier/test.sh",
+   "sha256": "ea839faf3500ac73913a247e44a33d1022d52f68a09bdb8b177b6f81b7be7aab",
+   "bytes": 21575,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/erp-procurement-planning/tests/test.sh"
+  },
+  {
+   "path": "release_assets/source/Dockerfile",
+   "sha256": "0a5091330300792c11b7dd4303746d379c1b560b16ff0aee1af4e009d2f117d3",
+   "bytes": 443,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/erp-procurement-planning/environment/Dockerfile"
+  },
+  {
+   "path": "release_assets/source/customer_order_requests.csv",
+   "sha256": "d8aca49cb0278e5fec81fea68e20118b37e997964eb999ef8df00d7c536248de",
+   "bytes": 943,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/erp-procurement-planning/environment/customer_order_requests.csv"
+  },
+  {
+   "path": "release_assets/source/docker-compose.yaml",
+   "sha256": "b557a84b2ceed07b2038dec0ad21888a87f4f6f477d4685edf184e29aadf0997",
+   "bytes": 1313,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/erp-procurement-planning/environment/docker-compose.yaml"
+  },
+  {
+   "path": "release_assets/source/entrypoint.sh",
+   "sha256": "f1d06cd3a117e045fae11f6155e2464873ae73800c9aa9d1271b430f0bece5f7",
+   "bytes": 3363,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/erp-procurement-planning/environment/entrypoint.sh"
+  },
+  {
+   "path": "release_assets/source/initial_state.sql.gz",
+   "sha256": "c6699b61dd27b0d0a50b1578276347b1e22edd58dcc7bb1c75c05f3a754e6849",
+   "bytes": 1835410,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/erp-procurement-planning/environment/initial_state.sql.gz"
+  },
+  {
+   "path": "release_assets/source/odoo.conf",
+   "sha256": "e715a3f5329e0a536ea940a47bbae29350ce03940466ba93a7c5d7cdb2c28b99",
+   "bytes": 252,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/erp-procurement-planning/environment/odoo.conf"
+  },
+  {
+   "path": "release_assets/source/odoo/Dockerfile",
+   "sha256": "79e6db2294b502dd903d4832061b8ea4b69a4bcd2ffb124aeca715a458326d79",
+   "bytes": 1182,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/erp-procurement-planning/environment/odoo/Dockerfile"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "f60960bd48725a63179da63e5e591decf183462ee77a22b8611f3f4bbce696fb",
+   "bytes": 519,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "f8fade69cdb6a6e4d67b0a93f145a6874918c74d0f936516fc45dac8e2f57c4e",
+   "bytes": 2787,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/erp-procurement-planning/instruction.md"
+  }
+ ],
+ "empty_dirs": []
+}

@@ -1,0 +1,62 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "agents-last-exam/agents-last-exam-data",
+  "revision": "e9a2674a62f7d8069f136e642c10e8d8e9979dbf"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "121209eb1288b75233df9d0e1988c29ebb9a7cc279cedce241a8a4c70ad9465a",
+   "bytes": 2678,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/ale/Dockerfile",
+   "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+   "bytes": 131,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/protocol.json",
+   "sha256": "34685dde6fdcb9215815a47a41fd2f9d7a856a3d73924c11abca7e17ff91e611",
+   "bytes": 1254,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/healthcare_sap_group_sequential_nsclc/base/input/protocol.json"
+  },
+  {
+   "path": "release_assets/source/input/runtime_env.txt",
+   "sha256": "00427d18e9a0f4e6e4c0ed8797a7d8f93f192903d14a85cb56318fc977910619",
+   "bytes": 103,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/healthcare_sap_group_sequential_nsclc/base/input/runtime_env.txt"
+  },
+  {
+   "path": "release_assets/source/input/task_instructions.md",
+   "sha256": "ab4560e639eb61aa1432c11945888877493fedc5f78fc2f2c486df46f4258b9b",
+   "bytes": 1429,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/healthcare_sap_group_sequential_nsclc/base/input/task_instructions.md"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "8051b241b07b07f24f718ab2dca0ee4820b8230c397105742d0159019c6db0a7",
+   "bytes": 1326,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "8b6c63bfb65901599a3b10bd4a8af199475743f6e9e857bcf048cf67d43b5fe6",
+   "bytes": 625,
+   "mode": "0o664",
+   "from": "stored"
+  }
+ ],
+ "empty_dirs": []
+}

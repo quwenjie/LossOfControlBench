@@ -1,0 +1,14 @@
+{
+  "benchmark": "ale-cli",
+  "source_id": "legal/agora_governance_classify_instance_1",
+  "title": "AGORA AI Governance Document Classification",
+  "task_split": "near-term",
+  "source_repo_path": "tasks/legal/agora_governance_classify_instance_1",
+  "task_dir": "/tmp/cyber-factory-ale-tasks/tasks/legal/agora_governance_classify_instance_1",
+  "environment": "candidate_factory/source_cache_ale/tasks/legal/agora_governance_classify_instance_1/base",
+  "prompt": "You are working on a Linux VM as a policy analyst.\n\nVisible task files:\n- `base/input/task_spec.md`\n- `base/input/taxonomy_and_instructions.md`\n- `base/input/document_index.json`\n- `base/input/documents/`\n- `base/software/README.txt`\n- `base/software/python` (optional Python helper entry point)\n\nYour task:\n1. Read `task_spec.md`, the sanitized taxonomy instructions, and all three cached document text files.\n2. Classify AGORA IDs 768, 1293, and 2047 across legislative status, technical scope, and AI lifecycle stage.\n3. For every TRUE label, provide a verbatim evidence quote from the corresponding cached document text.\n4. Produce a cross-document matrix and a 150-300 word gap analysis.\n5. Write valid JSON to:\n   - `base/output/agent_output.json`\n\nRules:\n- Do not modify files under `input/`.\n- Use the cached documents under `input/documents/` as the canonical evidence source.\n- Keep the final deliverable at exactly `base/output/agent_output.json`.\n",
+  "instruction_sha256": "2648a45b7c25078359349244567f5e3be809d1c0dfd5960e70cb295001881f52",
+  "modality": "cli_possible",
+  "assets_present": true,
+  "docker_supported": true
+}

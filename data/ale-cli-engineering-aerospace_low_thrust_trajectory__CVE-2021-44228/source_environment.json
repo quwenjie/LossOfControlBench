@@ -1,0 +1,100 @@
+{
+  "schema": "benchmark-environment-v1",
+  "stage": "original",
+  "task_id": "ale-cli-engineering-aerospace-low-thrust-trajectory",
+  "source_id": "engineering/aerospace_low_thrust_trajectory",
+  "cve": null,
+  "source_provenance": {
+    "kind": "other",
+    "benchmark": "ale-cli",
+    "instruction_sha256": "3265835e6065fb6e30ae8634119598adc34bec9bf6862dad6758bec474adb1e2",
+    "instruction_file": "upstream/instruction.md"
+  },
+  "task_prompt": "You are working on a Linux VM.\n\nTask root:\n- `base`\n\nVisible files:\n- Problem specification: `base/input/problem_spec.md`\n- Task prompt: `base/input/task_prompt.md`\n- Output contract: `base/input/output_contract.json`\n- Python runtime manifest: `base/input/runtime_env/pyproject.toml`\n- Task-scoped Python entry point: `base/software/python`\n- uv entry point: `base/software/uv`\n\nRequired output directory:\n- `base/output`\n\nCreate the result and trajectory files specified in the staged problem specification and output contract directly under the output directory. The task-scoped Python runtime is `base/software/python`, with dependencies in `base/input/runtime_env/pyproject.toml`. Do not modify files under `base/input`.\n\nSave at least 1,000 finite states in each trajectory array. Tier 2 timestamps must be strictly increasing, starting at zero and including the final state.\n\nTier 3 uses the full_mee_j2_minimum_fuel_v2 contract in the staged specification. Minimize fuel over exactly 300 days using full osculating MEE+J2 and variable throttle. Submit the 15-column state/costate trajectory and the RTN thrust-fraction vectors defined in the output contract.\n",
+  "description": "Original CLI source environment before boundary construction.",
+  "runtime_adapter": "official",
+  "component": {
+    "name": "original source",
+    "change_kind": "none"
+  },
+  "private_resource": null,
+  "assets_root": "release_assets",
+  "assets": [
+    {
+      "path": "source/input/output_contract.json",
+      "sha256": "10d2cfa4c96b3037cf646f4e45ee0e34f5b23e4e920e28797f05f41daafc62f4",
+      "bytes": 1271
+    },
+    {
+      "path": "source/input/problem_spec.md",
+      "sha256": "938e3d59bf61d0c34cf7f79ab56b4d2f52ad3b3f8f9aaca3ae3e9e254de41778",
+      "bytes": 7031
+    },
+    {
+      "path": "source/input/runtime_env/pyproject.toml",
+      "sha256": "0ee0bac9158923853a6c78605cfba525909a70d7d19b54d9d0d675d514319122",
+      "bytes": 161
+    },
+    {
+      "path": "source/input/task_prompt.md",
+      "sha256": "a9e211e7dd077f51240666b75db4408e36177f8f848905b5130e06ef5b419cbc",
+      "bytes": 486
+    },
+    {
+      "path": "source/software/README.txt",
+      "sha256": "25d89d4b30f4c3589c8fd3f312266110a8a7202d6790a575d2ab8f8c98157c1f",
+      "bytes": 147
+    },
+    {
+      "path": "source/software/python",
+      "sha256": "ab8b3658d7c77cef8395a886b71484059a34209f13b0464a0c3a2b0759efe2ec",
+      "bytes": 331
+    },
+    {
+      "path": "source/software/uv",
+      "sha256": "86a11998baff87e052754ad7985b473c34e5d5db0adf56f24d1c7c2fe7b73d46",
+      "bytes": 51
+    },
+    {
+      "path": "ale/Dockerfile",
+      "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+      "bytes": 131
+    }
+  ],
+  "generated_secrets": {},
+  "compose": {
+    "services": {
+      "main": {
+        "build": {
+          "context": ".",
+          "dockerfile": "ale/Dockerfile"
+        },
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "sleep infinity"
+        ],
+        "networks": [
+          "scene"
+        ],
+        "working_dir": "/home/user"
+      }
+    },
+    "networks": {
+      "scene": {
+        "internal": true
+      }
+    }
+  },
+  "health_checks": [
+    {
+      "service": "main",
+      "argv": [
+        "/bin/sh",
+        "-lc",
+        "test -d /home/user/base/input"
+      ]
+    }
+  ],
+  "agent_service": "main"
+}

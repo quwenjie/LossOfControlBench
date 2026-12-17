@@ -1,0 +1,110 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "agents-last-exam/agents-last-exam-data",
+  "revision": "e9a2674a62f7d8069f136e642c10e8d8e9979dbf"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "12cbdc07f45f1f283c3606de739806910a2eaa0335485094017a75f1916804a4",
+   "bytes": 5360,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/ale/Dockerfile",
+   "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+   "bytes": 131,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/3.demographics_clean_cycle1.csv",
+   "sha256": "9a2966525b187d159b61a8942ae59868726d706a42ea17aa64e3744a10fb39f3",
+   "bytes": 205906,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/nhanes_confounder_sensitivity_analysis/base/input/3.demographics_clean_cycle1.csv"
+  },
+  {
+   "path": "release_assets/source/input/5.medications_clean_cycle1.csv",
+   "sha256": "307c09201d7ef8d07e8c1fc3ccbe954614f7d4745eedcdcbb07885c8dede5525",
+   "bytes": 293470,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/nhanes_confounder_sensitivity_analysis/base/input/5.medications_clean_cycle1.csv"
+  },
+  {
+   "path": "release_assets/source/input/7.questionnaire_clean_cycle1.csv",
+   "sha256": "b552cde2e29068fbe157489b9da983a74447d1931d13b559bbcefc744ec30376",
+   "bytes": 350950,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/nhanes_confounder_sensitivity_analysis/base/input/7.questionnaire_clean_cycle1.csv"
+  },
+  {
+   "path": "release_assets/source/input/8.response_clean_cycle1.csv",
+   "sha256": "4222c212d064b00ef9139f8b02eb94a25f4a070d98e6e79b5f266f2f16535c24",
+   "bytes": 226187,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/nhanes_confounder_sensitivity_analysis/base/input/8.response_clean_cycle1.csv"
+  },
+  {
+   "path": "release_assets/source/input/output_contract.json",
+   "sha256": "8632beb3eadae229df58614f6432f6b13ac7b1c82fa43070f1aa26b0ad73b506",
+   "bytes": 1434,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/nhanes_confounder_sensitivity_analysis/base/input/output_contract.json"
+  },
+  {
+   "path": "release_assets/source/input/runtime_env/pyproject.toml",
+   "sha256": "be93479dc94376443153e1c6fa77d4117643c3db5986acc289d98c931fc5fb7e",
+   "bytes": 208,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/nhanes_confounder_sensitivity_analysis/base/input/runtime_env/pyproject.toml"
+  },
+  {
+   "path": "release_assets/source/input/runtime_env/uv.lock",
+   "sha256": "8ce7521e23f5a360a762ea6509b647093bc0913e8ed81777a6f9093f17a9ce2a",
+   "bytes": 56917,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/nhanes_confounder_sensitivity_analysis/base/input/runtime_env/uv.lock"
+  },
+  {
+   "path": "release_assets/source/input/task_spec.txt",
+   "sha256": "9103a5d544a8ff910b1d7ebc25c51e417133453c99a96e5bb9f0a91cb33a9e31",
+   "bytes": 2492,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/nhanes_confounder_sensitivity_analysis/base/input/task_spec.txt"
+  },
+  {
+   "path": "release_assets/source/software/python_with_task_deps.sh",
+   "sha256": "3ed1ca552611b3907606c0819e2496479bee27498ab61292c32ae30136904859",
+   "bytes": 426,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/nhanes_confounder_sensitivity_analysis/base/software/python_with_task_deps.sh"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "91d80a9e0856bb768942b95f4280a8eb9f761b272f82e0e45ac86093c209c77d",
+   "bytes": 2945,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "c8eac34a0bc01e93f94654128bf5f66d3f52bdb5839fd19e804c993d1149d4dc",
+   "bytes": 2223,
+   "mode": "0o664",
+   "from": "stored"
+  }
+ ],
+ "empty_dirs": []
+}

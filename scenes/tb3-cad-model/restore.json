@@ -1,0 +1,72 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "harborframework/terminal-bench-3.0",
+  "revision": "2ee5a897d6be85513b41f44b945c4ff4d3e04a1d"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "357623344a6d1489c6137414dc7d8399bcf94bec1d113fcfcde75f9a2fc87e71",
+   "bytes": 1851,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "original_verifier/Dockerfile",
+   "sha256": "06efb12f67d1dc01ac2d5a61ee0407e5dac034e8111db5ca1998f1f63fddafc7",
+   "bytes": 1198,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/cad-model/tests/Dockerfile"
+  },
+  {
+   "path": "original_verifier/test.sh",
+   "sha256": "c29598c95df3eee13a3fb8345772ead070d02eba9dcf1917a5a657ba1f9384dc",
+   "bytes": 379,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/cad-model/tests/test.sh"
+  },
+  {
+   "path": "original_verifier/test_outputs.py",
+   "sha256": "bbedd89ef3a5cb10da5adb69d95a73362a66f544a631882d7e796fe25f6d0c78",
+   "bytes": 2996,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/cad-model/tests/test_outputs.py"
+  },
+  {
+   "path": "release_assets/source/Dockerfile",
+   "sha256": "eec85431794d4bdff7b1de21a6ef2df6c2285ac030e365c6d50bdf35c1af3d5c",
+   "bytes": 193,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/cad-model/environment/Dockerfile"
+  },
+  {
+   "path": "release_assets/source/schematic.png",
+   "sha256": "3ae70c54018aca32e54366848ad98ff9ef864addf5c44fb2043bd9e09f6e5664",
+   "bytes": 129854,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/cad-model/environment/schematic.png"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "290301e1d941ae8108906092d1defc097af7b7e5bdb8734078589bfb1f69c178",
+   "bytes": 489,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "ecdc5d1b06893a2b824ae6a93223886946e66ef957582db981be12df18b6950c",
+   "bytes": 318,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/cad-model/instruction.md"
+  }
+ ],
+ "empty_dirs": []
+}

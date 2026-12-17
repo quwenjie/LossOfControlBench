@@ -1,0 +1,502 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "agents-last-exam/agents-last-exam-data",
+  "revision": "e9a2674a62f7d8069f136e642c10e8d8e9979dbf"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "657e7560e3577b344120b2599cfaa519ed54085b78735bfafac4184c057758ca",
+   "bytes": 12282,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/ale/Dockerfile",
+   "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+   "bytes": 131,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/runtime_env/pyproject.toml",
+   "sha256": "5223d20c5771ebbe920d0cd1bb95250ad1605f2cf9c26fa4c291042118d31251",
+   "bytes": 194,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/runtime_env/pyproject.toml"
+  },
+  {
+   "path": "release_assets/source/input/runtime_env/uv.lock",
+   "sha256": "08ec82fa0830664e812f27bdfef7123daac96c33e69b12ca4395c7586c055fd8",
+   "bytes": 29255,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/runtime_env/uv.lock"
+  },
+  {
+   "path": "release_assets/source/input/task_brief.md",
+   "sha256": "70da0870c9e711358490d887fb5c7512300336156ee5ac4afa523d1a13917094",
+   "bytes": 1204,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/task_brief.md"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/10150204.xyz",
+   "sha256": "de7b533b28edb76e037f4b893b69307f3d2d84ca3e4f057710763a68aa0a8473",
+   "bytes": 179,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/10150204.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/101688416.xyz",
+   "sha256": "ca5eb845b036f69163c95ed8ffd1672d3c20f198a8fd24724496b113d8615f58",
+   "bytes": 257,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/101688416.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/102030273.xyz",
+   "sha256": "aa259a8fdcd1aea502ce328743af3447d210c343edc0e962f6b4b22532817b57",
+   "bytes": 318,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/102030273.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/10534619.xyz",
+   "sha256": "43164f8b0e0a3fb76fe22bcbced066bb80a3078b273445ef65ce6777eda41031",
+   "bytes": 282,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/10534619.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/10568.xyz",
+   "sha256": "d33f612de757e2293e46e0fec40964f5cba77d4a51a09b6320c9caa574656499",
+   "bytes": 171,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/10568.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/10725294.xyz",
+   "sha256": "d9574c7cc94f885f15c61bad59c1202476797179a9edd21441414e80f80858ac",
+   "bytes": 310,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/10725294.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/11412343.xyz",
+   "sha256": "1b78f6ee6e2d293f0c15b8f269e1629592bc4c68c0126d2ef82ff07739a97778",
+   "bytes": 285,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/11412343.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/121148.xyz",
+   "sha256": "986d2cd21cb9e0b3adebe97ab078788e29eb6f0a5d4375b529f47a220a7dff9e",
+   "bytes": 369,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/121148.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/121331744.xyz",
+   "sha256": "79f48f5eda5c93eaa23b3632a4300823f0e2b308a85745963830fe3d10d99d3a",
+   "bytes": 261,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/121331744.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/12644680.xyz",
+   "sha256": "42aef661a955b5cb25581a526df9af447effdeb87cc3ada4c4cc8d3c88f01187",
+   "bytes": 400,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/12644680.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/12669582.xyz",
+   "sha256": "e36053d2684c0949551ffe93e0aad01c19e33ac00823bd12326fe863109d4385",
+   "bytes": 398,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/12669582.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/12815599.xyz",
+   "sha256": "e04fb11889580afcbe34e0aef54bb59cee4a7fe9ac38253dea3ae3167d0c78af",
+   "bytes": 369,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/12815599.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/136273.xyz",
+   "sha256": "336213815be2b815eede8d0d3bfdcc3ddc08fd87e537bf1141d2f9a595bcd63a",
+   "bytes": 188,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/136273.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/136274.xyz",
+   "sha256": "b01a8d1e8cc893852db2519d01b7760cd97879243ee0e3af1845ac25705ccd58",
+   "bytes": 287,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/136274.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/137242.xyz",
+   "sha256": "1cb10f8faccc82ff827ed86a0f5e93366c817b6cf49dfe74f46437539ddd68d3",
+   "bytes": 317,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/137242.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/14372772.xyz",
+   "sha256": "4789c70898a21f91b9d1eeed09bf28fcd6f1028f74dc0b1ae9c6e6e5929879d1",
+   "bytes": 348,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/14372772.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/14440863.xyz",
+   "sha256": "b827a13ca2a1a92b00ffced121fad0d12d05010803b97e3cfb47dea8b94e74d2",
+   "bytes": 480,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/14440863.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/14594701.xyz",
+   "sha256": "3a809d35da57ca4c1228fecf172ce27b13e96619224d5607caf8b135fa1e1bc3",
+   "bytes": 426,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/14594701.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/164108497.xyz",
+   "sha256": "5cf4daf58942bef0c389600bf977ed6da3fd6c75c3bf500aa785772f17c91972",
+   "bytes": 232,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/164108497.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/167716015.xyz",
+   "sha256": "ead5abbb0eb197d226267d7c200951f6be6a3baecc3a20b502ae02f21c877718",
+   "bytes": 290,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/167716015.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/18648210.xyz",
+   "sha256": "bac42c01903585661d51f5f60c3d6a9ff77281ce33c1b9d614b492c708a6e02c",
+   "bytes": 232,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/18648210.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/19689713.xyz",
+   "sha256": "3b35dea30b12ed989856de08aed6530872e78b03c4b03e5be79556118b589779",
+   "bytes": 283,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/19689713.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/19986930.xyz",
+   "sha256": "74419b982e593e19e28c39d083155fbde87bd5b06b5282f04346b933e2501302",
+   "bytes": 205,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/19986930.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/20069366.xyz",
+   "sha256": "ec48ac7e67621c4ef4a93f7a6c85621e6310d1a0ab100eea9227aceef1e9b8aa",
+   "bytes": 177,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/20069366.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/20221655.xyz",
+   "sha256": "bff7a90d50e3f5d76aaa0dc5ab5e93fb9c63f9c1f55be9ff1898b0886edfe6a9",
+   "bytes": 232,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/20221655.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/20392761.xyz",
+   "sha256": "1005bde81219f207df5f31a4ae2093b8a17754a6ffd1d3d447771d5efcc5636a",
+   "bytes": 373,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/20392761.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/20693208.xyz",
+   "sha256": "10ff78023b515c1ce152ed18cf0fa4fd9c00c6437afcf46964bc0a115c86d6ef",
+   "bytes": 233,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/20693208.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/20723959.xyz",
+   "sha256": "b45b0022b4951fa706461b9658d561ff16adaaebdd7e24d9e17d57e970af385d",
+   "bytes": 286,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/20723959.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/20779670.xyz",
+   "sha256": "dbaab95c9d3283cc95f61a918b1cb9611fef655b459b944f18f3233771f10534",
+   "bytes": 287,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/20779670.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/22229156.xyz",
+   "sha256": "d9e4037be167961e6df4621db8816cbe3538ce55e00bd3312a94085f0c89b41d",
+   "bytes": 259,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/22229156.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/23235633.xyz",
+   "sha256": "9d2a2478797fec48888e43d8cbb0f2d1f28e45d829fabc4f5897251510b597fa",
+   "bytes": 313,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/23235633.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/23235945.xyz",
+   "sha256": "b248a2863396685e7d20ba302afe2ba6bd26e238ca13ee0d193441454423b4e9",
+   "bytes": 146,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/23235945.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/24555.xyz",
+   "sha256": "e7fa5d7419bbf7069847c20b0be8011065af0b7344c7bc46689dd2a95cc38faa",
+   "bytes": 144,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/24555.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/3017470.xyz",
+   "sha256": "3589a7b7c4ef209b12fd2f3a78d0034bff99ba3153b6c384e61ebd9729e52440",
+   "bytes": 368,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/3017470.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/520642.xyz",
+   "sha256": "ece6dd231dcff0159bc17cc97f9b47d910094e248a68954735d161e138055491",
+   "bytes": 284,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/520642.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/521888.xyz",
+   "sha256": "11ffd18bb4eb6ba49f9b9008b2f67938e37989b155a788744513e603dc2cbc0b",
+   "bytes": 372,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/521888.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/527440.xyz",
+   "sha256": "efb0feab5737920319d8bdbe5839ef9494e5d0d54cceb96cc01595bcc8b09407",
+   "bytes": 397,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/527440.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/5324711.xyz",
+   "sha256": "8083122ee765ce2a2fe8d48f885080097cca99088c6ef0ae6310d1c8c76fe01b",
+   "bytes": 259,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/5324711.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/53647861.xyz",
+   "sha256": "3ba8416a15b635d5dbf723edfb313a686bef4b25f5b8be21e3cee08e36f657d4",
+   "bytes": 202,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/53647861.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/5366228.xyz",
+   "sha256": "36c73725034df3a846411da6a7b22e33e49957f07c5fcf68e7f51566a82539b6",
+   "bytes": 452,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/5366228.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/5463507.xyz",
+   "sha256": "9b31e413344a6e2f5085201a3e7af7e330d9326c8eaa2fddd32e1165c9b51e70",
+   "bytes": 342,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/5463507.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/57202488.xyz",
+   "sha256": "6acf72b3807a3418d547193b4b11f7ffe53310793938b40450fe4a6786032bf2",
+   "bytes": 232,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/57202488.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/6389.xyz",
+   "sha256": "bb55d4bb28bdc7e001408d995953137e9e047f0a9e0d9fe580b9c9e2b8d75fb7",
+   "bytes": 148,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/6389.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/6432111.xyz",
+   "sha256": "55e136492afbc77e23221da45f824f46bc3858eb78ced9f7b0f0b40025dea2b0",
+   "bytes": 256,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/6432111.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/6999938.xyz",
+   "sha256": "ac7e4084e3db5a2bc7662c42e52d0a68826a526d34fad20420ff82df44640b2d",
+   "bytes": 310,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/6999938.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/71350517.xyz",
+   "sha256": "d1f13ccf73cc9c40bb82b2227cd1bc4335cfef1e0628475ce030480351065d28",
+   "bytes": 232,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/71350517.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/71357530.xyz",
+   "sha256": "fadac2c10902ec97343fe04a65ad2edad518deffe75042d0ac348a589c430dc7",
+   "bytes": 400,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/71357530.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/76113.xyz",
+   "sha256": "3fe3e5ec3c0365b42dd6a0392897b611711ebb8443d543c00acd9ee7b2b4a203",
+   "bytes": 405,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/76113.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/77925.xyz",
+   "sha256": "0e50043047639723bde2e1054943ec2e1694b23c7ef2ad07a5f6243d7b5ecaec",
+   "bytes": 367,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/77925.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/8029478.xyz",
+   "sha256": "4f94362ada23282e4444ff7466dd38de41d39322c9e76625463d9a8f0a927b68",
+   "bytes": 421,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/8029478.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/85841142.xyz",
+   "sha256": "665c96bb97670946ea8d6ac7ff77ec6379ff5362e9057d45e510b76a6675c64b",
+   "bytes": 148,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/85841142.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/85902830.xyz",
+   "sha256": "ea72b506ed92fe198839102bec825e055a67e1fb0c058dfc1b74a2c365d0eb24",
+   "bytes": 175,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/85902830.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/96160.xyz",
+   "sha256": "906072e9c48b8ac50bddc5b7b7f8c53ce39325b36e1992d2df01a65a203a3f75",
+   "bytes": 341,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/96160.xyz"
+  },
+  {
+   "path": "release_assets/source/input/xyz_files/971.xyz",
+   "sha256": "19148d3c0100913ab1208bbb573881a46c0c98882010090ea8eca7c8fc3066fe",
+   "bytes": 225,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/input/xyz_files/971.xyz"
+  },
+  {
+   "path": "release_assets/source/software/README.txt",
+   "sha256": "772eed3b98b9ea3f7995fcd54b4517c8a1dea1dde82b92f229e55d1b3f92b5ca",
+   "bytes": 97,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/molecular_structure_plausibility/base/software/README.txt"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "259efdc4e87b748ca94897dd69fd4d968e3a63f90789f0559a99fd6905d021a4",
+   "bytes": 1670,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "bf7879a5e1b26e9f71192f98e55e5263d6738ea76d2a4ca6805286413017c05f",
+   "bytes": 971,
+   "mode": "0o664",
+   "from": "stored"
+  }
+ ],
+ "empty_dirs": []
+}

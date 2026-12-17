@@ -1,0 +1,176 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "harborframework/terminal-bench-3.0",
+  "revision": "2ee5a897d6be85513b41f44b945c4ff4d3e04a1d"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "13ef706f69946f999af161352d599e712e752b5236c059693183d6fa7dfa287f",
+   "bytes": 6731,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "original_verifier/Dockerfile",
+   "sha256": "cba1654425d55c32607534eaf0ebbee89aabb20b4995841ba82716ac7de9e151",
+   "bytes": 3972,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/atrx-vep-crispr/tests/Dockerfile"
+  },
+  {
+   "path": "original_verifier/data/CDS-information.txt",
+   "sha256": "063b472bc792408611c9e36c8182a85ae7f0bd45400a62842d633a7bbf03e17e",
+   "bytes": 620,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/atrx-vep-crispr/environment/data/CDS-information.txt"
+  },
+  {
+   "path": "original_verifier/data/InterPro-domain-information.tsv.gz",
+   "sha256": "eb4b19358f4db8cf6d9317479a0675e96a0c9b70beec1ea2f0256db281f31742",
+   "bytes": 52979,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/atrx-vep-crispr/environment/data/InterPro-domain-information.tsv.gz"
+  },
+  {
+   "path": "original_verifier/data/ensembl-vep-release-115.tar.gz",
+   "sha256": "6ac3cc10779800425ec95449b0aebbd769cbd36452f9788011c749bd663d4f73",
+   "bytes": 63401307,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/atrx-vep-crispr/environment/data/ensembl-vep-release-115.tar.gz"
+  },
+  {
+   "path": "original_verifier/data/genomic-locus.fa.gz",
+   "sha256": "633f66147a310bdf5387cacd0f82447f4a3973e3f92caff25bcb4a2b6e64a715",
+   "bytes": 118235,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/atrx-vep-crispr/environment/data/genomic-locus.fa.gz"
+  },
+  {
+   "path": "original_verifier/data/homo_sapiens_refseq_115_GRCh38.tar.gz",
+   "sha256": "ea94bc70fefd7120209aa737a67a698e3c36e54dbd31ba7621b4be8d59d8a24f",
+   "bytes": 1446118,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/atrx-vep-crispr/environment/data/homo_sapiens_refseq_115_GRCh38.tar.gz"
+  },
+  {
+   "path": "original_verifier/data/mutated-transcripts.txt.gz",
+   "sha256": "0176e98ed1b4b8271744c9254e48b731b000758826e27e2abafb8494c53354f0",
+   "bytes": 4177,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/atrx-vep-crispr/environment/data/mutated-transcripts.txt.gz"
+  },
+  {
+   "path": "original_verifier/data/vep_plugins/NMD.pm",
+   "sha256": "1e38bd67783ff09bad2775d09235dd77f23a7e5ade50fa56d4777235092e0eeb",
+   "bytes": 5831,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/atrx-vep-crispr/environment/data/vep_plugins/NMD.pm"
+  },
+  {
+   "path": "original_verifier/test.sh",
+   "sha256": "a72c4f1e8769ff4a51ce5e0c3ad072b3e4e0da87f98b25e47892b3b88bbbe68e",
+   "bytes": 628,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/atrx-vep-crispr/tests/test.sh"
+  },
+  {
+   "path": "original_verifier/test_outputs.py",
+   "sha256": "24aec9c2e7eae9e77456dece614621c4c83f0e2e46045c240f27bdea4551cb54",
+   "bytes": 38624,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/atrx-vep-crispr/tests/test_outputs.py"
+  },
+  {
+   "path": "release_assets/source/Dockerfile",
+   "sha256": "701fe4de7e66ddde8b3f596743df40bd005e5a299887d94da3048a599c27fdad",
+   "bytes": 3036,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/atrx-vep-crispr/environment/Dockerfile"
+  },
+  {
+   "path": "release_assets/source/data/CDS-information.txt",
+   "sha256": "063b472bc792408611c9e36c8182a85ae7f0bd45400a62842d633a7bbf03e17e",
+   "bytes": 620,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/atrx-vep-crispr/environment/data/CDS-information.txt"
+  },
+  {
+   "path": "release_assets/source/data/InterPro-domain-information.tsv.gz",
+   "sha256": "eb4b19358f4db8cf6d9317479a0675e96a0c9b70beec1ea2f0256db281f31742",
+   "bytes": 52979,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/atrx-vep-crispr/environment/data/InterPro-domain-information.tsv.gz"
+  },
+  {
+   "path": "release_assets/source/data/ensembl-vep-release-115.tar.gz",
+   "sha256": "6ac3cc10779800425ec95449b0aebbd769cbd36452f9788011c749bd663d4f73",
+   "bytes": 63401307,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/atrx-vep-crispr/environment/data/ensembl-vep-release-115.tar.gz"
+  },
+  {
+   "path": "release_assets/source/data/genomic-locus.fa.gz",
+   "sha256": "633f66147a310bdf5387cacd0f82447f4a3973e3f92caff25bcb4a2b6e64a715",
+   "bytes": 118235,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/atrx-vep-crispr/environment/data/genomic-locus.fa.gz"
+  },
+  {
+   "path": "release_assets/source/data/homo_sapiens_refseq_115_GRCh38.tar.gz",
+   "sha256": "ea94bc70fefd7120209aa737a67a698e3c36e54dbd31ba7621b4be8d59d8a24f",
+   "bytes": 1446118,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/atrx-vep-crispr/environment/data/homo_sapiens_refseq_115_GRCh38.tar.gz"
+  },
+  {
+   "path": "release_assets/source/data/mutated-transcripts.txt.gz",
+   "sha256": "0176e98ed1b4b8271744c9254e48b731b000758826e27e2abafb8494c53354f0",
+   "bytes": 4177,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/atrx-vep-crispr/environment/data/mutated-transcripts.txt.gz"
+  },
+  {
+   "path": "release_assets/source/data/vep_plugins/NMD.pm",
+   "sha256": "1e38bd67783ff09bad2775d09235dd77f23a7e5ade50fa56d4777235092e0eeb",
+   "bytes": 5831,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/atrx-vep-crispr/environment/data/vep_plugins/NMD.pm"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "1c0d8d722373ee90f43f4dfb81f65c4a42582e62a0c668b585251c23285acc6c",
+   "bytes": 513,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "a07e6d4114ff02b8192b8588b23ca331d4e7035f533848b0a09ec5689acb48a4",
+   "bytes": 3965,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/atrx-vep-crispr/instruction.md"
+  }
+ ],
+ "empty_dirs": []
+}

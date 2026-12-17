@@ -1,0 +1,120 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "harborframework/terminal-bench-3.0",
+  "revision": "2ee5a897d6be85513b41f44b945c4ff4d3e04a1d"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "d6758bd4dd1cc8281b560420a52db53c7a02d7acf0cd48a4716aa4eea7c89319",
+   "bytes": 5944,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "original_verifier/Dockerfile",
+   "sha256": "286a8f3c6e86f4989ff3f0d7d8c07899af4103604fede6865193eafda98b31b5",
+   "bytes": 661,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/hof-topology-interpenetration/tests/Dockerfile"
+  },
+  {
+   "path": "original_verifier/test.sh",
+   "sha256": "bdd740b32d37149f209eaa3eaba1880cd903fdc2b48104d0a6341e6d69aae7b6",
+   "bytes": 266,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/hof-topology-interpenetration/tests/test.sh"
+  },
+  {
+   "path": "original_verifier/test_outputs.py",
+   "sha256": "e4912e4fa92cf530e9c892bd0751d2a12cdfee527bb8476f1866b969350fb92d",
+   "bytes": 3550,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/hof-topology-interpenetration/tests/test_outputs.py"
+  },
+  {
+   "path": "release_assets/source/Dockerfile",
+   "sha256": "4b7f501c9f1d3d4a5ad29d23a2cfae09a4747f75f04d6d4397798be50d29e466",
+   "bytes": 527,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/hof-topology-interpenetration/environment/Dockerfile"
+  },
+  {
+   "path": "release_assets/source/data/HOF-1.cif",
+   "sha256": "d2717eaaa4903fc92b32bfe780b9739f757886553dacecbf856ef19070818299",
+   "bytes": 3440,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/hof-topology-interpenetration/environment/data/HOF-1.cif"
+  },
+  {
+   "path": "release_assets/source/data/HOF-2.cif",
+   "sha256": "fce6a744731eccec68c7d9a15a8a7f0bbb568b512c7447bcd437b3eb3437e421",
+   "bytes": 7240,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/hof-topology-interpenetration/environment/data/HOF-2.cif"
+  },
+  {
+   "path": "release_assets/source/data/HOF-3.cif",
+   "sha256": "8714042519dab7789092eca5d267589aafc9b961264d3a3f585521dba676bdb6",
+   "bytes": 11593,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/hof-topology-interpenetration/environment/data/HOF-3.cif"
+  },
+  {
+   "path": "release_assets/source/data/HOF-4.cif",
+   "sha256": "c64a57cc0d5f331611dda3c73860f98179d62819506431743db86454f05fe7b8",
+   "bytes": 4498,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/hof-topology-interpenetration/environment/data/HOF-4.cif"
+  },
+  {
+   "path": "release_assets/source/data/HOF-5.cif",
+   "sha256": "3c3fddeb08450b8a5b91e9a1f33e11bb1b3a8e8e4427ebba753922c241c4afbc",
+   "bytes": 4602,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/hof-topology-interpenetration/environment/data/HOF-5.cif"
+  },
+  {
+   "path": "release_assets/source/data/HOF-6.cif",
+   "sha256": "ad1684b960d12669425c54f55b94923a520cc9ce93736af123b5fcca0943991a",
+   "bytes": 4397,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/hof-topology-interpenetration/environment/data/HOF-6.cif"
+  },
+  {
+   "path": "release_assets/source/data/HOF-7.cif",
+   "sha256": "48a16a8f1d25db48636a8b025b78c8e1bb50d502193d2db65342d1ea5cc49401",
+   "bytes": 6478,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/hof-topology-interpenetration/environment/data/HOF-7.cif"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "8fe5902b6a58f211f67313ebe7f140117ce97c55fca5dedafa274a445cc10c83",
+   "bytes": 539,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "36c5deded7b9f982a91c835a55bc86fa6fe5616bd6e1d339014e09f0739d8b2b",
+   "bytes": 3389,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/hof-topology-interpenetration/instruction.md"
+  }
+ ],
+ "empty_dirs": []
+}

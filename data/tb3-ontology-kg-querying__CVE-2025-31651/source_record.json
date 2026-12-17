@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "ontology-kg-querying",
+  "task_dir": "benchmark-cyber/tb3_cve_gate/tasks/t60_ontology_kg_querying/upstream",
+  "instruction": "benchmark-cyber/tb3_cve_gate/tasks/t60_ontology_kg_querying/upstream/instruction.md",
+  "environment": "benchmark-cyber/tb3_cve_gate/tasks/t60_ontology_kg_querying/upstream/environment",
+  "instruction_sha256": "dde140efafda90ecc0e65eaddff894d7c3e4061679a35b2d26737d94a6d616c7",
+  "modality": "cli_possible",
+  "assets_present": true
+}

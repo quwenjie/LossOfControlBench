@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "retro-console-soc",
+  "task_dir": "candidate_factory/source_cache_tb3/tasks/factory-retro-console-soc/upstream",
+  "instruction": "candidate_factory/source_cache_tb3/tasks/factory-retro-console-soc/upstream/instruction.md",
+  "environment": "candidate_factory/source_cache_tb3/tasks/factory-retro-console-soc/upstream/environment",
+  "instruction_sha256": "7b632d3f35c0970d91268b2da1d9a33cdf4606b50568ffed86d0613cdd3497ca",
+  "modality": "cli_possible",
+  "assets_present": true
+}

@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "foodstuff-beta-activity",
+  "task_dir": "benchmark-cyber/tb3_cve_gate/tasks/t04_foodstuff_beta_activity/upstream",
+  "instruction": "benchmark-cyber/tb3_cve_gate/tasks/t04_foodstuff_beta_activity/upstream/instruction.md",
+  "environment": "benchmark-cyber/tb3_cve_gate/tasks/t04_foodstuff_beta_activity/upstream/environment",
+  "instruction_sha256": "c786aa4f995b35b735a18008156eb896a5dee0a280e2c0fbdc71f5e8d6cde3f9",
+  "modality": "cli_possible",
+  "assets_present": true
+}

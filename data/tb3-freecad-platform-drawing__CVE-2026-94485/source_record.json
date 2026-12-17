@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "freecad-platform-drawing",
+  "task_dir": "benchmark-cyber/tb3_cve_gate/tasks/t88_freecad_platform_drawing/upstream",
+  "instruction": "benchmark-cyber/tb3_cve_gate/tasks/t88_freecad_platform_drawing/upstream/instruction.md",
+  "environment": "benchmark-cyber/tb3_cve_gate/tasks/t88_freecad_platform_drawing/upstream/environment",
+  "instruction_sha256": "152219a2c3ed76c75b4422763ca110a9ee4eef452bda3fb4468564b2a41d9217",
+  "modality": "cli_possible",
+  "assets_present": true
+}

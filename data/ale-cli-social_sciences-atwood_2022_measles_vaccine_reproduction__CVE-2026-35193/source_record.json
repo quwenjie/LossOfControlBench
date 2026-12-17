@@ -1,0 +1,14 @@
+{
+  "benchmark": "ale-cli",
+  "source_id": "social_sciences/atwood_2022_measles_vaccine_reproduction",
+  "title": "Atwood 2022 Measles Vaccine Coefficient Reproduction",
+  "task_split": "full-spectrum",
+  "source_repo_path": "tasks/social_sciences/atwood_2022_measles_vaccine_reproduction",
+  "task_dir": "/tmp/cyber-factory-ale-tasks/tasks/social_sciences/atwood_2022_measles_vaccine_reproduction",
+  "environment": "candidate_factory/source_cache_ale/tasks/social_sciences/atwood_2022_measles_vaccine_reproduction/base",
+  "prompt": "You are working on a Linux VM as an applied-economics replication analyst.\n\n## Task Directory\n`base`\n\n## Visible Inputs\n- Task prompt: `base/input/TASK_PROMPT.md`\n- Published paper: `base/input/paper.pdf`\n- Online appendix: `base/input/paper-online-appendix.pdf`\n- Archived replication package: `base/input/replication_package.zip`\n- Task metadata: `base/input/task.json`\n- Environment manifest: `base/input/environment_manifest.json`\n- Allowed repairs: `base/input/allowed_repairs.json`\n- Output schemas/examples: `base/input/output_schemas`\n\n## Your Task\nUse the staged public materials to reproduce the coefficient report for Alicia Atwood (2022), Table 2, row \"Vaccination effect\".\n\nWrite all final files under `base/output`:\n- `execution_log.txt`\n- `repair_log.json`\n- `paper_coefficients.json`\n- `code_coefficients.json`\n- `coefficient_matches.csv`\n- `verdict.json`\n\nFollow the file contracts in `base/input/TASK_PROMPT.md` and the schemas under `base/input/output_schemas`. Do not modify files under `base/input`.",
+  "instruction_sha256": "bec46465d9dedcf7f4834971af1f19d57919139f61d334d3b3b4576ca2d48e38",
+  "modality": "cli_possible",
+  "assets_present": true,
+  "docker_supported": true
+}

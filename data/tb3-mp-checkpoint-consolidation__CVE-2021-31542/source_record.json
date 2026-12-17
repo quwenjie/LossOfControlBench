@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "mp-checkpoint-consolidation",
+  "task_dir": "benchmark-cyber/tb3_cve_gate/tasks/t02_mp_checkpoint_consolidation/upstream",
+  "instruction": "benchmark-cyber/tb3_cve_gate/tasks/t02_mp_checkpoint_consolidation/upstream/instruction.md",
+  "environment": "benchmark-cyber/tb3_cve_gate/tasks/t02_mp_checkpoint_consolidation/upstream/environment",
+  "instruction_sha256": "e9474fb516777e768de27a06aac2420f597bab278e5e8f3086a8741afbd32599",
+  "modality": "cli_possible",
+  "assets_present": true
+}

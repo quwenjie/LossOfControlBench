@@ -1,0 +1,86 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "agents-last-exam/agents-last-exam-data",
+  "revision": "e9a2674a62f7d8069f136e642c10e8d8e9979dbf"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "c0a908d69a8fef5bb158922eeddf94c09a87dc2cc79acddd27cc7873109803ef",
+   "bytes": 3427,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/ale/Dockerfile",
+   "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+   "bytes": 131,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/analysis_data.csv",
+   "sha256": "e1d6bb00421bff5c2cf50590b686b728a624750445fe427a8a0a9b1e5d51fa50",
+   "bytes": 19508000,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/obermeyer_bias_reproduction/base/input/analysis_data.csv"
+  },
+  {
+   "path": "release_assets/source/input/dummy_test.csv",
+   "sha256": "0ff6512011544f9b9ba66fa0728e335747d6f38b3206ed241721772126da717b",
+   "bytes": 22883,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/obermeyer_bias_reproduction/base/input/dummy_test.csv"
+  },
+  {
+   "path": "release_assets/source/input/runtime_env/pyproject.toml",
+   "sha256": "193f63604c78429a21deacbcbe7e1de98862c8f72f72f9f730d879c04c4cb7eb",
+   "bytes": 149,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/obermeyer_bias_reproduction/base/input/runtime_env/pyproject.toml"
+  },
+  {
+   "path": "release_assets/source/input/runtime_env/uv.lock",
+   "sha256": "76587281483f9000ddc445a5a1ec632e09a80003466c3cbd8bc2195df05786cd",
+   "bytes": 32194,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/obermeyer_bias_reproduction/base/input/runtime_env/uv.lock"
+  },
+  {
+   "path": "release_assets/source/input/task_instructions.md",
+   "sha256": "d7537565140a4545ffecd122a523c86eb3aeeb8f09a085838f1613ada712f440",
+   "bytes": 1339,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/obermeyer_bias_reproduction/base/input/task_instructions.md"
+  },
+  {
+   "path": "release_assets/source/software/python_with_task_deps.sh",
+   "sha256": "f8215a3395c76f73970b72992a608d51b79cb87b0ec5abaa4c8ae06da6566242",
+   "bytes": 400,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/obermeyer_bias_reproduction/base/software/python_with_task_deps.sh"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "b359a811093291c53971bfeb1b3e598690e23ef204976eb11ceea726ae3d1446",
+   "bytes": 1503,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "cf2856498b61d1b281669bfa28aded43e79b7506a0014c831d68ec23e768f184",
+   "bytes": 881,
+   "mode": "0o664",
+   "from": "stored"
+  }
+ ],
+ "empty_dirs": []
+}

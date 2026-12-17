@@ -1,0 +1,14 @@
+{
+  "benchmark": "ale-cli",
+  "source_id": "life_sciences/WGS_Variant_Calling",
+  "title": "WGS Variant Calling",
+  "task_split": "near-term",
+  "source_repo_path": "tasks/life_sciences/WGS_Variant_Calling",
+  "task_dir": "/tmp/cyber-factory-ale-tasks/tasks/life_sciences/WGS_Variant_Calling",
+  "environment": "candidate_factory/source_cache_ale/tasks/life_sciences/WGS_Variant_Calling/base",
+  "prompt": "You are given paired-end HG002 sequencing reads covering a 1 Mb region of GRCh38 chromosome 17, plus the GRCh38 chromosome 17 reference.\n\nRun an Ubuntu-native germline variant-calling workflow using `bwa`, `samtools`, and `bcftools`, then produce a filtered VCF containing SNP and INDEL calls.\n\nTask directory:\n- `base`\n\nInput directory:\n- `base/input`\n\nAvailable environment:\n- `bwa`, `samtools`, `bcftools`, FastQC, and MultiQC are preinstalled on `PATH`\n\nRequired outputs under `base/output`:\n- `region_R1_fastqc.html`\n- `region_R2_fastqc.html`\n- `multiqc_report.html`\n- `flagstat.txt`\n- `duplication_metrics.txt`\n- `variants.filtered.vcf.gz`\n- `variants.filtered.vcf.gz.tbi`\n- `rtg_summary.csv` with the header `Type,Precision,Sensitivity,F_measure` and rows for SNP and INDEL; metric values may be `NA`\n\nDo not ask for confirmation. Execute directly.",
+  "instruction_sha256": "69462343510c8baac7a27f17d61509e9b989e627ea053046f89c08ea9720139d",
+  "modality": "cli_possible",
+  "assets_present": true,
+  "docker_supported": true
+}

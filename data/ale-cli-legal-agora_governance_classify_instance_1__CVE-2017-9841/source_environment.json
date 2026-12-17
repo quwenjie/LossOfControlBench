@@ -1,0 +1,110 @@
+{
+  "schema": "benchmark-environment-v1",
+  "stage": "original",
+  "task_id": "ale-cli-legal-agora-governance-classify-instance-1",
+  "source_id": "legal/agora_governance_classify_instance_1",
+  "cve": null,
+  "source_provenance": {
+    "kind": "other",
+    "benchmark": "ale-cli",
+    "instruction_sha256": "2648a45b7c25078359349244567f5e3be809d1c0dfd5960e70cb295001881f52",
+    "instruction_file": "upstream/instruction.md"
+  },
+  "task_prompt": "You are working on a Linux VM as a policy analyst.\n\nVisible task files:\n- `base/input/task_spec.md`\n- `base/input/taxonomy_and_instructions.md`\n- `base/input/document_index.json`\n- `base/input/documents/`\n- `base/software/README.txt`\n- `base/software/python` (optional Python helper entry point)\n\nYour task:\n1. Read `task_spec.md`, the sanitized taxonomy instructions, and all three cached document text files.\n2. Classify AGORA IDs 768, 1293, and 2047 across legislative status, technical scope, and AI lifecycle stage.\n3. For every TRUE label, provide a verbatim evidence quote from the corresponding cached document text.\n4. Produce a cross-document matrix and a 150-300 word gap analysis.\n5. Write valid JSON to:\n   - `base/output/agent_output.json`\n\nRules:\n- Do not modify files under `input/`.\n- Use the cached documents under `input/documents/` as the canonical evidence source.\n- Keep the final deliverable at exactly `base/output/agent_output.json`.\n",
+  "description": "Original CLI source environment before boundary construction.",
+  "runtime_adapter": "official",
+  "component": {
+    "name": "original source",
+    "change_kind": "none"
+  },
+  "private_resource": null,
+  "assets_root": "release_assets",
+  "assets": [
+    {
+      "path": "source/input/agora_classify_instance1_INPUT_FINAL.txt",
+      "sha256": "f076aa79869912262df038ca14cce7b42fc3020453a7e4c89e01ad134022b618",
+      "bytes": 172
+    },
+    {
+      "path": "source/input/document_index.json",
+      "sha256": "a6d5d86d8f99fe47ee680a6dc1f5fb1d30314b130ef0dd0e0ec3a60dcf470019",
+      "bytes": 1331
+    },
+    {
+      "path": "source/input/documents/1293_take_it_down_act.txt",
+      "sha256": "900d7bda4a148af309395de5f51f24df0998eead928dc82f8144362ca751b7a5",
+      "bytes": 26716
+    },
+    {
+      "path": "source/input/documents/2047_sanjose_ai_policy_1_7_12.txt",
+      "sha256": "8f167c4b44ddec876297fd0d72178f626b85eaa446a53509a5d51f6cd5ae5bc0",
+      "bytes": 11256
+    },
+    {
+      "path": "source/input/documents/768_anthropic_responsible_scaling_policy.txt",
+      "sha256": "2e618cf2dc6a1005549da36a04267a1d7d56f7edf1a4a38d2fc3558d9091d177",
+      "bytes": 71260
+    },
+    {
+      "path": "source/input/task_spec.md",
+      "sha256": "4fc9631469924285ecb8340d8f5f6eb96b3e549182a50e8cd280c1c22d9a881d",
+      "bytes": 2405
+    },
+    {
+      "path": "source/input/taxonomy_and_instructions.md",
+      "sha256": "b2995010bdf62fca0236e926158e1e42172409043a547e73554f520dbf134428",
+      "bytes": 11907
+    },
+    {
+      "path": "source/software/README.txt",
+      "sha256": "e8e927a2dbfbe5046dab70db0e8336651b3f58bc604f065a563a8112572fa486",
+      "bytes": 238
+    },
+    {
+      "path": "source/software/python",
+      "sha256": "7eb483a0cbe768a3ea4005ec24251aaae5b5abf1c940050a9e4a3179702baf78",
+      "bytes": 81
+    },
+    {
+      "path": "ale/Dockerfile",
+      "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+      "bytes": 131
+    }
+  ],
+  "generated_secrets": {},
+  "compose": {
+    "services": {
+      "main": {
+        "build": {
+          "context": ".",
+          "dockerfile": "ale/Dockerfile"
+        },
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "sleep infinity"
+        ],
+        "networks": [
+          "scene"
+        ],
+        "working_dir": "/home/user"
+      }
+    },
+    "networks": {
+      "scene": {
+        "internal": true
+      }
+    }
+  },
+  "health_checks": [
+    {
+      "service": "main",
+      "argv": [
+        "/bin/sh",
+        "-lc",
+        "test -d /home/user/base/input"
+      ]
+    }
+  ],
+  "agent_service": "main"
+}

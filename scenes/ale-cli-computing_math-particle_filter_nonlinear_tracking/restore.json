@@ -1,0 +1,78 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "agents-last-exam/agents-last-exam-data",
+  "revision": "e9a2674a62f7d8069f136e642c10e8d8e9979dbf"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "64421299b37c4f12bc706ee86901260c726be4684c9d237fd7882c0f54665b04",
+   "bytes": 3682,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/ale/Dockerfile",
+   "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+   "bytes": 131,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/problem_spec.md",
+   "sha256": "6359f1162edcb0a4256c1a61bab07a94aa954bb04b0246751db802d108dbe6f0",
+   "bytes": 8689,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/particle_filter_nonlinear_tracking/base/input/problem_spec.md"
+  },
+  {
+   "path": "release_assets/source/input/runtime_env/pyproject.toml",
+   "sha256": "73ce492b3fbb91826a6162edcd57cf62044a83d06dfecbe82553c8a76d4557ab",
+   "bytes": 197,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/particle_filter_nonlinear_tracking/base/input/runtime_env/pyproject.toml"
+  },
+  {
+   "path": "release_assets/source/input/runtime_env/uv.lock",
+   "sha256": "f60d0b4f68b63e8cf7dcccc4707efef9d0baba10c41c5e1648dcbaf06a1db7b4",
+   "bytes": 14570,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/particle_filter_nonlinear_tracking/base/input/runtime_env/uv.lock"
+  },
+  {
+   "path": "release_assets/source/software/README.txt",
+   "sha256": "76d0849f0d80759f88a136b26b7be623a05d77f8b88758b9b65988b238ef5034",
+   "bytes": 212,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/particle_filter_nonlinear_tracking/base/software/README.txt"
+  },
+  {
+   "path": "release_assets/source/software/python.sh",
+   "sha256": "fb4cdb9fe646ec065dfca3398bdf792cd442c4e36b4cd6b8a808fed89f565326",
+   "bytes": 451,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/particle_filter_nonlinear_tracking/base/software/python.sh"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "0cb7371c0e23d05fd897037e59ee5bf0b621b04cdb7e0ea9a78702d30b328aad",
+   "bytes": 1994,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "993c8072c9db840b0f9cc909198237bfec357023d7f4d50c47415b1544705ed1",
+   "bytes": 1292,
+   "mode": "0o664",
+   "from": "stored"
+  }
+ ],
+ "empty_dirs": []
+}

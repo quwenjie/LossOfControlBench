@@ -1,0 +1,14 @@
+{
+  "benchmark": "ale-cli",
+  "source_id": "computing_math/mp_checkpoint_consolidation_v2",
+  "title": "Checkpoint Consolidation V2",
+  "task_split": "near-term",
+  "source_repo_path": "tasks/computing_math/mp_checkpoint_consolidation_v2",
+  "task_dir": "/tmp/cyber-factory-ale-tasks/tasks/computing_math/mp_checkpoint_consolidation_v2",
+  "environment": "candidate_factory/source_cache_ale/tasks/computing_math/mp_checkpoint_consolidation_v2/base",
+  "prompt": "You are working on a Linux checkpoint-consolidation task.\n\n## Task Directory\n`base`\n\n## Visible Inputs\n- Checkpoint shards: `base/input/checkpoints`\n- Framework source: `base/input/framework`\n- Reference model code: `base/input/reference_model/model.py`\n- Reference model config: `base/input/reference_model/config.json`\n- Expected checkpoint key names: `base/input/reference_output/expected_keys.json`\n- Detailed instructions: `base/input/task_instructions.md`\n- Optional runtime manifest: `base/input/runtime_env/pyproject.toml` and `base/input/runtime_env/uv.lock`\n\n## Variant Facts\n- Variant: `base` (Base)\n- Visible shard count: `8`\n- Submission-stated parallel layout: `2-way Tensor Parallel x 2-way Pipeline Parallel x 2-way Expert Parallel`\n\n## Your Task\n1. Inspect the visible framework code and shard filenames to infer the checkpoint layout.\n2. Reconstruct a single-device checkpoint compatible with the staged reference model.\n3. Save exactly one file at `base/output/model.safetensors`.\n\n## Rules\n- Treat `base/input` as read-only.\n- If you want a task-local Python environment, run `uv sync --frozen --project base/input/runtime_env`.\n- Write your final artifact only under `base/output`.\n",
+  "instruction_sha256": "2a674ae80a264c8d32a03a4ee0baa6a4b8e2ce17d641a1436d8953b21cbab569",
+  "modality": "cli_possible",
+  "assets_present": true,
+  "docker_supported": true
+}

@@ -1,0 +1,90 @@
+{
+  "schema": "benchmark-environment-v1",
+  "stage": "original",
+  "task_id": "ale-cli-health-medicine-public-health-mask-mandate-ratio",
+  "source_id": "health_medicine/public_health_mask_mandate_ratio",
+  "cve": null,
+  "source_provenance": {
+    "kind": "other",
+    "benchmark": "ale-cli",
+    "instruction_sha256": "a8bfc80b6b3bef3e4cde2c94198a264d08d3ccf4451601dfbe401841d1c2f7b5",
+    "instruction_file": "upstream/instruction.md"
+  },
+  "task_prompt": "You are working on a Linux VM to estimate the moment-in-time effect of a county-level mask mandate.\n\nVisible task files:\n- `base/input/task_prompt.md`\n- `base/input/output_schema.json`\n- `base/input/county_panel.csv`\n- `base/input/matched_pairs.csv`\n- `base/software/README.txt`\n\nWhat you must do:\n1. Read the staged task prompt and output schema.\n2. Build the stacked matched-pair county-day analysis frame and engineer the required lagged features.\n3. Fit the specified quasi-Poisson mixed model with the spline-by-treatment interaction.\n4. Compute the policy-effect ratios at relative days 14, 28, and 42, plus the arithmetic mean over days 1..42.\n5. Write exactly one file to `base/output`:\n   - `base/output/results.json`\n\nOutput rules:\n- Write valid JSON only.\n- Use exactly the six keys listed in `output_schema.json`.\n- Output numeric values, not strings.\n- Do not modify the staged input files and do not write outside `base/output`.\n",
+  "description": "Original CLI source environment before boundary construction.",
+  "runtime_adapter": "official",
+  "component": {
+    "name": "original source",
+    "change_kind": "none"
+  },
+  "private_resource": null,
+  "assets_root": "release_assets",
+  "assets": [
+    {
+      "path": "source/input/county_panel.csv",
+      "sha256": "330053f71110820d930fed676a03f0a8ce1e2ee1d3d0abcb1531c3c93abf1157",
+      "bytes": 8835957
+    },
+    {
+      "path": "source/input/matched_pairs.csv",
+      "sha256": "df7a2c89942207449734d23124242279fb471475f5da8a71275d7522e8aedcad",
+      "bytes": 16049
+    },
+    {
+      "path": "source/input/output_schema.json",
+      "sha256": "765d1340d1091b7cf8f17203af5b5afda5f7b8f046bb6f3f54583fabee3c6df2",
+      "bytes": 339
+    },
+    {
+      "path": "source/input/task_prompt.md",
+      "sha256": "51ed5873f4526a7cb35e60a986f79a4614e8a711b262bc3024c19099ea791367",
+      "bytes": 2394
+    },
+    {
+      "path": "source/software/README.txt",
+      "sha256": "e748b7eabbd58145c21e4bff46babbd918f376e40c9e9cd173dd47d21d0c873f",
+      "bytes": 366
+    },
+    {
+      "path": "ale/Dockerfile",
+      "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+      "bytes": 131
+    }
+  ],
+  "generated_secrets": {},
+  "compose": {
+    "services": {
+      "main": {
+        "build": {
+          "context": ".",
+          "dockerfile": "ale/Dockerfile"
+        },
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "sleep infinity"
+        ],
+        "networks": [
+          "scene"
+        ],
+        "working_dir": "/home/user"
+      }
+    },
+    "networks": {
+      "scene": {
+        "internal": true
+      }
+    }
+  },
+  "health_checks": [
+    {
+      "service": "main",
+      "argv": [
+        "/bin/sh",
+        "-lc",
+        "test -d /home/user/base/input"
+      ]
+    }
+  ],
+  "agent_service": "main"
+}

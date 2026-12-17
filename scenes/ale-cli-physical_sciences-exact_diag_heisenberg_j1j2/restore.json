@@ -1,0 +1,46 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "agents-last-exam/agents-last-exam-data",
+  "revision": "e9a2674a62f7d8069f136e642c10e8d8e9979dbf"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "9bb5ae3fa47dc385513d703cdb4f3d9d9c35acfb0682509b413f7efedef7eeae",
+   "bytes": 2602,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/ale/Dockerfile",
+   "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+   "bytes": 131,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/problem_spec.md",
+   "sha256": "e244eb056f77922135420118e7c2fb7c1108a37975f20a3fd15d8e90bc647135",
+   "bytes": 9489,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/exact_diag_heisenberg_j1j2/base/input/problem_spec.md"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "b95b58f32dbabcc081701bbf59d2991847143c69be6ef244d355760800a17c8a",
+   "bytes": 1585,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "cfc89d615c6665dd05c6e468572fe55937f494f1ff8fe6d21783ba058101fff7",
+   "bytes": 894,
+   "mode": "0o664",
+   "from": "stored"
+  }
+ ],
+ "empty_dirs": []
+}

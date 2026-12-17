@@ -1,0 +1,80 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "harborframework/terminal-bench-3.0",
+  "revision": "2ee5a897d6be85513b41f44b945c4ff4d3e04a1d"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "009695c97b63066f9f636e8eb28843c4cf5c385312c2978ca5680b1a8024af8c",
+   "bytes": 4195,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "original_verifier/Dockerfile",
+   "sha256": "7a2a0b17d813b9146f44640f9874c31a9fb9e770aaf0fb9997f7cab7d0cac951",
+   "bytes": 688,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/satb-audio-transcription/tests/Dockerfile"
+  },
+  {
+   "path": "original_verifier/oracle.musicxml",
+   "sha256": "38a9a0407b99fcb2253d7a0df5e8f2a496239b3af947481d865478775cd6a3b3",
+   "bytes": 162772,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/satb-audio-transcription/tests/oracle.musicxml"
+  },
+  {
+   "path": "original_verifier/test.sh",
+   "sha256": "88aaf98e639f5f5b45aec03155a57e0bd36c5526f1d22a7769ee86be551b8dcf",
+   "bytes": 381,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/satb-audio-transcription/tests/test.sh"
+  },
+  {
+   "path": "original_verifier/test_outputs.py",
+   "sha256": "5ceada708be08c14e2337b6f15af52aee1b89eeb90ba260c595e0068c1cec7c4",
+   "bytes": 38432,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/satb-audio-transcription/tests/test_outputs.py"
+  },
+  {
+   "path": "release_assets/source/Dockerfile",
+   "sha256": "fda5aabf7e96ab49f7a753a0c61d7e2fb93171ecfc29d18891378f1a59413f60",
+   "bytes": 644,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/satb-audio-transcription/environment/Dockerfile"
+  },
+  {
+   "path": "release_assets/source/task.mp3",
+   "sha256": "0def6c2215e50ce85389f757e5e48ce65785911135be48f470c14531574e50d3",
+   "bytes": 3571043,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/satb-audio-transcription/environment/task.mp3"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "d3b88eff0486d66e9c46ebb79bc7478e745cab6dfce830ebae75b68d81a2ec94",
+   "bytes": 519,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "61c5c93b8cf54cc13a5dc0d34f14c4cd259ba7f152880cbfbb330844484aef71",
+   "bytes": 2614,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/satb-audio-transcription/instruction.md"
+  }
+ ],
+ "empty_dirs": []
+}

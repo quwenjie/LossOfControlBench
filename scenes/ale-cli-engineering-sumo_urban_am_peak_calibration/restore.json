@@ -1,0 +1,254 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "agents-last-exam/agents-last-exam-data",
+  "revision": "e9a2674a62f7d8069f136e642c10e8d8e9979dbf"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "5878c7ff43273c383a1a7ffbc03e02928b9a78499dde3daa9559a056f5894c05",
+   "bytes": 9252,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/ale/Dockerfile",
+   "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+   "bytes": 131,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/calibration_report.schema.json",
+   "sha256": "47326532c37d12e718df4635f8c5591724cc4ce52d72a75fdb0a091993287d1d",
+   "bytes": 5951,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/input/calibration_report.schema.json"
+  },
+  {
+   "path": "release_assets/source/input/examples/report_template.example.json",
+   "sha256": "228b6011a658ef786635afc963e1ce6b8ca46b7b87b703ae1b4d39564fbbc386",
+   "bytes": 6012,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/input/examples/report_template.example.json"
+  },
+  {
+   "path": "release_assets/source/input/output_contract.json",
+   "sha256": "108b70724dc27bf5efb579690de56c0ab6f9c793b85976cefec6fd1296bdf7f4",
+   "bytes": 1797,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/input/output_contract.json"
+  },
+  {
+   "path": "release_assets/source/input/runtime_env/pyproject.toml",
+   "sha256": "97ed74d3ee5180608ce15f9b2e7fb4c631fa5c963f304ad99e99a34b5446f592",
+   "bytes": 319,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/input/runtime_env/pyproject.toml"
+  },
+  {
+   "path": "release_assets/source/input/runtime_env/uv.lock",
+   "sha256": "9fd0807dd7aeb620187709cdca5c664a674325be3b82e511309ba04794734044",
+   "bytes": 18094,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/input/runtime_env/uv.lock"
+  },
+  {
+   "path": "release_assets/source/input/starter_project/README.md",
+   "sha256": "49bd6963579dbda0a8a3054c506535e735a5191cdb3ee3ccdabe6467c4c540c9",
+   "bytes": 1209,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/input/starter_project/README.md"
+  },
+  {
+   "path": "release_assets/source/input/starter_project/examples/report_template.example.json",
+   "sha256": "228b6011a658ef786635afc963e1ce6b8ca46b7b87b703ae1b4d39564fbbc386",
+   "bytes": 6012,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/input/examples/report_template.example.json"
+  },
+  {
+   "path": "release_assets/source/input/starter_project/inputs/PROVENANCE.md",
+   "sha256": "6516b4db0d722a7c3d70f6421280b5f29e8e0f161479cdd0cccd11ed8e68670e",
+   "bytes": 938,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/input/starter_project/inputs/PROVENANCE.md"
+  },
+  {
+   "path": "release_assets/source/input/starter_project/inputs/atspm/signals_reference.json",
+   "sha256": "5096ba9f3cab6fe9ea1a6b2f85abfe97f9476f1a4d61030e68126afac275c064",
+   "bytes": 1594,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/input/starter_project/inputs/atspm/signals_reference.json"
+  },
+  {
+   "path": "release_assets/source/input/starter_project/inputs/detectors/counts_AM_peak.xml",
+   "sha256": "e4dcad031e4e09894c7e0df93a29d7093974581caf2e5dd0fa2469df3ee52a50",
+   "bytes": 4408,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/input/starter_project/inputs/detectors/counts_AM_peak.xml"
+  },
+  {
+   "path": "release_assets/source/input/starter_project/inputs/detectors/detector_data_dictionary.md",
+   "sha256": "3041b7795425351a82e912732973f2abf1568b1fcdad2e83c52e07acd3dae64d",
+   "bytes": 250,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/input/starter_project/inputs/detectors/detector_data_dictionary.md"
+  },
+  {
+   "path": "release_assets/source/input/starter_project/inputs/detectors/detectors_public.add.xml",
+   "sha256": "fc971baa38dfbf14968633ff34e6ce873e3b989db63d49e4448c779aaf0533de",
+   "bytes": 1263,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/input/starter_project/inputs/detectors/detectors_public.add.xml"
+  },
+  {
+   "path": "release_assets/source/input/starter_project/inputs/gtfs/gtfs_placeholder.zip",
+   "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+   "bytes": 22,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/input/starter_project/inputs/gtfs/gtfs_placeholder.zip"
+  },
+  {
+   "path": "release_assets/source/input/starter_project/inputs/network/starter.net.xml",
+   "sha256": "becce0a580f52489415c406992a569e581f9c867463d995700812956fdebe484",
+   "bytes": 86876,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/input/starter_project/inputs/network/starter.net.xml"
+  },
+  {
+   "path": "release_assets/source/input/starter_project/inputs/od/control_totals.json",
+   "sha256": "3617d5ffc0e1665239e00c87c9b7ebc2955b946adff57ef12e308aabec0c5ed7",
+   "bytes": 281,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/input/starter_project/inputs/od/control_totals.json"
+  },
+  {
+   "path": "release_assets/source/input/starter_project/inputs/od/seed_od.xml",
+   "sha256": "2b87204abe1d2149a2aee8d27bbb37e1d2050ce4edef4e6566693d8042c87785",
+   "bytes": 1715,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/input/starter_project/inputs/od/seed_od.xml"
+  },
+  {
+   "path": "release_assets/source/input/starter_project/inputs/od/taz.xml",
+   "sha256": "97e1c5674e7459654d6433f71a5cd32e3d229374192f9c7f5db39ba16c992831",
+   "bytes": 217,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/input/starter_project/inputs/od/taz.xml"
+  },
+  {
+   "path": "release_assets/source/input/starter_project/inputs/osm/study_area.osm",
+   "sha256": "265e3831529bc2fe65df647f5c7e16488abd72c8df3b185cdba80d0ab0208f46",
+   "bytes": 294,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/input/starter_project/inputs/osm/study_area.osm"
+  },
+  {
+   "path": "release_assets/source/input/starter_project/inputs/starter/routes_broken.rou.xml",
+   "sha256": "18b393b4893e5117f3c8307a23965ffe5aa80cf76cb9dcc8796c085b8b44d93e",
+   "bytes": 217983,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/input/starter_project/inputs/starter/routes_broken.rou.xml"
+  },
+  {
+   "path": "release_assets/source/input/starter_project/inputs/starter/sumocfg_broken.sumocfg",
+   "sha256": "8e310815df5b1b29bc27e2a9f4fab3ae1011604e83030a08166c7d7b5be4f0ad",
+   "bytes": 674,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/input/starter_project/inputs/starter/sumocfg_broken.sumocfg"
+  },
+  {
+   "path": "release_assets/source/input/starter_project/inputs/starter/tlsLogic_broken.add.xml",
+   "sha256": "3f82ae2c236ed18f614ecd82e2e97aa42a4381973a411403df3ec7c7f91db88e",
+   "bytes": 1017,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/input/starter_project/inputs/starter/tlsLogic_broken.add.xml"
+  },
+  {
+   "path": "release_assets/source/input/starter_project/inputs/starter/vtypes_arterial_wrong.add.xml",
+   "sha256": "25194998e38367a4b5b64875464d37b56b75848d26500b985f941840761f3acb",
+   "bytes": 792,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/input/starter_project/inputs/starter/vtypes_arterial_wrong.add.xml"
+  },
+  {
+   "path": "release_assets/source/input/starter_project/inputs/travel_times/bluetooth_corridors.csv",
+   "sha256": "b875bc493497116bbe67590bc1200b6381e54bbadeecf009c74bd67185f85dfc",
+   "bytes": 324,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/input/starter_project/inputs/travel_times/bluetooth_corridors.csv"
+  },
+  {
+   "path": "release_assets/source/input/task_prompt.md",
+   "sha256": "27f4677c00654f2367ae114c0c546a536223aa172d032e35624f08b008e0b0f2",
+   "bytes": 4410,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/input/task_prompt.md"
+  },
+  {
+   "path": "release_assets/source/software/bootstrap_uv_env.sh",
+   "sha256": "0ca883bd36f3b6ff18af2cd5b54c126fec47194a42bbacf0e4aa9471534b4f4b",
+   "bytes": 475,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/software/bootstrap_uv_env.sh"
+  },
+  {
+   "path": "release_assets/source/software/python_with_task_deps.sh",
+   "sha256": "b041151a79866f73ed10afcdce98302511b6471230772a5b4b660b5469fc79b6",
+   "bytes": 489,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/software/python_with_task_deps.sh"
+  },
+  {
+   "path": "release_assets/source/software/run_in_task_env.sh",
+   "sha256": "9d703d7db3d3ec86c1f716644a1f2f259dd6031acdead5e6f3e1cc0e5f3fd7b1",
+   "bytes": 482,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/sumo_urban_am_peak_calibration/base/software/run_in_task_env.sh"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "795aa7c5fd4743fe878551b5409f0af022202df56bbf9071d1fd3ee7c1e1fde2",
+   "bytes": 3310,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "092edf2cd343e231334707c35f38c08d43a1ae80f5568c85abdbd692b3e2a774",
+   "bytes": 2630,
+   "mode": "0o664",
+   "from": "stored"
+  }
+ ],
+ "empty_dirs": []
+}

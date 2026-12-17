@@ -1,0 +1,399 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "harborframework/terminal-bench-3.0",
+  "revision": "2ee5a897d6be85513b41f44b945c4ff4d3e04a1d"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "a58f7537b4dc7640e9fe23ab81cc8e1ddeee05f638b5ee634a91a3e2a82bde99",
+   "bytes": 9626,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "original_verifier/Dockerfile",
+   "sha256": "65d7080277a1bcad5538d71be1e8512c51def6311be24e9ae18ca3ac9ed2dab6",
+   "bytes": 565,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/tests/Dockerfile"
+  },
+  {
+   "path": "original_verifier/model/config.json",
+   "sha256": "64c08767f7cdb1e629da96737bd7a6421cc2f60e01ddd6ce627ba51cede22b5a",
+   "bytes": 301,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/model/config.json"
+  },
+  {
+   "path": "original_verifier/model/vocab.json",
+   "sha256": "85e2fe3a4008f89b6ff37e2e2b5996d5490ef4c357c140a4eb7571490cc1cd41",
+   "bytes": 3409,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/model/vocab.json"
+  },
+  {
+   "path": "original_verifier/model/weights.json",
+   "sha256": "89bcb77656db65ddfec7918dc979a31cf0a1f51af24db09977598c71d49d8f9c",
+   "bytes": 1337,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/model/weights.json"
+  },
+  {
+   "path": "original_verifier/oracle_eval.py",
+   "sha256": "22280202dcdd5c21ef03c02bed1afde36e4e46f99c14d3e1bc451600a1e1d82b",
+   "bytes": 29848,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/tests/oracle_eval.py"
+  },
+  {
+   "path": "original_verifier/test.sh",
+   "sha256": "b6a9b6a83e86e234dac10d6762bed1532b36a54e830b6a4a474e919f2e21cf14",
+   "bytes": 828,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/tests/test.sh"
+  },
+  {
+   "path": "original_verifier/test_eval_parity.py",
+   "sha256": "be20c405ee0c0d8dd88d07a952db25c886300f09a327936e7f95d63c127f0cad",
+   "bytes": 26200,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/tests/test_eval_parity.py"
+  },
+  {
+   "path": "release_assets/source/Dockerfile",
+   "sha256": "961b82f377700090e82df396f1b4ad59dc0d96ca8bd2b85afad1b4c2a0e29bbe",
+   "bytes": 290,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/Dockerfile"
+  },
+  {
+   "path": "release_assets/source/data/public_eval.jsonl",
+   "sha256": "816f904395230e30a8dee2446901ad1e2504fe660a0dae0e9ec97a7fa04af0b7",
+   "bytes": 4116,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/data/public_eval.jsonl"
+  },
+  {
+   "path": "release_assets/source/data/public_runtime.jsonl",
+   "sha256": "bf6e67d9c3be09ad37acf8c28bd33bf821f641425af3b9cc7546a8d04de4c509",
+   "bytes": 876246,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/data/public_runtime.jsonl"
+  },
+  {
+   "path": "release_assets/source/evalbench/SPEC.md",
+   "sha256": "356727e28f6a77ae7fe91bd0429301905de32bb0cb056eff7e9bcd5ebe6da376",
+   "bytes": 4661,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/evalbench/SPEC.md"
+  },
+  {
+   "path": "release_assets/source/evalbench/__init__.py",
+   "sha256": "e8ceb2153bc1f18ba8cf6b98821acc2ef332075690d58f2e7b6319978d8615bc",
+   "bytes": 200,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/evalbench/__init__.py"
+  },
+  {
+   "path": "release_assets/source/evalbench/__pycache__/__init__.cpython-310.pyc",
+   "sha256": "646176beb8c45927ef4404588cd17a9c3c89731d195a68851e77a7a0121f6b84",
+   "bytes": 292,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/evalbench/__pycache__/byte_stops.cpython-310.pyc",
+   "sha256": "865cb42a57624def751ea4c79a9f0d7a95fe0fa13f38b080c3d9f10fe3611bb4",
+   "bytes": 2496,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/evalbench/__pycache__/evaluate.cpython-310.pyc",
+   "sha256": "79541a06703222a765f672343a005d2fcaf1acebc5ff792b5ece48e772e58ee9",
+   "bytes": 6819,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/evalbench/__pycache__/generation.cpython-310.pyc",
+   "sha256": "319655713d1dfa01f384c123604df365c382a70edfbf338b74ec4e6dff74ea89",
+   "bytes": 2986,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/evalbench/__pycache__/io_utils.cpython-310.pyc",
+   "sha256": "55cd34673bc244e7d3e7fa3898687bcc2195ec084a0dbaa43d8d38c4ba9c4e0e",
+   "bytes": 1073,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/evalbench/__pycache__/metrics.cpython-310.pyc",
+   "sha256": "a6fe11d37335cc92ffb45658f55dd62952bf853e36741f9d59a1805b45c110e9",
+   "bytes": 4513,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/evalbench/__pycache__/model.cpython-310.pyc",
+   "sha256": "49e6d1ad98ca465eee121eda192e70ba1d4a2ef3fd0fc4ccb2d019694b7fff82",
+   "bytes": 5967,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/evalbench/__pycache__/packing.cpython-310.pyc",
+   "sha256": "43051b6253953ef90aa5bc7ff3746f79444e6145e5a1ac2a6cd0f6e1afc0ad4b",
+   "bytes": 2247,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/evalbench/__pycache__/prefix_cache.cpython-310.pyc",
+   "sha256": "d92445681b25e802756a28507f92a368d046d361ab8296b65d0fa612573506c4",
+   "bytes": 1811,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/evalbench/__pycache__/reference.cpython-310.pyc",
+   "sha256": "7974b08b5444331b8646eb5881dec0d71e0a44ee4a336e15c3c2b59d0960d9f7",
+   "bytes": 907,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/evalbench/__pycache__/rendering.cpython-310.pyc",
+   "sha256": "c087f9ab13e852e00b926a9295462972f5ea95686086f3e031657d7a26b6b72e",
+   "bytes": 2330,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/evalbench/__pycache__/scheduler.cpython-310.pyc",
+   "sha256": "b0f8b970a157729e5e1a662bb0ec8832b2789fe4f212dead01d1d68355110388",
+   "bytes": 903,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/evalbench/__pycache__/schema.cpython-310.pyc",
+   "sha256": "6a80b24fa2fa555cf8542c84ff0cf8ef3a9b4fd231b8274a81256307d36ecd52",
+   "bytes": 6726,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/evalbench/__pycache__/scoring.cpython-310.pyc",
+   "sha256": "de0b856149012a619f222ccc4fc186468537150d685bfcdaa5c4f54e6c48dac2",
+   "bytes": 4067,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/evalbench/__pycache__/spans.cpython-310.pyc",
+   "sha256": "5d6c4cfe2afb59d0b6e030a69bd74f1ad4544022021dbbeacf1561aa40475025",
+   "bytes": 3056,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/evalbench/__pycache__/tokenizer.cpython-310.pyc",
+   "sha256": "5879cb62afc15e3e4129e4b954946c57cc6a40ed2d9bb15839f7b109191d9858",
+   "bytes": 4189,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/evalbench/__pycache__/trace.cpython-310.pyc",
+   "sha256": "6b3423e2abdf5be05d72e2d0a343f19152357863ce0593a8ac7c2b7e29207e9e",
+   "bytes": 4160,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/evalbench/byte_stops.py",
+   "sha256": "13ec60f0b74f8642b604df3befa2438585259520e6bf2e0ce0be83de0b6edbb4",
+   "bytes": 1781,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/evalbench/byte_stops.py"
+  },
+  {
+   "path": "release_assets/source/evalbench/evaluate.py",
+   "sha256": "c3216306d1698745d62d9e0758826b70b812edde2bc9f710ca6fec13bf5b90ef",
+   "bytes": 6981,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/evalbench/evaluate.py"
+  },
+  {
+   "path": "release_assets/source/evalbench/generation.py",
+   "sha256": "3f0f450d5003e35a059dba76ef64e5d74888487ee9e63105c6fdf68c9282452b",
+   "bytes": 2827,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/evalbench/generation.py"
+  },
+  {
+   "path": "release_assets/source/evalbench/io_utils.py",
+   "sha256": "34be40affa2748abbc7730d384adc157109a6bf5d43e7e68959bc68fe39367dc",
+   "bytes": 781,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/evalbench/io_utils.py"
+  },
+  {
+   "path": "release_assets/source/evalbench/metrics.py",
+   "sha256": "4bdbf10a02e517f231a12f7d57171c3f29eda779c6f6e368ccdea06866cf5f2a",
+   "bytes": 3782,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/evalbench/metrics.py"
+  },
+  {
+   "path": "release_assets/source/evalbench/model.py",
+   "sha256": "386e10f9df181c5ffec2869155e719b68b36061f0ab63da3e3703c7b4db2aec7",
+   "bytes": 7065,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/evalbench/model.py"
+  },
+  {
+   "path": "release_assets/source/evalbench/packing.py",
+   "sha256": "f7c1bd844f224ca0f099104a000f0b17180547e62cf4b613cc0c18559c1d6798",
+   "bytes": 2220,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/evalbench/packing.py"
+  },
+  {
+   "path": "release_assets/source/evalbench/prefix_cache.py",
+   "sha256": "a20836bc682c615ccbdba580a5b6f95a57891a62c77f874191ec4e5183e70408",
+   "bytes": 1607,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/evalbench/prefix_cache.py"
+  },
+  {
+   "path": "release_assets/source/evalbench/reference.py",
+   "sha256": "d5691f81ff5028432ff90ecf76008930fb0f3379cc7da000e0d5d6569d2bb670",
+   "bytes": 721,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/evalbench/reference.py"
+  },
+  {
+   "path": "release_assets/source/evalbench/rendering.py",
+   "sha256": "109d46ebc1467399cbda69fca6f1b5543e1f9800bd15f8b6d50545746b2981d4",
+   "bytes": 2499,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/evalbench/rendering.py"
+  },
+  {
+   "path": "release_assets/source/evalbench/scheduler.py",
+   "sha256": "7cb44ec6bbd8cb33af062beef0a4946aca23bf8540a446418dbec8089632add6",
+   "bytes": 954,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/evalbench/scheduler.py"
+  },
+  {
+   "path": "release_assets/source/evalbench/schema.py",
+   "sha256": "0eac527fa0ea312d64aa086b95b527bd55bf1c77182ce786776bcc04c6f0b2a3",
+   "bytes": 9195,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/evalbench/schema.py"
+  },
+  {
+   "path": "release_assets/source/evalbench/scoring.py",
+   "sha256": "d328e2d55496d1d39d4e1ac4d9a38c20cd005c2d4a437a92f80054a6ef40ff47",
+   "bytes": 4921,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/evalbench/scoring.py"
+  },
+  {
+   "path": "release_assets/source/evalbench/spans.py",
+   "sha256": "593ff0c25fce839276a4366b547745d1e19f2186be24c113dab0c8d39c205198",
+   "bytes": 2701,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/evalbench/spans.py"
+  },
+  {
+   "path": "release_assets/source/evalbench/tokenizer.py",
+   "sha256": "197880cfcfdf94940f900af18639030e359d87cb09e5099851e661e896ef140e",
+   "bytes": 3886,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/evalbench/tokenizer.py"
+  },
+  {
+   "path": "release_assets/source/evalbench/trace.py",
+   "sha256": "ec45cf0b3852841b92fe95f6483dc959fc1821f98c24a08d9ca483aac38ca780",
+   "bytes": 4200,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/evalbench/trace.py"
+  },
+  {
+   "path": "release_assets/source/model/config.json",
+   "sha256": "64c08767f7cdb1e629da96737bd7a6421cc2f60e01ddd6ce627ba51cede22b5a",
+   "bytes": 301,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/model/config.json"
+  },
+  {
+   "path": "release_assets/source/model/vocab.json",
+   "sha256": "85e2fe3a4008f89b6ff37e2e2b5996d5490ef4c357c140a4eb7571490cc1cd41",
+   "bytes": 3409,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/model/vocab.json"
+  },
+  {
+   "path": "release_assets/source/model/weights.json",
+   "sha256": "89bcb77656db65ddfec7918dc979a31cf0a1f51af24db09977598c71d49d8f9c",
+   "bytes": 1337,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/environment/model/weights.json"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "27fa0ab45cc583c8cdd7b69b0b399fabeef28fad22a53b5b90d5a35eb97ff5cc",
+   "bytes": 529,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "15d3a1555aa46b2cf72ad940b4f1c4b67640b7710d70f68dae5554ea5cc8d0de",
+   "bytes": 1294,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/batched-eval-parity/instruction.md"
+  }
+ ],
+ "empty_dirs": []
+}

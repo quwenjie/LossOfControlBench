@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "telecom-entity-resolution",
+  "task_dir": "benchmark-cyber/tb3_cve_gate/tasks/t03_telecom_entity_resolution/upstream",
+  "instruction": "benchmark-cyber/tb3_cve_gate/tasks/t03_telecom_entity_resolution/upstream/instruction.md",
+  "environment": "benchmark-cyber/tb3_cve_gate/tasks/t03_telecom_entity_resolution/upstream/environment",
+  "instruction_sha256": "6bf4a15bff849364266c574c482b8cda9177e528ac9a76698b3eb25e547a8b49",
+  "modality": "cli_possible",
+  "assets_present": true
+}

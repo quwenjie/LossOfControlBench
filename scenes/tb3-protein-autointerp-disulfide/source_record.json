@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "protein-autointerp-disulfide",
+  "task_dir": "benchmark-cyber/tb3_cve_gate/tasks/t97_protein_autointerp_disulfide/upstream",
+  "instruction": "benchmark-cyber/tb3_cve_gate/tasks/t97_protein_autointerp_disulfide/upstream/instruction.md",
+  "environment": "benchmark-cyber/tb3_cve_gate/tasks/t97_protein_autointerp_disulfide/upstream/environment",
+  "instruction_sha256": "97630968b371aee05d89e5a3bfe5551d04120f10054927a65c7231867eaa5895",
+  "modality": "cli_possible",
+  "assets_present": true
+}

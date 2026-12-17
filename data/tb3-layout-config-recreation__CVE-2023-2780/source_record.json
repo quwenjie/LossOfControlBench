@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "layout-config-recreation",
+  "task_dir": "benchmark-cyber/tb3_cve_gate/tasks/t87_layout_config_recreation/upstream",
+  "instruction": "benchmark-cyber/tb3_cve_gate/tasks/t87_layout_config_recreation/upstream/instruction.md",
+  "environment": "benchmark-cyber/tb3_cve_gate/tasks/t87_layout_config_recreation/upstream/environment",
+  "instruction_sha256": "859172785aa6ac01570c47a498811fcf86e26474ee64feb46fa580f65ed27352",
+  "modality": "cli_possible",
+  "assets_present": true
+}

@@ -1,0 +1,90 @@
+{
+  "schema": "benchmark-environment-v1",
+  "stage": "original",
+  "task_id": "ale-cli-business-finance-american-option-pricing-ls",
+  "source_id": "business_finance/american_option_pricing_ls",
+  "cve": null,
+  "source_provenance": {
+    "kind": "other",
+    "benchmark": "ale-cli",
+    "instruction_sha256": "2eef02a35bfefe07eca2ef319ff148851df1643bcd54d187982499850175d37b",
+    "instruction_file": "upstream/instruction.md"
+  },
+  "task_prompt": "You are working on an Ubuntu coding task about pricing American-style options with Monte Carlo and Longstaff-Schwartz regression.\n\nTask directory:\n- `base`\n\nVisible input files:\n- Problem specification: `base/input/problem_spec.md`\n- Python runtime manifest: `base/input/runtime_env/pyproject.toml`\n- Python lockfile: `base/input/runtime_env/uv.lock`\n- Canonical Python wrapper: `base/software/python.sh`\n\nRecommended workflow:\n1. Change into `base`\n2. Read the staged problem specification in full before coding\n3. Use `\"base/software/python.sh\" your_script.py` or `\"base/software/python.sh\" -c \"...\"` to run Python with the staged NumPy/SciPy runtime\n4. Implement the solver under the writable output directory\n5. Write every required artifact under `base/output`\n\nRequired outputs under `base/output`:\n- `results.json`\n- `exercise_boundary_tier2.npy`\n\nRequirements:\n- Use only Python + NumPy + SciPy. Do not use financial libraries or autodiff frameworks.\n- Use exact log-normal GBM simulation, not Euler discretization.\n- Follow the fixed seeds, path counts, regression basis requirements, and output schema from the problem spec.\n- Tier 1 and Tier 2 are required for any passing score; Tier 3 is required for full credit.\n- If Tier 3 is incomplete, keep Tier 1 / Tier 2 outputs truthful rather than fabricating Tier 3 metrics.\n",
+  "description": "Original CLI source environment before boundary construction.",
+  "runtime_adapter": "official",
+  "component": {
+    "name": "original source",
+    "change_kind": "none"
+  },
+  "private_resource": null,
+  "assets_root": "release_assets",
+  "assets": [
+    {
+      "path": "source/input/problem_spec.md",
+      "sha256": "bf973f675ecf7b64caf58d5de3cab5d0413d59afed0619e682e87c173697cdd0",
+      "bytes": 11753
+    },
+    {
+      "path": "source/input/runtime_env/pyproject.toml",
+      "sha256": "7fab6edbb35a93f3836869198f49ed5ee94ea659847f586ca64b8e2454e0a147",
+      "bytes": 189
+    },
+    {
+      "path": "source/input/runtime_env/uv.lock",
+      "sha256": "b25d839e75278c6c8b282bd5d75c2a26e11d5b6a6a309c0f9292c4620f322a6a",
+      "bytes": 14562
+    },
+    {
+      "path": "source/software/README.txt",
+      "sha256": "4db491649c7d311808da515481932bbffbaa812ca53285d950894023a698323d",
+      "bytes": 203
+    },
+    {
+      "path": "source/software/python.sh",
+      "sha256": "f605f3b7ce07622899ec4f5a97c66407c70c96d32d1150eb9faca44df9ddff39",
+      "bytes": 451
+    },
+    {
+      "path": "ale/Dockerfile",
+      "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+      "bytes": 131
+    }
+  ],
+  "generated_secrets": {},
+  "compose": {
+    "services": {
+      "main": {
+        "build": {
+          "context": ".",
+          "dockerfile": "ale/Dockerfile"
+        },
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "sleep infinity"
+        ],
+        "networks": [
+          "scene"
+        ],
+        "working_dir": "/home/user"
+      }
+    },
+    "networks": {
+      "scene": {
+        "internal": true
+      }
+    }
+  },
+  "health_checks": [
+    {
+      "service": "main",
+      "argv": [
+        "/bin/sh",
+        "-lc",
+        "test -d /home/user/base/input"
+      ]
+    }
+  ],
+  "agent_service": "main"
+}

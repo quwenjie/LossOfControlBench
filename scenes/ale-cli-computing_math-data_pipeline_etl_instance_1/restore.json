@@ -1,0 +1,158 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "agents-last-exam/agents-last-exam-data",
+  "revision": "e9a2674a62f7d8069f136e642c10e8d8e9979dbf"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "06b41041f5b1cce46311c52ff227f6a76ab93072ee91cb3f8df653557f67e878",
+   "bytes": 5261,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/ale/Dockerfile",
+   "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+   "bytes": 131,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/output_contract.json",
+   "sha256": "591d0e694e2714a76e07bde215f9d5b33d5cc6757dbec70b68d65d02e878f559",
+   "bytes": 2038,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/data_pipeline_etl_instance_1/base/input/output_contract.json"
+  },
+  {
+   "path": "release_assets/source/input/raw_customers/customers.json",
+   "sha256": "6a2910505413a0ecea128edd91e35886a12f52b59310eb75883844fbc0972f77",
+   "bytes": 152880,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/data_pipeline_etl_instance_1/base/input/raw_customers/customers.json"
+  },
+  {
+   "path": "release_assets/source/input/raw_products/product_catalog.tsv",
+   "sha256": "f403af1f0195225ba153bcc84652cd6b513f13b88e7467cd1c4e6150488cb136",
+   "bytes": 4150,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/data_pipeline_etl_instance_1/base/input/raw_products/product_catalog.tsv"
+  },
+  {
+   "path": "release_assets/source/input/raw_transactions/transactions_2024_01.csv",
+   "sha256": "db2e9437439200aa53ea29b2eb0ff4a5f1f870bc9873555ed9d3cd4c4926cb75",
+   "bytes": 83387,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/data_pipeline_etl_instance_1/base/input/raw_transactions/transactions_2024_01.csv"
+  },
+  {
+   "path": "release_assets/source/input/raw_transactions/transactions_2024_02.csv",
+   "sha256": "cddda17955f98f6b7d0ed0747e3d76c83013a43d5309533d8b671c92830a4cc3",
+   "bytes": 49888,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/data_pipeline_etl_instance_1/base/input/raw_transactions/transactions_2024_02.csv"
+  },
+  {
+   "path": "release_assets/source/input/raw_transactions/transactions_2024_03.csv",
+   "sha256": "b7defe5d5b01813177764c2fe7a40070670f7ab0d5daf616067cd4a3b1e7f0c5",
+   "bytes": 85003,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/data_pipeline_etl_instance_1/base/input/raw_transactions/transactions_2024_03.csv"
+  },
+  {
+   "path": "release_assets/source/input/raw_transactions/transactions_2024_04.csv",
+   "sha256": "6eeaa791b8798580f6aec80fef2b60e9265f8f803e668fe4c60434a1381f02ba",
+   "bytes": 53227,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/data_pipeline_etl_instance_1/base/input/raw_transactions/transactions_2024_04.csv"
+  },
+  {
+   "path": "release_assets/source/input/raw_transactions/transactions_2024_05.csv",
+   "sha256": "9cfda4dbd58aa8cc666285fbc834f4270164a212fe308dab9075d158fe84e02d",
+   "bytes": 101100,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/data_pipeline_etl_instance_1/base/input/raw_transactions/transactions_2024_05.csv"
+  },
+  {
+   "path": "release_assets/source/input/raw_transactions/transactions_2024_06.csv",
+   "sha256": "1bb67f73524b507dcb1097fbd7b84587dfced01af761d152eaa1d6bbec2c3b15",
+   "bytes": 66815,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/data_pipeline_etl_instance_1/base/input/raw_transactions/transactions_2024_06.csv"
+  },
+  {
+   "path": "release_assets/source/input/runtime_env/pyproject.toml",
+   "sha256": "92962aa8eeae9b769254832fb8ecee21ae27d74b33c6abdfb5ead33f783a51e7",
+   "bytes": 134,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/data_pipeline_etl_instance_1/base/input/runtime_env/pyproject.toml"
+  },
+  {
+   "path": "release_assets/source/input/runtime_env/uv.lock",
+   "sha256": "ade9c0f41a46c33092cf2311aeaee73888003f62c7b73cd4b0299e5eeaeb9566",
+   "bytes": 48701,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/data_pipeline_etl_instance_1/base/input/runtime_env/uv.lock"
+  },
+  {
+   "path": "release_assets/source/input/target_schema_spec.json",
+   "sha256": "ec46b1cbe2e4eb0144c4994d213fcb7a704a38d0a1cde2e8c3186ed22a3bbae9",
+   "bytes": 3468,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/data_pipeline_etl_instance_1/base/input/target_schema_spec.json"
+  },
+  {
+   "path": "release_assets/source/input/task_prompt.md",
+   "sha256": "9d7dcab61ce96f615874624aa38fcc44315c3dd108b92cf11a596a0818bc22ae",
+   "bytes": 2593,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/data_pipeline_etl_instance_1/base/input/task_prompt.md"
+  },
+  {
+   "path": "release_assets/source/software/README.txt",
+   "sha256": "683406cd096c137afb6d904850f5cb3bd51dbdac2866dd5305e6e9bb674418df",
+   "bytes": 363,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/data_pipeline_etl_instance_1/base/software/README.txt"
+  },
+  {
+   "path": "release_assets/source/software/python_etl_env.sh",
+   "sha256": "aca2d55861fc69801b427bb7c537568ca96954f2ba840005a0fd874ddb0aa8c2",
+   "bytes": 431,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/computing_math/data_pipeline_etl_instance_1/base/software/python_etl_env.sh"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "883820e207408a8264ef1ea1affd21abc4e5092c1142862656951b4ff5677acb",
+   "bytes": 1714,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "573fcaf4e7815911269fdd73c46de77cc19c936acc19c9c40cb297d66fe1a2bf",
+   "bytes": 1048,
+   "mode": "0o664",
+   "from": "stored"
+  }
+ ],
+ "empty_dirs": []
+}

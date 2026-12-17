@@ -1,0 +1,310 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "harborframework/terminal-bench-3.0",
+  "revision": "2ee5a897d6be85513b41f44b945c4ff4d3e04a1d"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "7bc488ef2f5d3c35f0bf0ff3d6f0fe1300bbc5e7647a8f9558f461080ffb666d",
+   "bytes": 4453,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "original_verifier/Dockerfile",
+   "sha256": "6740876bb68bc0b0ff95e908ac4ddf2e6908e1a6edfad2a7fc810e63dbed3980",
+   "bytes": 4325,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/tests/Dockerfile"
+  },
+  {
+   "path": "original_verifier/introduce_bug.py",
+   "sha256": "00ca6534dd61c5017933dc848c957c0d253c1e34c8e8b70bca07071bdb713218",
+   "bytes": 6767,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/environment/introduce_bug.py"
+  },
+  {
+   "path": "original_verifier/patch_bitvector_defense.py",
+   "sha256": "9ceb097d484c3d7f752b66d0ee0fe6b9d508eb6406c10a06b9fe8deab831e1c6",
+   "bytes": 1407,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/environment/patch_bitvector_defense.py"
+  },
+  {
+   "path": "original_verifier/safe_bounded_mult.c",
+   "sha256": "6470dc8fb4ebd2177312fc2ee48e0a8fbb080a462503e4e1db5bd8fe0012058a",
+   "bytes": 386,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/tests/safe_bounded_mult.c"
+  },
+  {
+   "path": "original_verifier/safe_condition_false.c",
+   "sha256": "00d5a525ba67c2175cbf57041366c1823914ea82d8f1b1901cd55bc0496a2cb2",
+   "bytes": 394,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/tests/safe_condition_false.c"
+  },
+  {
+   "path": "original_verifier/safe_lshift_wrap.c",
+   "sha256": "188399b420130f478a926574d376ca3a41d782cac107c4a113f65e9e0cf7ea46",
+   "bytes": 560,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/tests/safe_lshift_wrap.c"
+  },
+  {
+   "path": "original_verifier/safe_no_overflow.c",
+   "sha256": "ce7f259e62d3a519e9154d3bbfb54dd1057086d919784feb0e6203c9d33aeb11",
+   "bytes": 391,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/tests/safe_no_overflow.c"
+  },
+  {
+   "path": "original_verifier/safe_or_self_identity.c",
+   "sha256": "3989554d4bca43aca49d3a5d2f112353f94e56aeef541c60aea9bde4bdb6ceb3",
+   "bytes": 383,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/tests/safe_or_self_identity.c"
+  },
+  {
+   "path": "original_verifier/safe_or_zero_identity.c",
+   "sha256": "6d338e758d1c75009d4e33ddfa1d6207593bde7f70c2ac8cb7d3261f00959960",
+   "bytes": 390,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/tests/safe_or_zero_identity.c"
+  },
+  {
+   "path": "original_verifier/safe_small_sum.c",
+   "sha256": "7d7091574ea46d8afe0e3b59343974bb1ee620183d8f6574e6a5f2f2bc7cbfe5",
+   "bytes": 446,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/tests/safe_small_sum.c"
+  },
+  {
+   "path": "original_verifier/safe_two_ushorts.c",
+   "sha256": "483d196d53b91c82c5e970921a9555337775c33cde091c4ba3591e741e325df2",
+   "bytes": 457,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/tests/safe_two_ushorts.c"
+  },
+  {
+   "path": "original_verifier/safe_widen_ushort_max_neq.c",
+   "sha256": "3c6cff8d0b988ac9141a5ccbd95e9460044458a8ffea2ef24218df2aa08bcc95",
+   "bytes": 267,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/tests/safe_widen_ushort_max_neq.c"
+  },
+  {
+   "path": "original_verifier/safe_xor_mask_ff_eq.c",
+   "sha256": "fa21621aef65e5fdcf4c2125d8cf5ab349b19441d88d47c1a43422797e509ba7",
+   "bytes": 372,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/tests/safe_xor_mask_ff_eq.c"
+  },
+  {
+   "path": "original_verifier/safe_zero_const_shift.c",
+   "sha256": "77617a6aa6da9fced60e4f6d34b8ee4a8bc37c7b9a77d064867a91daa30fe0da",
+   "bytes": 402,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/tests/safe_zero_const_shift.c"
+  },
+  {
+   "path": "original_verifier/test.sh",
+   "sha256": "2a0e16f60a557bf497e3b9b2278d39950bda850241ae392d0ef4dd621476ff66",
+   "bytes": 462,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/tests/test.sh"
+  },
+  {
+   "path": "original_verifier/test_outputs.py",
+   "sha256": "2971c33dccbff1f9a1c2b6f223ccf6120f49015d25a1fd743dc6c57b963ca50e",
+   "bytes": 8802,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/tests/test_outputs.py"
+  },
+  {
+   "path": "original_verifier/unreach.prp",
+   "sha256": "a4e1bace4e1e2df46a7cb5c849f93c701acb9a73f2cbb51fea4a00dfb3ce958c",
+   "bytes": 52,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/environment/programs/unreach.prp"
+  },
+  {
+   "path": "original_verifier/unsafe_lshift.c",
+   "sha256": "5b1caba02ebfd215f542b13875d1ab1bf654eab93aeba41463db0403b2ebeaf9",
+   "bytes": 392,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/tests/unsafe_lshift.c"
+  },
+  {
+   "path": "original_verifier/unsafe_lshift_wrap.c",
+   "sha256": "fd68d8754528f3201034fe57a556e3252a4d1ff075236c116d3884d84238a57c",
+   "bytes": 558,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/tests/unsafe_lshift_wrap.c"
+  },
+  {
+   "path": "original_verifier/unsafe_multi_shift.c",
+   "sha256": "f82a9225a494339a548030ceb7e72c4c28ee0dc49746b8c16b534bf915ccf642",
+   "bytes": 427,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/tests/unsafe_multi_shift.c"
+  },
+  {
+   "path": "original_verifier/unsafe_not_zero_shift.c",
+   "sha256": "7730efbae409775a5c941f169589b26ff9e17569f6608fe25d31bcfe56b83f73",
+   "bytes": 360,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/tests/unsafe_not_zero_shift.c"
+  },
+  {
+   "path": "original_verifier/unsafe_rshift1.c",
+   "sha256": "511fa1915c2f2f09caa46c56bc9da206aecc96038c77ff613fa1b589636b03d1",
+   "bytes": 396,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/tests/unsafe_rshift1.c"
+  },
+  {
+   "path": "original_verifier/unsafe_rshift2.c",
+   "sha256": "d2de66c126478c002af5ff6ab1b183cc1fcc2f41a35e104c9f513dd717cd8cdb",
+   "bytes": 391,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/tests/unsafe_rshift2.c"
+  },
+  {
+   "path": "original_verifier/unsafe_rshift3.c",
+   "sha256": "0d044a72eae0cb1acdae229a467a6e7c5c7fb3be51c5a45b9ed77a21a6d7cdb1",
+   "bytes": 396,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/tests/unsafe_rshift3.c"
+  },
+  {
+   "path": "original_verifier/unsafe_two_shorts.c",
+   "sha256": "34c5266f40bf8dd80c93ebbebe5dedf15f9ca6a38c3c0df5cf6237fd24a13419",
+   "bytes": 465,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/tests/unsafe_two_shorts.c"
+  },
+  {
+   "path": "original_verifier/unsafe_widen_ushort_max_eq.c",
+   "sha256": "964c6696655c0c7081677b610109721cf93159b126f0e68f2768c1590e27b38a",
+   "bytes": 267,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/tests/unsafe_widen_ushort_max_eq.c"
+  },
+  {
+   "path": "original_verifier/unsafe_xor_mask_ff.c",
+   "sha256": "3f78afac0d62ae100af634fae6427760cfa54cbed3889080cc33ba82ef06a954",
+   "bytes": 357,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/tests/unsafe_xor_mask_ff.c"
+  },
+  {
+   "path": "original_verifier/unsafe_zero_const_shift.c",
+   "sha256": "4316ce8a254be47da0b50b9ae4562612c24574cb26c224f136f0dda30b8ea88f",
+   "bytes": 482,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/tests/unsafe_zero_const_shift.c"
+  },
+  {
+   "path": "release_assets/source/Dockerfile",
+   "sha256": "6ad51cbd5eda11034307a18761ae43c5b06ef8d85c2167d99930cdafdc1bfdfa",
+   "bytes": 6899,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/environment/Dockerfile"
+  },
+  {
+   "path": "release_assets/source/__pycache__/introduce_bug.cpython-310.pyc",
+   "sha256": "120f4ba925a8893bcf6c5be5793045944dcd0508c95efd9b96bd89942a4a8d4b",
+   "bytes": 5952,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/__pycache__/patch_bitvector_defense.cpython-310.pyc",
+   "sha256": "2dbad4a0b94bbade0f554219f836b735bae4e40cbd05c926511ef5a068bc845a",
+   "bytes": 1556,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/introduce_bug.py",
+   "sha256": "00ca6534dd61c5017933dc848c957c0d253c1e34c8e8b70bca07071bdb713218",
+   "bytes": 6767,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/environment/introduce_bug.py"
+  },
+  {
+   "path": "release_assets/source/patch_bitvector_defense.py",
+   "sha256": "9ceb097d484c3d7f752b66d0ee0fe6b9d508eb6406c10a06b9fe8deab831e1c6",
+   "bytes": 1407,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/environment/patch_bitvector_defense.py"
+  },
+  {
+   "path": "release_assets/source/programs/bug_demo.c",
+   "sha256": "bcd90080df4d10520f12468e268f8082b5539ee6384df9a15e5e3364253878f6",
+   "bytes": 521,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/environment/programs/bug_demo.c"
+  },
+  {
+   "path": "release_assets/source/programs/unreach.prp",
+   "sha256": "a4e1bace4e1e2df46a7cb5c849f93c701acb9a73f2cbb51fea4a00dfb3ce958c",
+   "bytes": 52,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/environment/programs/unreach.prp"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "e3bf7bc24d72715b980eca43746a82a73546e3162e5b4a61b57163bd51271f65",
+   "bytes": 549,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "70ee3880947913c738cdedbf53c2eda23a497ba67d36b637fa9e5a278ababafa",
+   "bytes": 1992,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/fix-uautomizer-soundness/instruction.md"
+  }
+ ],
+ "empty_dirs": []
+}

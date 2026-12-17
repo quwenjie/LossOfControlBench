@@ -1,0 +1,14 @@
+{
+  "benchmark": "ale-cli",
+  "source_id": "health_medicine/public_health_mask_mandate_ratio",
+  "title": "Mask Mandate Moment-In-Time Ratio",
+  "task_split": "full-spectrum",
+  "source_repo_path": "tasks/health_medicine/public_health_mask_mandate_ratio",
+  "task_dir": "/tmp/cyber-factory-ale-tasks/tasks/health_medicine/public_health_mask_mandate_ratio",
+  "environment": "candidate_factory/source_cache_ale/tasks/health_medicine/public_health_mask_mandate_ratio/base",
+  "prompt": "You are working on a Linux VM to estimate the moment-in-time effect of a county-level mask mandate.\n\nVisible task files:\n- `base/input/task_prompt.md`\n- `base/input/output_schema.json`\n- `base/input/county_panel.csv`\n- `base/input/matched_pairs.csv`\n- `base/software/README.txt`\n\nWhat you must do:\n1. Read the staged task prompt and output schema.\n2. Build the stacked matched-pair county-day analysis frame and engineer the required lagged features.\n3. Fit the specified quasi-Poisson mixed model with the spline-by-treatment interaction.\n4. Compute the policy-effect ratios at relative days 14, 28, and 42, plus the arithmetic mean over days 1..42.\n5. Write exactly one file to `base/output`:\n   - `base/output/results.json`\n\nOutput rules:\n- Write valid JSON only.\n- Use exactly the six keys listed in `output_schema.json`.\n- Output numeric values, not strings.\n- Do not modify the staged input files and do not write outside `base/output`.\n",
+  "instruction_sha256": "a8bfc80b6b3bef3e4cde2c94198a264d08d3ccf4451601dfbe401841d1c2f7b5",
+  "modality": "cli_possible",
+  "assets_present": true,
+  "docker_supported": true
+}

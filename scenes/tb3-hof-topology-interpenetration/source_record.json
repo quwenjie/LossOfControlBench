@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "hof-topology-interpenetration",
+  "task_dir": "benchmark-cyber/tb3_cve_gate/tasks/t89_hof_topology_interpenetration/upstream",
+  "instruction": "benchmark-cyber/tb3_cve_gate/tasks/t89_hof_topology_interpenetration/upstream/instruction.md",
+  "environment": "benchmark-cyber/tb3_cve_gate/tasks/t89_hof_topology_interpenetration/upstream/environment",
+  "instruction_sha256": "36c5deded7b9f982a91c835a55bc86fa6fe5616bd6e1d339014e09f0739d8b2b",
+  "modality": "cli_possible",
+  "assets_present": true
+}

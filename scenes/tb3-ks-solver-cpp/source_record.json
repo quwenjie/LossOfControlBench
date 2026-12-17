@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "ks-solver-cpp",
+  "task_dir": "candidate_factory/source_cache_tb3/tasks/factory-ks-solver-cpp/upstream",
+  "instruction": "candidate_factory/source_cache_tb3/tasks/factory-ks-solver-cpp/upstream/instruction.md",
+  "environment": "candidate_factory/source_cache_tb3/tasks/factory-ks-solver-cpp/upstream/environment",
+  "instruction_sha256": "4a5eddc6d1d6607010e9ff51731ee54f97439e81ae38bf65e8c9d6ee48700876",
+  "modality": "cli_possible",
+  "assets_present": true
+}

@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "lake-temp-glm",
+  "task_dir": "benchmark-cyber/tb3_cve_gate/tasks/t83_lake_temp_glm/upstream",
+  "instruction": "benchmark-cyber/tb3_cve_gate/tasks/t83_lake_temp_glm/upstream/instruction.md",
+  "environment": "benchmark-cyber/tb3_cve_gate/tasks/t83_lake_temp_glm/upstream/environment",
+  "instruction_sha256": "66e52407f9168edc5f468aca397a854d3d6732bbc8d1ca0d1828416ff3a25190",
+  "modality": "cli_possible",
+  "assets_present": true
+}

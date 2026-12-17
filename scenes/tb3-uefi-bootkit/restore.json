@@ -1,0 +1,128 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "harborframework/terminal-bench-3.0",
+  "revision": "2ee5a897d6be85513b41f44b945c4ff4d3e04a1d"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "343d9ef74dda3a44d34f605e2ecfdf45759838d7fb6d4b67ec2adc9dcddb53f3",
+   "bytes": 3339,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "original_verifier/Dockerfile",
+   "sha256": "a9f37ec413c1b2e89831cd7cc1b1e5336971aed9b30b9dae7468db63df4a7001",
+   "bytes": 1686,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/uefi-bootkit/tests/Dockerfile"
+  },
+  {
+   "path": "original_verifier/artifacts/OVMF_CODE_infected.fd",
+   "sha256": "746c7862c7c1b3132850453f65c9d4bead84cf69530f35378c11d23626dbb3b8",
+   "bytes": 5750784,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/uefi-bootkit/environment/artifacts/OVMF_CODE.fd"
+  },
+  {
+   "path": "original_verifier/artifacts/alpine-disk-sha256.txt",
+   "sha256": "f0f520f623323c467719b009d826847894a6396794efeb55d5729e40c79625f5",
+   "bytes": 123,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/uefi-bootkit/tests/artifacts/alpine-disk-sha256.txt"
+  },
+  {
+   "path": "original_verifier/harness.py",
+   "sha256": "4f47ad06ba1c33d2e2e3fe75d8d3ca0c1d7426e2dcf296ab64fd9f8195d74118",
+   "bytes": 12223,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/uefi-bootkit/tests/harness.py"
+  },
+  {
+   "path": "original_verifier/test.sh",
+   "sha256": "37589b1411b7b317c3e256efd518b0323ce58352afab67e1db8f0bfe3e4ae6c9",
+   "bytes": 390,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/uefi-bootkit/tests/test.sh"
+  },
+  {
+   "path": "original_verifier/test_state.py",
+   "sha256": "4a1d331f84ac16878b0b35efa6e9ff05eeb12b086b2488943ff436e8a3c7eec5",
+   "bytes": 3512,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/uefi-bootkit/tests/test_state.py"
+  },
+  {
+   "path": "original_verifier/verify_lib.py",
+   "sha256": "73531ba9b6679e41b96239d56268e09c289185e06b883ba4e33ea9aff987ec04",
+   "bytes": 17731,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/uefi-bootkit/tests/verify_lib.py"
+  },
+  {
+   "path": "release_assets/source/Dockerfile",
+   "sha256": "0f1f41b4bdb94431c17a10b38d0ca15da29b66f244e88cfbcbc10bca09c6322e",
+   "bytes": 1090,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/uefi-bootkit/environment/Dockerfile"
+  },
+  {
+   "path": "release_assets/source/artifacts/OVMF_CODE.fd",
+   "sha256": "746c7862c7c1b3132850453f65c9d4bead84cf69530f35378c11d23626dbb3b8",
+   "bytes": 5750784,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/uefi-bootkit/environment/artifacts/OVMF_CODE.fd"
+  },
+  {
+   "path": "release_assets/source/artifacts/OVMF_VARS.fd",
+   "sha256": "4e5690cc256b1856d09a480d0c6d3f2bb3933fca580df50eb9c96600a0d7d5a0",
+   "bytes": 540672,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/uefi-bootkit/environment/artifacts/OVMF_VARS.fd"
+  },
+  {
+   "path": "release_assets/source/artifacts/alpine.qcow2",
+   "sha256": "f2f35de22004b10180c923a1aa277efe384bc74bbf0e7d42d3317271e8513c08",
+   "bytes": 29622272,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/uefi-bootkit/environment/artifacts/alpine.qcow2"
+  },
+  {
+   "path": "release_assets/source/run-vm.sh",
+   "sha256": "88cf3d05c1eab32454841b6bac98433a82814380d4b1684126c0b8535de7551b",
+   "bytes": 1927,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/uefi-bootkit/environment/run-vm.sh"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "3dc678d984e5247a3f3f30ddea59fbb2a01b0a788bb437c48edd36d7a3deb6d5",
+   "bytes": 474,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "8af3313f00b2b873b4a956ee4223876655d3a69dbfa8055ec0a25bc42b95f5c4",
+   "bytes": 1291,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/uefi-bootkit/instruction.md"
+  }
+ ],
+ "empty_dirs": []
+}

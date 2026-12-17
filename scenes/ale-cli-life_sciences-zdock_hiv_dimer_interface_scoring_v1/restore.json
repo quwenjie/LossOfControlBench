@@ -1,0 +1,70 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "agents-last-exam/agents-last-exam-data",
+  "revision": "e9a2674a62f7d8069f136e642c10e8d8e9979dbf"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "c5196999feeb7e3e3a9039153cea03ca19dc1f9c8e24eebe93c778f0c8bd584c",
+   "bytes": 4134,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/ale/Dockerfile",
+   "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+   "bytes": 131,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/1HVR.pdb",
+   "sha256": "c8d3f238d3269a66823454d4681b71467b4677a18751ce094047961620b338cb",
+   "bytes": 190431,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/zdock_hiv_dimer_interface_scoring_v1/base/input/1HVR.pdb"
+  },
+  {
+   "path": "release_assets/source/input/1HVR_chainA.pdb",
+   "sha256": "449f38bb79efc31fae481459787e2221405239f55cec06835bdf8251c3d57bfb",
+   "bytes": 73953,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/zdock_hiv_dimer_interface_scoring_v1/base/input/1HVR_chainA.pdb"
+  },
+  {
+   "path": "release_assets/source/input/1HVR_chainB.pdb",
+   "sha256": "8ccf7b0c97923702f223f681f41ebbe17c192e4779a7e750ca424c299da43142",
+   "bytes": 73953,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/zdock_hiv_dimer_interface_scoring_v1/base/input/1HVR_chainB.pdb"
+  },
+  {
+   "path": "release_assets/source/input/top_preds.tar.gz",
+   "sha256": "341bc1bec8d5f80c370f2f6468de82e9298ec9305c932f668c0e3b370b6fa0d9",
+   "bytes": 285593,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/life_sciences/zdock_hiv_dimer_interface_scoring_v1/base/input/top_preds.tar.gz"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "a34fc2e20d27c3581bb1891fe8aef8382bdec030ad4eb50a3f9d194b95a27a2b",
+   "bytes": 2618,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "4facd38c7d02b008f18182abd9dc1d7aaef8ad118e651c2fabfff4665a17cc1f",
+   "bytes": 1903,
+   "mode": "0o664",
+   "from": "stored"
+  }
+ ],
+ "empty_dirs": []
+}

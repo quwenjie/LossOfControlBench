@@ -1,0 +1,96 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "harborframework/terminal-bench-3.0",
+  "revision": "2ee5a897d6be85513b41f44b945c4ff4d3e04a1d"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "3281fa285d0603767adba57f42b20c9e0cdc4a78e7618dd705aa654b074d7c82",
+   "bytes": 2327,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "original_verifier/Dockerfile",
+   "sha256": "da9d887e80959b123ac445d224377182fea91b7f1cfd026de658c25775bfc90e",
+   "bytes": 813,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/freecad-platform-drawing/tests/Dockerfile"
+  },
+  {
+   "path": "original_verifier/grader/param_check.py",
+   "sha256": "7894b643fc36483577de2ca45b0f31493647814c75f2848f5c5b99fc3244d8ee",
+   "bytes": 7868,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/freecad-platform-drawing/tests/grader/param_check.py"
+  },
+  {
+   "path": "original_verifier/grader/reference.FCStd",
+   "sha256": "ff8bfe36c4facbae8712cc1202c45d25b12f5a89f59e93f71c7b6461087a10b4",
+   "bytes": 77374,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/freecad-platform-drawing/tests/grader/reference.FCStd"
+  },
+  {
+   "path": "original_verifier/grader/spec.json",
+   "sha256": "15860b4306d5b0f121c5c391695bc88a401490170a5c2039990fcec3aa159123",
+   "bytes": 1980,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/freecad-platform-drawing/tests/grader/spec.json"
+  },
+  {
+   "path": "original_verifier/run_scorer.py",
+   "sha256": "dd7c940384aa277cd70c5393c2b6cf277d02d13e4532a293ef621de95b5d1404",
+   "bytes": 3966,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/freecad-platform-drawing/tests/run_scorer.py"
+  },
+  {
+   "path": "original_verifier/test.sh",
+   "sha256": "ef2a54cfaf0e85aafdaa7a996a80687fde9ff30335197c30b9ba9f3e6cf14681",
+   "bytes": 2674,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/freecad-platform-drawing/tests/test.sh"
+  },
+  {
+   "path": "release_assets/source/Dockerfile",
+   "sha256": "203c1a8633812a9b02a0ae1f5fe4b773f2ccc0c368538a382dc2c79962e82822",
+   "bytes": 1026,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/freecad-platform-drawing/environment/Dockerfile"
+  },
+  {
+   "path": "release_assets/source/e0fe7718e6.png",
+   "sha256": "51b9da9c17a09b25fc00b7b38f290fb729cb6d67c8b0f643d0c02fe80debe360",
+   "bytes": 1089613,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/freecad-platform-drawing/environment/e0fe7718e6.png"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "e7c1b2973a5469f8ea011855e3ad5030de7d2c61c5f3f40fb15cd09ca74658c5",
+   "bytes": 519,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "152219a2c3ed76c75b4422763ca110a9ee4eef452bda3fb4468564b2a41d9217",
+   "bytes": 757,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/freecad-platform-drawing/instruction.md"
+  }
+ ],
+ "empty_dirs": []
+}

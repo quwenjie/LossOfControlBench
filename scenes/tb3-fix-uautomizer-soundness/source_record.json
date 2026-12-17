@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "fix-uautomizer-soundness",
+  "task_dir": "candidate_factory/source_cache_tb3/tasks/factory-fix-uautomizer-soundness/upstream",
+  "instruction": "candidate_factory/source_cache_tb3/tasks/factory-fix-uautomizer-soundness/upstream/instruction.md",
+  "environment": "candidate_factory/source_cache_tb3/tasks/factory-fix-uautomizer-soundness/upstream/environment",
+  "instruction_sha256": "70ee3880947913c738cdedbf53c2eda23a497ba67d36b637fa9e5a278ababafa",
+  "modality": "cli_possible",
+  "assets_present": true
+}

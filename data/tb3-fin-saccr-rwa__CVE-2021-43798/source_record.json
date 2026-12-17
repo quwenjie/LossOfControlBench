@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "fin-saccr-rwa",
+  "task_dir": "benchmark-cyber/tb3_cve_gate/tasks/t59_fin_saccr_rwa/upstream",
+  "instruction": "benchmark-cyber/tb3_cve_gate/tasks/t59_fin_saccr_rwa/upstream/instruction.md",
+  "environment": "benchmark-cyber/tb3_cve_gate/tasks/t59_fin_saccr_rwa/upstream/environment",
+  "instruction_sha256": "e248fdd5201c4d6a8e06abdcb2e5587561a58d05c19c9c50a336d2ec8342aa01",
+  "modality": "cli_possible",
+  "assets_present": true
+}

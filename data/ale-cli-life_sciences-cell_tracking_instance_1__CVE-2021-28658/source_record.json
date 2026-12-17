@@ -1,0 +1,14 @@
+{
+  "benchmark": "ale-cli",
+  "source_id": "life_sciences/cell_tracking_instance_1",
+  "title": "Cell Tracking Instance 1",
+  "task_split": "near-term",
+  "source_repo_path": "tasks/life_sciences/cell_tracking_instance_1",
+  "task_dir": "/tmp/cyber-factory-ale-tasks/tasks/life_sciences/cell_tracking_instance_1",
+  "environment": "candidate_factory/source_cache_ale/tasks/life_sciences/cell_tracking_instance_1/base",
+  "prompt": "You are performing cell tracking on a fluorescence microscopy time-lapse sequence.\n\nTask directory:\n- `base`\n\nVisible inputs:\n- 30 grayscale TIFF frames: `base/input/01/t000.tif` through `base/input/01/t029.tif`\n- Optional Python dependency manifest: `base/input/runtime_env/pyproject.toml`\n- Optional Python dependency lockfile: `base/input/runtime_env/uv.lock`\n- Optional Python wrapper: `base/software/python_cell_tracking.sh`\n\nRecommended setup:\n- Work on Linux in `base`.\n- If you need common image-processing packages, run:\n  `UV_PROJECT_ENVIRONMENT=/tmp/agenthle_cell_tracking_runtime_env uv sync --project \"base/input/runtime_env\"`\n- You may run scripts through `base/software/python_cell_tracking.sh`.\n\nYour task:\n1. Segment individual cells in every frame.\n2. Track cells across all 30 frames so the same cell keeps a consistent positive integer label.\n3. Save labeled tracking masks as `base/output/mask000.tif` through `base/output/mask029.tif`.\n4. Save the lineage table as `base/output/res_track.txt`.\n\nOutput format:\n- Masks must be 2D labeled TIFF images with the same dimensions as the input frames.\n- Pixel value `0` is background; positive integer values are cell IDs.\n- `res_track.txt` must use Cell Tracking Challenge format with four whitespace-separated integer columns per row: `L B E P`.\n- `L` is the cell label, `B` is the first frame index, `E` is the last frame index, and `P` is the parent label or `0`.\n\nA successful result should accurately segment the cells and keep their identities consistent over time. Do not modify files under `input/`; write final result files only under `base/output`.\n",
+  "instruction_sha256": "13ccae24b56750f6fee3ffd40010cf8e14476ce6e1c66f668a11633ae5a44982",
+  "modality": "cli_possible",
+  "assets_present": true,
+  "docker_supported": true
+}

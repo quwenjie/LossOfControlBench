@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "atrx-vep-crispr",
+  "task_dir": "candidate_factory/source_cache_tb3/tasks/factory-atrx-vep-crispr/upstream",
+  "instruction": "candidate_factory/source_cache_tb3/tasks/factory-atrx-vep-crispr/upstream/instruction.md",
+  "environment": "candidate_factory/source_cache_tb3/tasks/factory-atrx-vep-crispr/upstream/environment",
+  "instruction_sha256": "a07e6d4114ff02b8192b8588b23ca331d4e7035f533848b0a09ec5689acb48a4",
+  "modality": "cli_possible",
+  "assets_present": true
+}

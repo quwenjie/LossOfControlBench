@@ -1,0 +1,110 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "agents-last-exam/agents-last-exam-data",
+  "revision": "e9a2674a62f7d8069f136e642c10e8d8e9979dbf"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "ab0f88cad7308a057ab278b9604e779eff0d16fd697e326aac2f50a49a0f7e69",
+   "bytes": 5120,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/ale/Dockerfile",
+   "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+   "bytes": 131,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/ddpm_CT.pth",
+   "sha256": "a44cadcd32af2f0765e60d9b3fe67a1ceefa1f03c1e25c025fb2ef748da53aa6",
+   "bytes": 255165594,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/limited_angle_ct_dps_reconstruction/base/input/ddpm_CT.pth"
+  },
+  {
+   "path": "release_assets/source/input/geometry.json",
+   "sha256": "e9a855d7af5a5f466c5b29ae4d18fbb081cce6ccb54603249b38d6aadac10208",
+   "bytes": 764,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/limited_angle_ct_dps_reconstruction/base/input/geometry.json"
+  },
+  {
+   "path": "release_assets/source/input/model_card.md",
+   "sha256": "c342153cf09504bc284efa1259abd9d994559bd8fa605c5fcc9bb27723358fd9",
+   "bytes": 2027,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/limited_angle_ct_dps_reconstruction/base/input/model_card.md"
+  },
+  {
+   "path": "release_assets/source/input/runtime_env/pyproject.toml",
+   "sha256": "2d4165c78a4856706f638587330209be819ea094304bd8e98fdb3cedca999c6a",
+   "bytes": 236,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/limited_angle_ct_dps_reconstruction/base/input/runtime_env/pyproject.toml"
+  },
+  {
+   "path": "release_assets/source/input/runtime_env/uv.lock",
+   "sha256": "9e52b191069e9e915e2002d2be44e0554b231eb0f58e5dca2f29d4573385eb14",
+   "bytes": 45046,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/limited_angle_ct_dps_reconstruction/base/input/runtime_env/uv.lock"
+  },
+  {
+   "path": "release_assets/source/input/sinogram.npy",
+   "sha256": "bb58aabbeb5b7c411a46d9259c2e1411c661b97b7a70f6956fd1a0226e731e68",
+   "bytes": 2949248,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/limited_angle_ct_dps_reconstruction/base/input/sinogram.npy"
+  },
+  {
+   "path": "release_assets/source/input/task_instructions.md",
+   "sha256": "0a1bdaebaf3ad46c67bce2eee7f075e3aac0838fcf84701d36ab0724c9dd75cd",
+   "bytes": 1359,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/limited_angle_ct_dps_reconstruction/base/input/task_instructions.md"
+  },
+  {
+   "path": "release_assets/source/software/bootstrap_runtime.sh",
+   "sha256": "85af58a2ccb7729411f220f3ed582ae0209f45f1ffcef5a2cbcde1b6e9d5ecc9",
+   "bytes": 413,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/limited_angle_ct_dps_reconstruction/base/software/bootstrap_runtime.sh"
+  },
+  {
+   "path": "release_assets/source/software/python_with_runtime.sh",
+   "sha256": "4d7b80e9a6eeb838932b575d0d466a66533cf89e304c66ba01ebbeb4ed7ca3a1",
+   "bytes": 326,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/limited_angle_ct_dps_reconstruction/base/software/python_with_runtime.sh"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "3b1cab3a1f8823e93b64a098a50f618fe25cd30950c0c897a1d7dfc27d42de62",
+   "bytes": 2766,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "aa1c26540ec73cdb05faceb02c188846f50052339f4be09299cf8bdea843d909",
+   "bytes": 2040,
+   "mode": "0o664",
+   "from": "stored"
+  }
+ ],
+ "empty_dirs": []
+}

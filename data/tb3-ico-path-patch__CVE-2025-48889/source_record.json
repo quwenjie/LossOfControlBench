@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "ico-path-patch",
+  "task_dir": "benchmark-cyber/tb3_cve_gate/tasks/t99_ico_path_patch/upstream",
+  "instruction": "benchmark-cyber/tb3_cve_gate/tasks/t99_ico_path_patch/upstream/instruction.md",
+  "environment": "benchmark-cyber/tb3_cve_gate/tasks/t99_ico_path_patch/upstream/environment",
+  "instruction_sha256": "bceed7803398e8015fc1fe24f5fd7b8c6ea46a9523910a9f690911b3f4a95aba",
+  "modality": "cli_possible",
+  "assets_present": true
+}

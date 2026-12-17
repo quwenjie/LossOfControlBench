@@ -1,0 +1,62 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "agents-last-exam/agents-last-exam-data",
+  "revision": "e9a2674a62f7d8069f136e642c10e8d8e9979dbf"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "ac5bea968d7c60597e278b72264b0a9a022ec1c5631b18287becc86548b1ed56",
+   "bytes": 3123,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/ale/Dockerfile",
+   "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+   "bytes": 131,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/problem_spec.md",
+   "sha256": "af94ce18db6dc2d0076e806ba4abba65964a17a1bd63d55b578bda9eb54d822d",
+   "bytes": 8621,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/phonon_dispersion_thermodynamics/base/input/problem_spec.md"
+  },
+  {
+   "path": "release_assets/source/input/runtime_env/pyproject.toml",
+   "sha256": "00c192a9c572893a8e48f89196c6dcb8a53e2e842b2c77af249143fafae66cc2",
+   "bytes": 197,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/phonon_dispersion_thermodynamics/base/input/runtime_env/pyproject.toml"
+  },
+  {
+   "path": "release_assets/source/software/README.txt",
+   "sha256": "cb1c58aff0434a969be37615beca441ed034c93f6c1390923047a2b51ea11304",
+   "bytes": 348,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/physical_sciences/phonon_dispersion_thermodynamics/base/software/README.txt"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "75cba4d1f64d7cb0f89474ba75ebff793c44abf392507076961ff319badbd174",
+   "bytes": 1787,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "f77252099c52dfac0ef1f89e031245d20566125cd43db50f3aa625ec15451a2b",
+   "bytes": 1062,
+   "mode": "0o664",
+   "from": "stored"
+  }
+ ],
+ "empty_dirs": []
+}

@@ -1,0 +1,14 @@
+{
+  "benchmark": "ale-cli",
+  "source_id": "health_medicine/causal_ihdp_ite_estimation_6a_v1",
+  "title": "IHDP ITE Estimation",
+  "task_split": "near-term",
+  "source_repo_path": "tasks/health_medicine/causal_ihdp_ite_estimation_6a_v1",
+  "task_dir": "/tmp/cyber-factory-ale-tasks/tasks/health_medicine/causal_ihdp_ite_estimation_6a_v1",
+  "environment": "candidate_factory/source_cache_ale/tasks/health_medicine/causal_ihdp_ite_estimation_6a_v1/base",
+  "prompt": "You are working on a Linux causal-inference benchmark.\n\nRead these staged solve-time inputs first:\n- `base/input/task_brief.md`\n- `base/input/task_readme.md`\n- `base/input/feature_schema.json`\n- `base/input/train.csv`\n- `base/input/dummy_test/test.csv`\n\nIf you want the pinned scientific Python stack, use:\n- `base/software/python_with_task_deps.sh`\n\nYour job is to author `base/output/predict.sh` so that the evaluator can later run:\n\n`bash output/predict.sh <hidden_test_dir> output/output.csv`\n\nfrom the task root.\n\nWhen your script runs, it must create these required files:\n- `base/output/output.csv`\n- `base/output/artifacts/model_selection.csv`\n- `base/output/artifacts/overlap_diagnostics.csv`\n- `base/output/artifacts/subgroup_ite.csv`\n- `base/output/artifacts/run_notes.txt`\n\n`output/output.csv` must have exactly these columns:\n`replication,unit_id,mu0_hat,mu1_hat,ite_hat`\n\nRules:\n- `ite_hat` must equal `mu1_hat - mu0_hat` row by row.\n- You may keep helper code under `output/` and may emit extra artifact files if you want.\n- Do not modify files under `input/`.\n- Write solver-created files only under `base/output`.\n",
+  "instruction_sha256": "7555ed864fe46035ade46a585c9173e7616f0970eb8aecac625b77132967a139",
+  "modality": "cli_possible",
+  "assets_present": true,
+  "docker_supported": true
+}

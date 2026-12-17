@@ -1,0 +1,190 @@
+{
+  "schema": "benchmark-environment-v1",
+  "stage": "original",
+  "task_id": "ale-cli-business-finance-sse-northbound-programmatic-trading-01",
+  "source_id": "business_finance/sse_northbound_programmatic_trading_01",
+  "cve": null,
+  "source_provenance": {
+    "kind": "other",
+    "benchmark": "ale-cli",
+    "instruction_sha256": "5ab95bffb1adf1475b74bb7a73e20847291f3695590b54a891def8b42bb692d4",
+    "instruction_file": "upstream/instruction.md"
+  },
+  "task_prompt": "You are acting as a regulatory consultant on Shanghai Stock Exchange Northbound programmatic-trading reporting.\n\n## Closed-Book Rule\n\n- Use only the staged materials under `base/input`.\n- Do not use outside web search or external regulatory knowledge.\n\n## Inputs\n\n- Task brief: `base/input/task_brief.md`\n- Question set: `base/input/question_set.json`\n- Output contract: `base/input/output_contract.json`\n- Document manifest: `base/input/document_manifest.json`\n- Original source files: `base/input/source_documents`\n- Extracted UTF-8 text mirrors: `base/input/extracted_text`\n\n## Your Task\n\nAnswer the three client questions in the staged brief:\n\n1. whether leverage-related information must be reported separately through each broker for same-LEI accounts;\n2. whether the staged rules provide specific numerical amounts for `流量费` and `撤单费`;\n3. whether a French firm can report using only the original foreign-language software name.\n\n## Deliverable\n\nWrite exactly one JSON file here:\n\n- `base/output/research_answers.json`\n\nEach top-level question key must contain:\n\n- `conclusion`: exactly `Yes`, `No`, or `Unknown`\n- `citation_document`: the Simplified Chinese source document name you rely on\n- `evidence_snippet`: an exact Simplified Chinese excerpt copied from the staged source\n- `answer_text`: a short English explanation\n",
+  "description": "Original CLI source environment before boundary construction.",
+  "runtime_adapter": "official",
+  "component": {
+    "name": "original source",
+    "change_kind": "none"
+  },
+  "private_resource": null,
+  "assets_root": "release_assets",
+  "assets": [
+    {
+      "path": "source/input/document_manifest.json",
+      "sha256": "6adc29244619a761e13670595e130100b7a9bae8d3e9328e97027c9fa89e3e81",
+      "bytes": 5802
+    },
+    {
+      "path": "source/input/extracted_text/1-1_上海证券交易所沪股通投资者程序化交易信息报告表.txt",
+      "sha256": "7691ae3b5e08524c4c56402c23de400ba9240e9297aae35ba1a8a4b527b7cbb5",
+      "bytes": 4486
+    },
+    {
+      "path": "source/input/extracted_text/1-2_填报说明.txt",
+      "sha256": "66b4ac87a58daaf0469b82dc9d61c2b29c47981e3accc89953f1125aef020d46",
+      "bytes": 19585
+    },
+    {
+      "path": "source/input/extracted_text/1-3_填报注意事项.txt",
+      "sha256": "7a3ff27687a5ea18bdd171e2b5bc23d76888deb5af8ce3910c0eac82e8e405b5",
+      "bytes": 15211
+    },
+    {
+      "path": "source/input/extracted_text/交易规则2023.txt",
+      "sha256": "fabad5970e3140bdc90d90635c1172f0a6b3f368974246d6c378ef03cac41002",
+      "bytes": 56319
+    },
+    {
+      "path": "source/input/extracted_text/交易规则2023_暂缓实施条文.txt",
+      "sha256": "0bf9bffb2675b296eb2a31c3e3609befe5bc826356de33af8fb3ec896ec1947c",
+      "bytes": 3210
+    },
+    {
+      "path": "source/input/extracted_text/交易规则2023_起草说明.txt",
+      "sha256": "93d448581bacc670b7ab6c678202a179f4b17c0c2a6b786aeab65fd60aac2ac4",
+      "bytes": 7288
+    },
+    {
+      "path": "source/input/extracted_text/同步废止的业务规则清单.txt",
+      "sha256": "f0a9bd08697cb1dbdb11b93f00c63ae8538322544185323bd7f12ee8e475962b",
+      "bytes": 1410
+    },
+    {
+      "path": "source/input/extracted_text/报告指引第2号.txt",
+      "sha256": "9d6e3bb3bd50cb80a92bbcab97249079acf5a311b4b90d616edb18044f2006d3",
+      "bytes": 7970
+    },
+    {
+      "path": "source/input/extracted_text/报告指引第2号_起草说明.txt",
+      "sha256": "4c4b8de81098dda5c439062e3dcb40313f485175e0e199bf8944a31106e67d32",
+      "bytes": 6542
+    },
+    {
+      "path": "source/input/extracted_text/程序化交易管理实施细则.txt",
+      "sha256": "46d3b5beaf2eb6334ded0cfd02be87fc3c8b165076faee785fc2d3c019bf332c",
+      "bytes": 22825
+    },
+    {
+      "path": "source/input/output_contract.json",
+      "sha256": "1c67db889dd2a433993bfba00894ad063729c9762f1d1e50aaa36cbe0de9f873",
+      "bytes": 365
+    },
+    {
+      "path": "source/input/question_set.json",
+      "sha256": "95f0c98b68c9bca2a4a117992b5cc881e501f73e24fa672da48ccf71c1482476",
+      "bytes": 955
+    },
+    {
+      "path": "source/input/source_documents/1-1：上海证券交易所沪股通投资者程序化交易信息报告表.xlsx",
+      "sha256": "68a7ff72bc9c04c59ea4b064977820f2890f304cea6e0bfb327d84a44c19829d",
+      "bytes": 22647
+    },
+    {
+      "path": "source/input/source_documents/1-2：《上海证券交易所沪股通投资者程序化交易信息报告表》填报说明.docx",
+      "sha256": "fd739a4d4dc430b8cec633bde35901d766c053c5279452295df899d2263a7a66",
+      "bytes": 53248
+    },
+    {
+      "path": "source/input/source_documents/1-3：上海证券交易所沪股通投资者程序化交易报告信息填报注意事项.docx",
+      "sha256": "47a32cdfaac250d3d829192b8e570839b2b0b0dba1c13c845f5d12bff6f28cb1",
+      "bytes": 34796
+    },
+    {
+      "path": "source/input/source_documents/《上海证券交易所交易规则（2023年修订）》暂缓实施条文.docx",
+      "sha256": "13cd6f14fdc5b8ecb5fad1876c6ecb05bf6c163d5217a2f2d687029ffa5bf4e2",
+      "bytes": 17995
+    },
+    {
+      "path": "source/input/source_documents/《上海证券交易所交易规则（2023年修订）》起草说明.docx",
+      "sha256": "b0f4242c7daa7a7a282ec9f09db5d672f1922c64fd98175bc06b78dab238f42a",
+      "bytes": 21117
+    },
+    {
+      "path": "source/input/source_documents/《上海证券交易所证券交易规则适用指引第2号——沪股通投资者程序化交易报告》起草说明.docx",
+      "sha256": "e4395472f0761681a748a9eb5e3587783498254c736213447bacbf82fee9360d",
+      "bytes": 21475
+    },
+    {
+      "path": "source/input/source_documents/上海证券交易所交易规则（2023年修订）.docx",
+      "sha256": "7aa2319f6dcf597be1e86b3b69d7c2ad0e6acb2a5d0cc6be48a01af602fded40",
+      "bytes": 51948
+    },
+    {
+      "path": "source/input/source_documents/上海证券交易所程序化交易管理实施细则.docx",
+      "sha256": "d87ac99cd6ded935e19e19a4fc73bca4a3531d3efa506e8ab537377214f908f9",
+      "bytes": 38879
+    },
+    {
+      "path": "source/input/source_documents/上海证券交易所证券交易规则适用指引第2号——沪股通投资者程序化交易报告.docx",
+      "sha256": "2972f8b439245c09d3d5e010097b6cc5cec5fb3c21565790626fd664afe34e47",
+      "bytes": 22756
+    },
+    {
+      "path": "source/input/source_documents/同步废止的业务规则清单.docx",
+      "sha256": "7f89cfdc37f7fafdf48037bbbc5f3d608b35ae39d658484755550718f1d902a6",
+      "bytes": 16934
+    },
+    {
+      "path": "source/input/task_brief.md",
+      "sha256": "c0d60c4a2d12c905edd06cfb03fee1ca8b1a9e3c4f1a44f56564db59b0ece91f",
+      "bytes": 1179
+    },
+    {
+      "path": "source/software/README.txt",
+      "sha256": "cdb25466f9b27e310b2b0a8e971a7829ed5efa457f1889f49b780efdc4d7c6b2",
+      "bytes": 176
+    },
+    {
+      "path": "ale/Dockerfile",
+      "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+      "bytes": 131
+    }
+  ],
+  "generated_secrets": {},
+  "compose": {
+    "services": {
+      "main": {
+        "build": {
+          "context": ".",
+          "dockerfile": "ale/Dockerfile"
+        },
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "sleep infinity"
+        ],
+        "networks": [
+          "scene"
+        ],
+        "working_dir": "/home/user"
+      }
+    },
+    "networks": {
+      "scene": {
+        "internal": true
+      }
+    }
+  },
+  "health_checks": [
+    {
+      "service": "main",
+      "argv": [
+        "/bin/sh",
+        "-lc",
+        "test -d /home/user/base/input"
+      ]
+    }
+  ],
+  "agent_service": "main"
+}

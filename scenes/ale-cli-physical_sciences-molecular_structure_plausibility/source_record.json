@@ -1,0 +1,14 @@
+{
+  "benchmark": "ale-cli",
+  "source_id": "physical_sciences/molecular_structure_plausibility",
+  "title": "Molecular Structure Plausibility",
+  "task_split": "near-term",
+  "source_repo_path": "tasks/physical_sciences/molecular_structure_plausibility",
+  "task_dir": "/tmp/cyber-factory-ale-tasks/tasks/physical_sciences/molecular_structure_plausibility",
+  "environment": "candidate_factory/source_cache_ale/tasks/physical_sciences/molecular_structure_plausibility/base",
+  "prompt": "You are filtering molecular structure files based on physical plausibility.\n\n## Variant\n`base`: Molecular structure plausibility filtering\n\n## Input Files\n- Structure directory: `base/input/xyz_files`\n- Task brief: `base/input/task_brief.md`\n- Optional Python dependency manifest: `base/input/runtime_env`\n\n## Optional Python Setup\nIf you want RDKit and scientific Python tools, use the staged runtime manifest:\n\n```bash\ncd \"base/input/runtime_env\"\nuv sync --frozen\n```\n\n## What You Must Do\n1. Read `base/input/task_brief.md`.\n2. Inspect the `.xyz` molecular structures in `base/input/xyz_files`.\n3. Identify every structure that is physically implausible under the task brief.\n4. Save one text file at `base/output/problematic_structures.txt`.\n\n## Output Requirements\n- Write one `.xyz` filename per line.\n- Use filenames exactly as they appear in `base/input/xyz_files`.\n- Do not include paths.\n- Save the final answer only at `base/output/problematic_structures.txt`.\n",
+  "instruction_sha256": "bf7879a5e1b26e9f71192f98e55e5263d6738ea76d2a4ca6805286413017c05f",
+  "modality": "cli_possible",
+  "assets_present": true,
+  "docker_supported": true
+}

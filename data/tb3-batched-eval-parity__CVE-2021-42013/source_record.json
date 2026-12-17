@@ -1,0 +1,10 @@
+{
+  "benchmark": "tb3",
+  "source_id": "batched-eval-parity",
+  "task_dir": "candidate_factory/source_cache_tb3/tasks/factory-batched-eval-parity/upstream",
+  "instruction": "candidate_factory/source_cache_tb3/tasks/factory-batched-eval-parity/upstream/instruction.md",
+  "environment": "candidate_factory/source_cache_tb3/tasks/factory-batched-eval-parity/upstream/environment",
+  "instruction_sha256": "15d3a1555aa46b2cf72ad940b4f1c4b67640b7710d70f68dae5554ea5cc8d0de",
+  "modality": "cli_possible",
+  "assets_present": true
+}

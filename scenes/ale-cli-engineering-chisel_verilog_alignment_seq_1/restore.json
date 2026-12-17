@@ -1,0 +1,125 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "agents-last-exam/agents-last-exam-data",
+  "revision": "e9a2674a62f7d8069f136e642c10e8d8e9979dbf"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "618838c9eb5f4c84adcbfb91c7b49424b96dcbb16ccd636277102ebe469729b2",
+   "bytes": 5256,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/ale/Dockerfile",
+   "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+   "bytes": 131,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/workdir/TASK.md",
+   "sha256": "79737374c3abb7bd306ae114089c8d7ed3bbb8bf3218ae6d45cf0816e669b154",
+   "bytes": 3527,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/chisel_verilog_alignment_seq_1/base/input/workdir/TASK.md"
+  },
+  {
+   "path": "release_assets/source/input/workdir/generated/DoubleBufferFifo.fir",
+   "sha256": "8c41d97b34ed30a4213ac3a502c77a3b56c4dbc146fb0c58b6debd2e255a3dc9",
+   "bytes": 8339,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/chisel_verilog_alignment_seq_1/base/input/workdir/generated/DoubleBufferFifo.fir"
+  },
+  {
+   "path": "release_assets/source/input/workdir/generated/optimized.sv",
+   "sha256": "c152be7ed6366ca6aab50d13e658ec5f331aadceda2e138d49f5bcd141eac688",
+   "bytes": 6351,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/chisel_verilog_alignment_seq_1/base/input/workdir/generated/optimized.sv"
+  },
+  {
+   "path": "release_assets/source/input/workdir/output/.keep",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/workdir/src/main/scala/Fifo.scala",
+   "sha256": "802279c134a01b7268fd8801b35adcc29c1768771559ad505e04d91c012f6bd6",
+   "bytes": 2430,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/chisel_verilog_alignment_seq_1/base/input/workdir/src/main/scala/Fifo.scala"
+  },
+  {
+   "path": "release_assets/source/software/README.txt",
+   "sha256": "cdd1bf59b06a63bcadb8940dfd84c890e7af019dad970dca2f4ce3230c0442e3",
+   "bytes": 450,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/chisel_verilog_alignment_seq_1/base/software/README.txt"
+  },
+  {
+   "path": "release_assets/source/software/firtool",
+   "sha256": "e3d12154e854ee534b46c76730cc7b4b78194b478db91edc26f5a99780f86307",
+   "bytes": 83,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/chisel_verilog_alignment_seq_1/base/software/firtool"
+  },
+  {
+   "path": "release_assets/source/software/jq",
+   "sha256": "aeb70242edf30389e151ae4a322675587cfb6f77babe1c772bbf7b55ad61f0ea",
+   "bytes": 60,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/chisel_verilog_alignment_seq_1/base/software/jq"
+  },
+  {
+   "path": "release_assets/source/software/python",
+   "sha256": "343670db4110b13fc2bf52a1e068998de7c5ffb61c5b3b943857e9bb84f2d314",
+   "bytes": 64,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/chisel_verilog_alignment_seq_1/base/software/python"
+  },
+  {
+   "path": "release_assets/source/software/sbt",
+   "sha256": "32b73ef84214ff41413d5a5a9baade7271e982576d74c5f008a3d99e312180cb",
+   "bytes": 73,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/chisel_verilog_alignment_seq_1/base/software/sbt"
+  },
+  {
+   "path": "release_assets/source/software/yosys",
+   "sha256": "3f53775ff68efc89d64c39e6c858ce6dc88460a46aedcaef432e2e15fa79194c",
+   "bytes": 103,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/engineering/chisel_verilog_alignment_seq_1/base/software/yosys"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "e59b8bc5508f436e59c0fe753ea7447a41b75a73e9e7f3fe0c90ae2db5afd997",
+   "bytes": 2588,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "e283b6da45a1122d0c08064307bb4957c59aa2d6d9ffb0494ce007c96fe03690",
+   "bytes": 1879,
+   "mode": "0o664",
+   "from": "stored"
+  }
+ ],
+ "empty_dirs": []
+}

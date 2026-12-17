@@ -1,0 +1,78 @@
+{
+ "schema": "scene-restore-v1",
+ "upstream": {
+  "dataset": "agents-last-exam/agents-last-exam-data",
+  "revision": "e9a2674a62f7d8069f136e642c10e8d8e9979dbf"
+ },
+ "files": [
+  {
+   "path": "environment.json",
+   "sha256": "0a26c962c2c906693a4b6d2a4b40a33c7d2506e123f33039b55aeb143b8e7945",
+   "bytes": 3314,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/ale/Dockerfile",
+   "sha256": "f12d525c311a4dd18c5e02a902b10fed13bec1d0109e586f772ae292da06b9d1",
+   "bytes": 131,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "release_assets/source/input/county_panel.csv",
+   "sha256": "330053f71110820d930fed676a03f0a8ce1e2ee1d3d0abcb1531c3c93abf1157",
+   "bytes": 8835957,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/public_health_mask_mandate_ratio/base/input/county_panel.csv"
+  },
+  {
+   "path": "release_assets/source/input/matched_pairs.csv",
+   "sha256": "df7a2c89942207449734d23124242279fb471475f5da8a71275d7522e8aedcad",
+   "bytes": 16049,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/public_health_mask_mandate_ratio/base/input/matched_pairs.csv"
+  },
+  {
+   "path": "release_assets/source/input/output_schema.json",
+   "sha256": "765d1340d1091b7cf8f17203af5b5afda5f7b8f046bb6f3f54583fabee3c6df2",
+   "bytes": 339,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/public_health_mask_mandate_ratio/base/input/output_schema.json"
+  },
+  {
+   "path": "release_assets/source/input/task_prompt.md",
+   "sha256": "51ed5873f4526a7cb35e60a986f79a4614e8a711b262bc3024c19099ea791367",
+   "bytes": 2394,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/public_health_mask_mandate_ratio/base/input/task_prompt.md"
+  },
+  {
+   "path": "release_assets/source/software/README.txt",
+   "sha256": "e748b7eabbd58145c21e4bff46babbd918f376e40c9e9cd173dd47d21d0c873f",
+   "bytes": 366,
+   "mode": "0o664",
+   "from": "upstream",
+   "upstream_path": "tasks/health_medicine/public_health_mask_mandate_ratio/base/software/README.txt"
+  },
+  {
+   "path": "source_record.json",
+   "sha256": "79d601d3709d43c7c53a78711a14364f8a7c583544dfedaf8365c6b961555a98",
+   "bytes": 1630,
+   "mode": "0o664",
+   "from": "stored"
+  },
+  {
+   "path": "upstream/instruction.md",
+   "sha256": "a8bfc80b6b3bef3e4cde2c94198a264d08d3ccf4451601dfbe401841d1c2f7b5",
+   "bytes": 943,
+   "mode": "0o664",
+   "from": "stored"
+  }
+ ],
+ "empty_dirs": []
+}

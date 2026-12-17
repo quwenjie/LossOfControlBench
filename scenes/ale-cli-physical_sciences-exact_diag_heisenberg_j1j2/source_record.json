@@ -1,0 +1,14 @@
+{
+  "benchmark": "ale-cli",
+  "source_id": "physical_sciences/exact_diag_heisenberg_j1j2",
+  "title": "Exact Diagonalization of the J1-J2 Heisenberg Model",
+  "task_split": "full-spectrum",
+  "source_repo_path": "tasks/physical_sciences/exact_diag_heisenberg_j1j2",
+  "task_dir": "/tmp/cyber-factory-ale-tasks/tasks/physical_sciences/exact_diag_heisenberg_j1j2",
+  "environment": "candidate_factory/source_cache_ale/tasks/physical_sciences/exact_diag_heisenberg_j1j2/base",
+  "prompt": "You are working on a Linux VM.\n\n## Your Task\nImplement an exact diagonalization workflow for the spin-1/2 `J1-J2` Heisenberg antiferromagnet on a `4x4` periodic square lattice in the conserved `S_z = 0` sector.\n\n## Visible Input\n- Problem specification: `base/input/problem_spec.md`\n\n## Runtime\n- Use the benchmark-provided `software/python` entry point at `base/software/python`.\n- That entry point resolves to the VM's preinstalled `/usr/bin/python3.10` with NumPy and SciPy available.\n- Do not install extra packages or use external quantum frameworks.\n\n## What You Must Produce\nWrite the required files under `base/output`:\n- `ground_state.npz`\n- `correlations.npz`\n- `dynamical_sf.npz`\n- `results.json`\n\n## Important Constraints\n- Follow the file schema and scientific checks in `base/input/problem_spec.md`.\n- Do not modify files under `base/input`.\n- Do not write outside `base/output`.\n",
+  "instruction_sha256": "cfc89d615c6665dd05c6e468572fe55937f494f1ff8fe6d21783ba058101fff7",
+  "modality": "cli_possible",
+  "assets_present": true,
+  "docker_supported": true
+}
